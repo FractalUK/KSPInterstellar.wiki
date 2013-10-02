@@ -1,0 +1,13 @@
+# Reactors
+
+Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel, in space it is important to maximise energy density in order to keep weight to a minimum.
+
+In this pack reactors are either nuclear reactors, powered by uranium hexaflouride, or antimatter reactors, powered by (you guessed it) antimatter.
+
+The antimatter reactors tend to have very high power outputs but they exhaust their antimatter supply quickly while nuclear reactors provide a lower, more steady output, for a long period of time.  Antimatter reactors are, however, completely flexible and can be throttle between 0% and 100% power according to demand.  Nuclear reactors, on the other hand, can never throttle below 30% of maximum power output.
+
+Reactor function is determined by two properties: Thermal Power, which is simply the amount of power they produce and core temperature which determines the efficiency at which conversion to electrical power to occurs and the specific impulse of attached thermal rockets.
+
+Reactors be upgraded, which increases both their power output and core temperature.
+
+![Reactor Outputs](http://i.imgur.com/8D1gQSW.png)
