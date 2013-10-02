@@ -1,5 +1,3 @@
-# Reactors
-
 Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel, in space it is important to maximise energy density in order to keep weight to a minimum.
 
 In this pack reactors are either nuclear reactors, powered by uranium hexaflouride, or antimatter reactors, powered by (you guessed it) antimatter.
