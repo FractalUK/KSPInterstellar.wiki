@@ -7,3 +7,5 @@ Players begin with relatively standard technologies like nuclear reactors and el
 **[Reactors](https://github.com/FractalUK/KSPInterstellar/wiki/Reactors)**
 
 **[Electrical Generators](https://github.com/FractalUK/KSPInterstellar/wiki/Electrical-Generators)**
+
+**[Thermal Rocket Nozzle / Thermal Turbojet](https://github.com/FractalUK/KSPInterstellar/wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet)**
