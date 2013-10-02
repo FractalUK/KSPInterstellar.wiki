@@ -1,1 +1,3 @@
-Welcome to the KSPInterstellar wiki!
+KSP Interstellar is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilising In Situ resources to expand the reach of Kerbal civilisation.
+
+Players begin with relatively standard technologies like nuclear reactors and electrical generators but have the potential to build up to using fusion and antimatter power for their vessels.
