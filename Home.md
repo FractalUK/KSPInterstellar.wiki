@@ -11,3 +11,5 @@ Players begin with relatively standard technologies like nuclear reactors and el
 **[Thermal Rocket Nozzle / Thermal Turbojet](https://github.com/FractalUK/KSPInterstellar/wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet)**
 
 **[DT Vista Inertial Fusion Engine](https://github.com/FractalUK/KSPInterstellar/wiki/DT-Vista-Inertial-Fusion-Engine)**
+
+**[Plasma Engine](https://github.com/FractalUK/KSPInterstellar/wiki/Plasma-Engine)**
