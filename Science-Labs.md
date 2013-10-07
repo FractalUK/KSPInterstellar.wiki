@@ -18,7 +18,7 @@ The science lab does not need to be the focused vessel to generate science, so l
 
 ## Create Antimatter
 
-This Creates Antimatter at a very slow rate at a cost of up to 5000MW/s, you do not need to provide 5000MW/s for this to run, but it will run faster the more power you provide.  Production is 1% efficient in turning energy into mass but since antimatter must be generated as particle/anti-particle pairs, the overall production of antimatter is only 0.5% efficient.
+This Creates Antimatter at a very slow rate at a cost of up to 5000MW (5GW), you do not need to provide 5000MW (5GW) for this to run, but it will run faster the more power you provide.  Production is 1% efficient in turning energy into mass but since antimatter must be generated as particle/anti-particle pairs, the overall production of antimatter is only 0.5% efficient.
 
 When fully powered, the lab will generate 2.78x10^(-4) mg antimatter/second or 24mg/day.
 
