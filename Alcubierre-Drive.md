@@ -4,4 +4,4 @@ This approach has some drawbacks though, it means that whenever you drop out of 
 
 In order to minimise delta-v, warp jumps should be made when the target and destination planets are at their closest approach and their velocities relative to the sun are parallel.
 
-Alcubierre drives are powered by ExoticMatter, the drive will automatically take in the spare energy any vessel has available and convert it into ExoticMatter until the drive is fully charged.  It requires 1000Megajoules (1GJ) of energy to produce 1 unit of ExoticMatter.
+Alcubierre drives are powered by ExoticMatter, the drive will automatically take in the spare energy any vessel has available and convert it into ExoticMatter until the drive is fully charged.  It requires 1000 Megajoules (1GJ) of energy to produce 1 unit of ExoticMatter.
