@@ -7,7 +7,10 @@ Science Labs can do many things
 ## Science Research
 A Lab's First and primary use is to create Science based on three things, which planet they are near, how smart the Kerbal is (low Stupidity trait) and what their altitude is. Generally the closer it is to the surface the more science the lab will collect though there is a minimum height as well.(ie. you don't get more science per day at 100km over 200km at Moho)
 
-This function takes 5MW of power/s
+This function takes 5MW of power
+
+The science lab does not need to be the focused vessel to generate power, so long as it has power available you may pilot other vessels and science will continue to generate "in the background."
+
 ### Approximate Science per planet near Optimal Height
 * Kerbin - 0.017
 * Moho - 3
@@ -18,6 +21,8 @@ This function takes 5MW of power/s
 This Creates Antimatter at a very slow rate at a cost of up to 5000MW/s, you do not need to provide 5000MW/s for this to run, but it will run faster the more power you provide.  Production is 1% efficient in turning energy into mass but since antimatter must be generated as particle/anti-particle pairs, the overall production of antimatter is only 0.5% efficient.
 
 When fully powered, the lab will generate 2.78x10^(-4) mg antimatter/second or 24mg/day.
+
+The science lab does not need to be the focused vessel to generate antimatter, so long as it has power available you may pilot other vessels and antimatter will continue to generate "in the background."
 
 ## Reprocess Nuclear Fuel
 
