@@ -10,6 +10,8 @@ Players begin with relatively standard technologies like nuclear reactors and el
 
 **[Atmospheric Scoop](https://github.com/FractalUK/KSPInterstellar/wiki/Atmospheric-Scoop)**
 
+**[Computer Core](https://github.com/FractalUK/KSPInterstellar/wiki/Computer-Core)**
+
 **[DT Vista Inertial Fusion Engine](https://github.com/FractalUK/KSPInterstellar/wiki/DT-Vista-Inertial-Fusion-Engine)**
 
 **[Electrical Generators](https://github.com/FractalUK/KSPInterstellar/wiki/Electrical-Generators)**
