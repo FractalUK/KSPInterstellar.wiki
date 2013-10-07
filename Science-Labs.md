@@ -1,8 +1,8 @@
 Science Labs can do many things 
-* Research Science
-* Reprocess Nuclear Fuel
-* Create Antimatter
-* Centrifuge Lithium and Deuterium (? Have not tested this myself - Ash)
+* [Research Science](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#science-research)
+* [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#reprocess-nuclear-fuel)
+* [Create Antimatter](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#create-antimatter)
+* [Centrifuge Lithium and Deuterium](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#centrifuge-lithium-and-deuterium) (? Have not tested this myself - Ash)
  
 ## Science Research
 A Lab's First and primary use is to create Science based on three things, which planet they are near, how smart the Kerbal is (low Stupidity trait) and what their altitude is. Generally the closer it is to the surface the more science the lab will collect though there is a minimum height as well.(ie. you don't get more science per day at 100km over 200km at Moho)
