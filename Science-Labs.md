@@ -21,6 +21,6 @@ This Creates Antimatter at a very slow rate at a cost of up to 5000MW/s, you do 
 
 You can use a Science Lab to turn your nuclear waste back into Nuclear Fuel. You don't get 100% of the fuel back, but some is better than nothing right?
 
-## Centrifuge Lithium and Deuterium
+## Centrifuge Deuterium
 
-I haven't tried this one myself so someone else feel free to add more, but if you put a science lab on water you can Centrifuge out Lithium and Deuterium to refill your DT Vista Engines (Fuel tanks to be added soonish)
+Requires a science lab to be splashed down in ocean, at which point an "Activate Centrifuge" option will appear on the science lab.  This option requires 43.5MW of power and will produce 0.5Kg (also 0.5 units) of Deuterium per hour.
