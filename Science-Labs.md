@@ -9,7 +9,7 @@ A Lab's First and primary use is to create Science based on three things, which 
 
 This function takes 5MW of power
 
-The science lab does not need to be the focused vessel to generate power, so long as it has power available you may pilot other vessels and science will continue to generate "in the background."
+The science lab does not need to be the focused vessel to generate science, so long as it has power available you may pilot other vessels and science will continue to generate "in the background."
 
 ### Approximate Science per planet near Optimal Height
 * Kerbin - 0.017
