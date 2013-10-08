@@ -4,4 +4,4 @@ This part will automatically detect the amount of thrust available from any elec
 
 This is a table of the thrusts you will get from a plasma engine powered by one reactor+generator in all the upgrade configurations, i.e. no upgraded parts, just the reactor upgraded, just the generator upgraded and both parts upgraded. This list is by no means exhaustive of the possible combinations you might have. 
 
-![thrusts](http://i.imgur.com/1GI2Xnl.png)
+![thrusts](http://i.imgur.com/UKLJD4y.png)
