@@ -9,3 +9,7 @@ Reactor function is determined by two properties: Thermal Power, which is simply
 Reactors be upgraded, which increases both their power output and core temperature.
 
 ![Reactor Outputs](http://i.imgur.com/8D1gQSW.png)
+
+### Tritium Breeding
+
+Nuclear reactors can also be used to breed Tritium, an important isotope of Hydrogen used in nuclear fusion.  Enabling tritium breeding requires a source of Lithium on the ship, this Lithium will slowly be turned into Tritium.
