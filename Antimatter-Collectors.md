@@ -4,3 +4,5 @@ Antimatter Collectors will collect antimatter based on [Sidereal Rotational Velo
 
 This is a map of Kerbin's Antimatter Collection Rates.
 ![Kerbin's Antimatter map](http://i.imgur.com/G1dEMHB.png)
+
+The antimatter collectors do not need to be on the focused vessel to collect antimatter, so long as they are in a stable orbit above the atmosphere you may pilot other vessels and antimatter will continue to generate "in the background."
