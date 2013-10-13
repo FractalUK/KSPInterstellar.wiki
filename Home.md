@@ -12,41 +12,41 @@ It also includes an upgrade mechanism. Collect Science by crewing Science Labs a
 
 ### Resources
 
-* [UF6](UF6) - Uranium Hexafloride, for powering nuclear reactors
-* [DUF6](DUF6) - Depleted Uranium Hexafloride. Eventually your reactors will deplete their fuel, but it takes years (literally)
-* [Antimatter](Antimatter) - Don't get any of this on you. Not suitable for small children.
-* [ThermalPower](ThermalPower) - All reactors produce heat, which you can then use in several ways
-* [MegaJoules](MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants; the mod will freely convert between the standard ElectricCharge and MegaJoules at no extra charge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the Alcubierre Drive to consume as much energy as you want to feed it, but without starving other components.)
-* [WasteHeat](WasteHeat) - Nothing is 100% efficient; most of the heat used by a reactor is simply wasted. Currently WasteHeat has no particular effect, but future versions of the mod will simulate in some fashion the debilitating effects of overheating.
-* [ExoticMatter](ExoticMatter) - produced by the Alcubierre Drive and consumed on every jump
+* [UF6](wiki/UF6) - Uranium Hexafloride, for powering nuclear reactors
+* [DUF6](wiki/DUF6) - Depleted Uranium Hexafloride. Eventually your reactors will deplete their fuel, but it takes years (literally)
+* [Antimatter](wiki/Antimatter) - Don't get any of this on you. Not suitable for small children.
+* [ThermalPower](wiki/ThermalPower) - All reactors produce heat, which you can then use in several ways
+* [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants; the mod will freely convert between the standard ElectricCharge and MegaJoules at no extra charge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the Alcubierre Drive to consume as much energy as you want to feed it, but without starving other components.)
+* [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; most of the heat used by a reactor is simply wasted. Currently WasteHeat has no particular effect, but future versions of the mod will simulate in some fashion the debilitating effects of overheating.
+* [ExoticMatter](wiki/ExoticMatter) - produced by the Alcubierre Drive and consumed on every jump
 * and others - Aluminum, Argon, Tritium and possibly others that I've forgotten for the moment
-* [Science](Science) - almost forgot the most important one. Science is gathered, no, created by your Kerbals in distant parts of the solar system.
+* [Science](wiki/Science) - almost forgot the most important one. Science is gathered, no, created by your Kerbals in distant parts of the solar system.
 
 ### Parts
 
 * Warp Drive
-    * [Alcubierre Drive](Alcubierre-Drive)
+    * [Alcubierre Drive](wiki/Alcubierre-Drive)
 
 * Energy Production
-    * [Nuclear and Antimatter Reactors](Reactors)
-    * [Electrical Generators](Electrical-Generators)
+    * [Nuclear and Antimatter Reactors](wiki/Reactors)
+    * [Electrical Generators](wiki/Electrical-Generators)
 
 * "Conventional" Propulsion
-    * [Thermal Rocket Nozzle / Thermal Turbojet](Thermal-Rocket-Nozzle-and-Thermal-Turbojet)
-    * [Plasma Engine](Plasma-Engine)
-    * [DT Vista Inertial Fusion Engine](DT-Vista-Inertial-Fusion-Engine)
+    * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet)
+    * [Plasma Engine](wiki/Plasma-Engine)
+    * [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine)
 
 * Resource Gathering
-    * [Antimatter Collectors](Antimatter-Collectors)
-    * [Atmospheric Scoop](Atmospheric-Scoop)
+    * [Antimatter Collectors](wiki/Antimatter-Collectors)
+    * [Atmospheric Scoop](wiki/Atmospheric-Scoop)
     * Magnetowhatsit
-    * [Microwave Power Transmitter](Microwave Power Transmitter)
-    * [Microwave Power Recievers](Microwave Power Recievers)
-    * [Science Lab](Science-Labs)
+    * [Microwave Power Transmitter](wiki/Microwave Power Transmitter)
+    * [Microwave Power Recievers](wiki/Microwave Power Recievers)
+    * [Science Lab](wiki/Science-Labs)
 
 * Thermal Management
-    * [Radiators](Radiators)
+    * [Radiators](wiki/Radiators)
 
 * Upgrades
-    * [Computer Core](Computer-Core)
-    * [Science Lab](Science-Labs)
+    * [Computer Core](wiki/Computer-Core)
+    * [Science Lab](wiki/Science-Labs)
