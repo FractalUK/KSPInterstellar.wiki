@@ -1,4 +1,4 @@
-Antimatter Collectors will collect antimatter based on [Sidereal Rotational Velocity](http://en.wikipedia.org/wiki/Sidereal_time) and the mass of the Planet you are orbiting. Which makes Jool and Kerbol some of the best places to collect antimatter in the game.
+This mod adds a magnetic field around every body in the solar system. Their strengths vary based on the [Sidereal Rotational Velocity](http://en.wikipedia.org/wiki/Sidereal_time) and mass of the body. These large magnetic fields trap charged particles, including antimatter, creating radiation belts. (On earth we call these the Van Allen radiation belts after the dude who discovered them.) Antimatter collectors consume electricity to trap antimatter and store it, provided you've placed them inside a radiation belt.
 
 [Science Labs](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs) can also create Antimatter.
 
