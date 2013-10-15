@@ -8,7 +8,7 @@ Reactor function is determined by two properties: [Thermal Power](ThermalPower),
 
 Reactors be upgraded, which increases both their power output and core temperature.
 
-![Reactor Outputs](http://i.imgur.com/8D1gQSW.png)
+![Reactor Outputs](http://i.imgur.com/pn9Nd5x.png)
 
 ### Tritium Breeding
 
