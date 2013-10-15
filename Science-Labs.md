@@ -2,6 +2,7 @@ Science Labs can do many things
 * [Research Science](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#science-research)
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#reprocess-nuclear-fuel)
 * [Create Antimatter](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#create-antimatter)
+* [Electrolysis](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#electrolysis)
 * [Centrifuge Deuterium](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#centrifuge-deuterium)
  
 ## Science Research
@@ -27,6 +28,16 @@ The science lab does not need to be the focused vessel to generate antimatter, s
 ## Reprocess Nuclear Fuel
 
 You can use a Science Lab to turn your nuclear waste back into Nuclear Fuel. You don't get 100% of the fuel back, but some is better than nothing right?
+
+## Electrolysis
+
+Electrolysis has a variety of functions depending upon the location in which you make use of it.  When splashed down in ocean, you can use the option to produce Hydrogen and Oxygen (LiquidFuel and Oxidiser) from the water in the ocean.
+
+Likewise, when landed on the water-ice surface of Vall, operation is the same as above.
+
+On Duna, electrolysis of water can also be performed but the water must also be baked out of the soil before the electrolysis can take place, this increases the energy cost of producing each ton of fuel by around 25% and consequently slows the process.
+
+On the Mun, Ike and Tylo, you will instead use Electrolysis to produce Aluminium and Oxygen from the local crust.  This will provide fuel for the Aluminium Oxygen Hybrid rocket.
 
 ## Centrifuge Deuterium
 
