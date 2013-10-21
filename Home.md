@@ -17,7 +17,7 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 * [Antimatter](wiki/Antimatter) - Don't get any of this on you. Not suitable for small children.
 * [ThermalPower](wiki/ThermalPower) - All reactors produce heat, which you can then use in several ways
 * [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the Alcubierre Drive to consume as much energy as you want to feed it, but without starving other components.)
-* [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; most of the heat used by a reactor is simply wasted. Currently WasteHeat has no particular effect, but future versions of the mod will simulate in some fashion the debilitating effects of overheating.
+* [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the WasteHeat bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
 * [ExoticMatter](wiki/ExoticMatter) - produced by the Alcubierre Drive and consumed on every jump
 * and others - Aluminum, Argon, Tritium and possibly others that I've forgotten for the moment
 
