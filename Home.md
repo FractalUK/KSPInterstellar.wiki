@@ -8,7 +8,7 @@ At the other extreme, the warp drive is based on a mathematically sound idea of 
 
 However, because the warp drive is based on a mathematically-sound idea, it turns out that it isn't over-powered. Because the drive warps the fabric of space-time, but doesn't actually change your momentum, you'll find that navigating with the warp drive is quite a challenge. Just as learning how to deal with orbital mechanics required learning an unintuitive set of rules, so to does the warp drive.
 
-It also includes an upgrade mechanism. Collect Science by crewing Science Labs and sending them to distant parts of the solar system, then spend it to upgrade any of the parts included in this mod, improving their performance. Naturally this will be folded into the research and tech-tree aspects of the game, once they become available.
+It also includes an upgrade mechanism.  Many parts can be upgraded simply by researching a new technology, when you first gain a technology you will gain access to its basic functionality but once you reach a certain level of technological advancement, those components will improve and become substantially better.  New parts that you add in the VAB after researching the appropriate technology will be automatically upgraded but older parts on ships already in space require an additional science cost to upgrade to their newer versions.
 
 ### Resources
 
@@ -20,7 +20,6 @@ It also includes an upgrade mechanism. Collect Science by crewing Science Labs a
 * [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; most of the heat used by a reactor is simply wasted. Currently WasteHeat has no particular effect, but future versions of the mod will simulate in some fashion the debilitating effects of overheating.
 * [ExoticMatter](wiki/ExoticMatter) - produced by the Alcubierre Drive and consumed on every jump
 * and others - Aluminum, Argon, Tritium and possibly others that I've forgotten for the moment
-* [Science](wiki/Science) - almost forgot the most important one. Science is gathered, no, created by your Kerbals in distant parts of the solar system.
 
 ### Parts
 
