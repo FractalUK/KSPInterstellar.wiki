@@ -8,9 +8,11 @@ Science Labs can do many things
 ## Science Research
 A Lab's First and primary use is to create Science based on three things, which planet they are near, how smart the Kerbal is (low Stupidity trait) and what their altitude is. Generally the closer it is to the surface the more science the lab will collect though there is a minimum height as well.(ie. you don't get more science per day at 100km over 200km at Moho)
 
-This function takes 5MW of power
+This function requires 5MW of continuous power.
 
 The science lab does not need to be the focused vessel to generate science, so long as it has power available you may pilot other vessels and science will continue to generate "in the background."
+
+Note: this function will only work in career mode.
 
 ### Approximate Science per planet near Optimal Height
 * Kerbin - 0.017
