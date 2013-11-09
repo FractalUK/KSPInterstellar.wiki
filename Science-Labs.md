@@ -10,7 +10,7 @@ A Lab's First and primary use is to create Science based on three things, which 
 
 This function requires 5MW of continuous power.
 
-The science lab does not need to be the focused vessel to generate science, so long as it has power available you may pilot other vessels and science will continue to generate "in the background."
+The science lab does not need to be the focused vessel to generate science, so long as it has power available you may pilot other vessels and science will continue to generate "in the background."  _**In order to gain this science you must switch to the craft in order to receive it, it is transferred automatically upon loading of the craft ingame.**_
 
 Note: this function will only work in career mode.
 
