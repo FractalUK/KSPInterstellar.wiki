@@ -4,7 +4,7 @@ The effectiveness of the electric generator is principally determined by its per
 
 Upgrading the electric generators changes them from Brayton Cycle Turbines to a solid state heat engine with no moving parts - this ups the efficiency considerably!
 
-_This part must be connected directly to a reactor in order to function._
+**_This part must be connected directly to a reactor in order to function._**
 
-**Below is stats for SANDBOX Reactor/Generator combo's, output ratings are at 55%, 60% is possible but results may very based on atmosphere and number of radiators used.**
+_Below is stats for SANDBOX Reactor/Generator combo's, output ratings are at 55%, 60% is possible but results may very based on atmosphere and number of radiators used._
 ![Sandbox Reactors](http://i.imgur.com/tQuNwbD.jpg)
