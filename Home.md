@@ -11,7 +11,7 @@ However, because the warp drive is based on a mathematically-sound idea, it turn
 It also includes an upgrade mechanism.  Many parts can be upgraded simply by researching a new technology, when you first gain a technology you will gain access to its basic functionality but once you reach a certain level of technological advancement, those components will improve and become substantially better.  New parts that you add in the VAB after researching the appropriate technology will be automatically upgraded but older parts on ships already in space require an additional science cost to upgrade to their newer versions.
 
 ### Fuels
-* [Lithium](Lithium) - Used in the production of [Tritium](Tritium), and also as an alternative fuel for (what?)
+* [Lithium](Lithium) - Used in the production of [tritium](Tritium), and also as an alternative fuel for (what?)
 * [Deuterium](Deuterium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](DT-Vista-Inertial-Fusion-Engine); produced via centrifugation.
 * [Tritium](Tritium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](DT-Vista-Inertial-Fusion-Engine); produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
 * [Xenon](Xenon) - Noble gas propellant for ion drives
