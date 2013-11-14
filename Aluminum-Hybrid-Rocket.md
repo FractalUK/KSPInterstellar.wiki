@@ -1,0 +1,1 @@
+The aluminum hybrid rocket is not very spectacular in terms of thrust and its specific impulse is dreadful, barely any better than a solid rocket BUT it can be refueled using the electrolysis option of the [Science Lab](wiki/Science-Labs) anywhere on the surface of the Mun or Ike. It is thus useful for operating in those locations.
