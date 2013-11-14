@@ -1,0 +1,1 @@
+A small hexagonal container that can contain 25 units each of [deuterium](Deuterium) and [tritium](Tritium).
