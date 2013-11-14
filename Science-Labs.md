@@ -21,7 +21,7 @@ Note: this function will only work in career mode.
 
 ## Create Antimatter
 
-This Creates Antimatter at a very slow rate at a cost of up to 5000MW (5GW), you do not need to provide 5000MW (5GW) for this to run, but it will run faster the more power you provide.  Production is 1% efficient in turning energy into mass but since antimatter must be generated as particle/anti-particle pairs, the overall production of antimatter is only 0.5% efficient.
+This Creates [Antimatter](wiki/Antimatter) at a very slow rate at a cost of up to 5000MW (5GW), you do not need to provide 5000MW (5GW) for this to run, but it will run faster the more power you provide.  Production is 1% efficient in turning energy into mass but since antimatter must be generated as particle/anti-particle pairs, the overall production of antimatter is only 0.5% efficient.
 
 When fully powered, the lab will generate 2.78x10^(-4) mg antimatter/second or 24mg/day.
 
@@ -39,8 +39,8 @@ Likewise, when landed on the water-ice surface of Vall, operation is the same as
 
 On Duna, electrolysis of water can also be performed but the water must also be baked out of the soil before the electrolysis can take place, this increases the energy cost of producing each ton of fuel by around 25% and consequently slows the process.
 
-On the Mun, Ike and Tylo, you will instead use Electrolysis to produce Aluminium and Oxygen from the local crust.  This will provide fuel for the Aluminium Oxygen Hybrid rocket.
+On the Mun, Ike and Tylo, you will instead use Electrolysis to produce [Aluminum](wiki/Aluminum)and Oxygen from the local crust.  This will provide fuel for the [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket).
 
 ## Centrifuge Deuterium
 
-Requires a science lab to be splashed down in ocean, at which point an "Activate Centrifuge" option will appear on the science lab.  This option requires 43.5MW of power and will produce 0.5Kg (also 0.5 units) of Deuterium per hour.
+Requires a science lab to be splashed down in ocean, at which point an "Activate Centrifuge" option will appear on the science lab.  This option requires 43.5MW of power and will produce 0.5Kg (also 0.5 units) of [Deuterium](wiki/Deuterium)per hour.
