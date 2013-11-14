@@ -60,4 +60,4 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
     * [Science Lab](Science-Labs)
 
 * Resource Storage
-    * [Deuterium Tritium Tank]Deuterium-Tritium-Tank)
+    * [Deuterium Tritium Tank](Deuterium-Tritium-Tank)
