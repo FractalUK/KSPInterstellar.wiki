@@ -12,19 +12,19 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 
 ### Fuels
 * [Lithium](wiki/Lithium) - Used in the production of [tritium](Tritium), and also as an alternative fuel for (what?)
-* [Deuterium](wiki/Deuterium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](DT-Vista-Inertial-Fusion-Engine); produced via centrifugation.
-* [Tritium](wiki/Tritium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](DT-Vista-Inertial-Fusion-Engine); produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
+* [Deuterium](wiki/Deuterium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine); produced via centrifugation.
+* [Tritium](wiki/Tritium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine); produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
 * [Xenon](wiki/Xenon) - Noble gas propellant for ion drives
 * [Argon](wiki/Argon) - Alternate noble gas propellant for ion drives. It offers superior specific impulse but lower thrust to the heavier Xenon.
-* [Aluminum](wiki/Aluminum) - fuel component of the [Aluminum Hybrid Rocket](Aluminum-Hybrid-Rocket)
+* [Aluminum](wiki/Aluminum) - fuel component of the [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket)
 
 ### Other Resources
 * [UF6](wiki/UF6) - Uranium Hexafloride, for powering nuclear reactors
 * [DUF6](wiki/DUF6) - Depleted Uranium Hexafloride. Eventually your reactors will deplete their fuel, but it takes years (literally)
 * [Antimatter](wiki/Antimatter) - Don't get any of this on you. Not suitable for small children.
-* [ExoticMatter](wiki/ExoticMatter) - produced by the [Alcubierre Drive](Alcubierre-Drive) and consumed on every jump
+* [ExoticMatter](wiki/ExoticMatter) - produced by the [Alcubierre Drive](wiki/Alcubierre-Drive) and consumed on every jump
 * [ThermalPower](wiki/ThermalPower) - All reactors produce heat, which you can then use in several ways
-* [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [Alcubierre Drive](Alcubierre-Drive) to consume as much energy as you want to feed it, but without starving other components.)
+* [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [Alcubierre Drive](wikiAlcubierre-Drive) to consume as much energy as you want to feed it, but without starving other components.)
 * [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the WasteHeat bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
 
 
