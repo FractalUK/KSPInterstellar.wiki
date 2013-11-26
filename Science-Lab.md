@@ -1,9 +1,8 @@
 Science Labs can do many things 
-* [Research Science](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#science-research)
-* [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#reprocess-nuclear-fuel)
-* [Create Antimatter](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#create-antimatter)
-* [Electrolysis](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#electrolysis)
-* [Centrifuge Deuterium](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Labs#centrifuge-deuterium)
+* [Research Science](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#science-research)
+* [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#reprocess-nuclear-fuel)
+* [Create Antimatter](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#create-antimatter)
+* [Centrifuge Deuterium](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#centrifuge-deuterium)
  
 ## Science Research
 A Lab's First and primary use is to create Science based on three things, which planet they are near, how smart the Kerbal is (low Stupidity trait) and what their altitude is. Generally the closer it is to the surface the more science the lab will collect though there is a minimum height as well.(ie. you don't get more science per day at 100km over 200km at Moho)
@@ -30,16 +29,6 @@ The science lab does not need to be the focused vessel to generate antimatter, s
 ## Reprocess Nuclear Fuel
 
 You can use a Science Lab to turn your nuclear waste back into Nuclear Fuel. You don't get 100% of the fuel back, but some is better than nothing right?
-
-## Electrolysis
-
-Electrolysis has a variety of functions depending upon the location in which you make use of it.  When splashed down in ocean, you can use the option to produce Hydrogen and Oxygen (LiquidFuel and Oxidiser) from the water in the ocean.
-
-Likewise, when landed on the water-ice surface of Vall, operation is the same as above.
-
-On Duna, electrolysis of water can also be performed but the water must also be baked out of the soil before the electrolysis can take place, this increases the energy cost of producing each ton of fuel by around 25% and consequently slows the process.
-
-On the Mun, Ike and Tylo, you will instead use Electrolysis to produce [Aluminum](wiki/Aluminum)and Oxygen from the local crust.  This will provide fuel for the [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket).
 
 ## Centrifuge Deuterium
 
