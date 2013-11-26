@@ -12,7 +12,7 @@ The thermal turbojet can also be upgraded to a Hybrid rocket, at which point, it
 
 _This part must be connected directly to a reactor in order to function_
 
-![Thermal Rocket Thrust/Isp](http://i.imgur.com/pn9Nd5x.png)
+![Thermal Rocket Thrust/Isp](http://i.imgur.com/Sk6JrMS.png)
 
-To modify for Liquid Fuel and Oxidiser - multiply thrust by 2 and multiply Isp by 0.75.
-To modify for Kethane - multiply thrust by 1.333 and multiply Isp by 0.75.
+To modify for Liquid Fuel and Oxidiser - multiply thrust by 2.67 and multiply Isp by 0.75.
+To modify for Kethane - multiply thrust by 1.79 and multiply Isp by 0.56.
