@@ -4,7 +4,7 @@
 
 ## Reprocess Nuclear Fuel
 
-You can use a Science Lab to turn your nuclear waste back into Nuclear Fuel. You don't get 100% of the fuel back, but some is better than nothing right?
+You can use an ISRU Refinery to turn your Actinide Waste back into Nuclear Fuel. 80% of the Actinide Waste becomes new fuel, either [UF4](wiki/UF4) or [ThF4](wiki/ThF4) and the remaining 20% becomes [DepletedFuels](wiki/DepletedFuels).
 
 ## Electrolysis
 
