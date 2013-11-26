@@ -19,8 +19,8 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 * [Antimatter](wiki/Antimatter) - Each unit represents 1mg of Anti-Hydrogen.  When combined with matter it violently annihilates, producing lots of energy to power your reactors if done in a controlled fashion or exploding with cataclysmic results if handled improperly.
 * [Deuterium](wiki/Deuterium) - Used in fusion engines and fusion reactors, produced via centrifuge at the [Science Lab](wiki/Science-Labs).
 * [Tritium](wiki/Tritium) - Used in fusion engines and fusion reactors, produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
-* [UF4](wiki/UF4) - Uranium Tetrafloride, fuel for powering nuclear reactors
-* [ThF4](wiki/ThF4) - Thorium Tetrafloride, alternative fuel for powering nuclear reactors
+* [UF4](wiki/UF4) - Uranium Tetraflouride, fuel for powering nuclear reactors
+* [ThF4](wiki/ThF4) - Thorium Tetraflouride, alternative fuel for powering nuclear reactors
 * [Aluminum](wiki/Aluminum) - fuel component of the [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket)
 
 
