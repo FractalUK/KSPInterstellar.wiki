@@ -4,7 +4,7 @@
 
 ## Reprocess Nuclear Fuel
 
-You can use an ISRU Refinery to turn your Actinide Waste back into Nuclear Fuel. 80% of the Actinide Waste becomes new fuel, either [UF4](wiki/UF4) or [ThF4](wiki/ThF4) and the remaining 20% becomes [DepletedFuels](wiki/DepletedFuels).
+You can use an ISRU Refinery to turn your Actinide Waste back into Nuclear Fuel. 80% of the Actinide Waste becomes new fuel, either [UF4](wiki/UF4) or [ThF4](wiki/ThF4) and the remaining 20% becomes [DepletedFuels](wiki/DepletedFuels).  You must have somewhere to store the DepletedFuels in order to conduct fuel reprocessing.
 
 ## Electrolysis
 
