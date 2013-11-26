@@ -18,6 +18,8 @@ Note: this function will only work in career mode.
 * Moho - 3
 * Jool - 1.2
 
+Landing a lab on the surface of a celestial body will also grant an increased science rate.
+
 ## Create Antimatter
 
 This Creates [Antimatter](wiki/Antimatter) at a very slow rate at a cost of up to 5000MW (5GW), you do not need to provide 5000MW (5GW) for this to run, but it will run faster the more power you provide.  Production is 1% efficient in turning energy into mass but since antimatter must be generated as particle/anti-particle pairs, the overall production of antimatter is only 0.5% efficient.
@@ -28,7 +30,7 @@ The science lab does not need to be the focused vessel to generate antimatter, s
 
 ## Reprocess Nuclear Fuel
 
-You can use a Science Lab to turn your nuclear waste back into Nuclear Fuel. You don't get 100% of the fuel back, but some is better than nothing right?
+You can use an ISRU Refinery to turn your Actinide Waste back into Nuclear Fuel. 80% of the Actinide Waste becomes new fuel, either [UF4](wiki/UF4) or [ThF4](wiki/ThF4) and the remaining 20% becomes [DepletedFuels](wiki/DepletedFuels).  You must have somewhere to store the DepletedFuels in order to conduct fuel reprocessing.
 
 ## Centrifuge Deuterium
 
