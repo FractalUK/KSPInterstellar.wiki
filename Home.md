@@ -10,18 +10,24 @@ However, because the warp drive is based on a mathematically-sound idea, it turn
 
 It also includes an upgrade mechanism.  Many parts can be upgraded simply by researching a new technology, when you first gain a technology you will gain access to its basic functionality but once you reach a certain level of technological advancement, those components will improve and become substantially better.  New parts that you add in the VAB after researching the appropriate technology will be automatically upgraded but older parts on ships already in space require an additional science cost to upgrade to their newer versions.
 
-### Fuels
-* [Lithium](wiki/Lithium) - Used in the production of [tritium](Tritium), and also as an alternative fuel for (what?)
-* [Deuterium](wiki/Deuterium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine); produced via centrifugation.
-* [Tritium](wiki/Tritium) - Used in fusion engines such as the [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine); produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
+### Propellants
+* [Lithium](wiki/Lithium) - Used in the production of [tritium](Tritium), and also as an alternative propellant for Electric Engines.
 * [Xenon](wiki/Xenon) - Noble gas propellant for ion drives
 * [Argon](wiki/Argon) - Alternate noble gas propellant for ion drives. It offers superior specific impulse but lower thrust to the heavier Xenon.
+
+### Fuels
+* [Antimatter](wiki/Antimatter) - Each unit represents 1mg of Anti-Hydrogen.  When combined with matter it violently annihilates, producing lots of energy to power your reactors if done in a controlled fashion or exploding with cataclysmic results if handled improperly.
+* [Deuterium](wiki/Deuterium) - Used in fusion engines and fusion reactors, produced via centrifuge at the [Science Lab](wiki/Science-Labs).
+* [Tritium](wiki/Tritium) - Used in fusion engines and fusion reactors, produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
+* [UF4](wiki/UF4) - Uranium Tetrafloride, fuel for powering nuclear reactors
+* [ThF4](wiki/ThF4) - Thorium Tetrafloride, alternative fuel for powering nuclear reactors
 * [Aluminum](wiki/Aluminum) - fuel component of the [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket)
 
+
 ### Other Resources
-* [UF6](wiki/UF6) - Uranium Hexafloride, for powering nuclear reactors
-* [DUF6](wiki/DUF6) - Depleted Uranium Hexafloride. Eventually your reactors will deplete their fuel, but it takes years (literally)
-* [Antimatter](wiki/Antimatter) - Don't get any of this on you. Not suitable for small children.
+
+* [Actinides](wiki/Actinides) - Heavy actinide wastes produced by fission reactors, this stuff is the nasty nuclear waste, it cannot be removed from reactors, the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](wiki/UF4) or [ThF4](wiki/ThF4) and [DepletedFuels](wiki/DepletedFuels).
+* [DepletedFuels](wiki/DepletedFuels) - Waste containing some highly radioative but short lived fission products and non-fissionable heavy elements
 * [ExoticMatter](wiki/ExoticMatter) - produced by the [Alcubierre Drive](wiki/Alcubierre-Drive) and consumed on every jump
 * [ThermalPower](wiki/ThermalPower) - All reactors produce heat, which you can then use in several ways
 * [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [Alcubierre Drive](wikiAlcubierre-Drive) to consume as much energy as you want to feed it, but without starving other components.)
