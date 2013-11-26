@@ -54,9 +54,10 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
     * [Antimatter Collectors](wiki/Antimatter-Collectors)
     * [Atmospheric Scoop](wiki/Atmospheric-Scoop)
     * [Dual Technique Magnetometer](wiki/DT-Magnetometer)
+    * [ISRU Refinery](wiki/ISRU-Refinery)
     * [Microwave Power Transmitter](wiki/Microwave Power Transmitter)
     * [Microwave Power Receivers](wiki/Microwave Power Receivers)
-    * [Science Lab](wiki/Science-Labs)
+    * [Science Lab](wiki/Science-Lab)
 
 * Thermal Management
     * [Radiators](wiki/Radiators)
