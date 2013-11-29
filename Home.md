@@ -26,7 +26,7 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 
 ### Other Resources
 
-* [Actinides](wiki/Actinides) - Heavy actinide wastes produced by fission reactors, this stuff is the nasty nuclear waste, it cannot be removed from reactors, the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](wiki/UF4) or [ThF4](wiki/ThF4) and [DepletedFuels](wiki/DepletedFuels).
+* [Actinides](wiki/Actinides) - Heavy actinide wastes produced by fission reactors, this stuff is the nasty nuclear waste, it cannot be removed from reactors, the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](wiki/UF4) or [ThF4](wiki/ThF4)) and [DepletedFuels](wiki/DepletedFuels).
 * [DepletedFuels](wiki/DepletedFuels) - Waste containing some highly radioative but short lived fission products and non-fissionable heavy elements
 * [ExoticMatter](wiki/ExoticMatter) - produced by the [Alcubierre Drive](wiki/Alcubierre-Drive) and consumed on every jump
 * [ThermalPower](wiki/ThermalPower) - All reactors produce heat, which you can then use in several ways
@@ -54,6 +54,7 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
     * [Antimatter Collectors](wiki/Antimatter-Collectors)
     * [Atmospheric Scoop](wiki/Atmospheric-Scoop)
     * [Dual Technique Magnetometer](wiki/DT-Magnetometer)
+    * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer)
     * [ISRU Refinery](wiki/ISRU-Refinery)
     * [Microwave Power Transmitter](wiki/Microwave Power Transmitter)
     * [Microwave Power Receivers](wiki/Microwave Power Receivers)
