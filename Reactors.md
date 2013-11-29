@@ -8,7 +8,7 @@ This pack includes three types of reactors in various sizes:
 
 The antimatter reactors tend to have very high power outputs but they exhaust their antimatter supply quickly while nuclear reactors provide a lower, more steady output for a long period of time; fusion reactors are somewhere in the middle. Antimatter and fusion reactors are, however, completely flexible and can be throttle between 0% and 100% power according to demand. Nuclear reactors, on the other hand, can never throttle below 30% of maximum power output. Lastly, fusion reactors are not self-starting; they require a large quantity of electric power provided by another reactor in order to initiate fusion. Once they're started they're self-sustaining, so you can leave that initial power source behind on the launch pad if you want.
 
-Reactor function is determined by two properties: [Thermal Power](ThermalPower), which is simply the amount of power they produce and core temperature which determines the efficiency at which conversion to electrical power to occurs and the specific impulse of attached thermal rockets.
+Reactor function is determined by two properties: [Thermal Power](ThermalPower), which is simply the amount of power they produce and core temperature which determines the efficiency at which conversion to electrical power to occurs in a [generator](Electrical Generators), and the specific impulse of attached [thermal rockets](Thermal Rocket Nozzle and Thermal Turbojet).
 
 Reactors be upgraded, which increases both their power output and core temperature.
 
