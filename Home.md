@@ -41,7 +41,7 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
     * [Alcubierre Drive](wiki/Alcubierre-Drive)
 
 * Energy Production
-    * [Nuclear and Antimatter Reactors](wiki/Reactors)
+    * [Nuclear Fission, Nuclear Fusion and Antimatter Reactors](wiki/Reactors)
     * [Electrical Generators](wiki/Electrical-Generators)
 
 * "Conventional" Propulsion
