@@ -13,7 +13,7 @@ The science lab does not need to be the focused vessel to generate science, so l
 
 Note: this function will only work in career mode.
 
-### Approximate Science per planet near Optimal Height
+### Approximate Science per day near Optimal Height
 * Kerbin - 0.017
 * Moho - 3
 * Jool - 1.2
