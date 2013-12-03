@@ -3,7 +3,7 @@ Reactors are devices that are designed to use up some fuel in order to create he
 This pack includes three types of reactors in various sizes:
 
 * Nuclear reactors, powered by either [uranium tetraflouride](UF4) or [thorium tetraflouride](ThF4).
-* Fusion reactors, powered by [deuterium](deuterium) and [tritium](tritium)
+* Fusion reactors, powered by [deuterium](deuterium) and [tritium](tritium), requires MJ to start and operate the reaction laser.
 * Antimatter reactors, powered by (you guessed it) [antimatter](Antimatter).
 
 The antimatter reactors tend to have very high power outputs but they exhaust their antimatter supply quickly while nuclear reactors provide a lower, more steady output for a long period of time; fusion reactors are somewhere in the middle. Antimatter and fusion reactors are, however, completely flexible and can be throttle between 0% and 100% power according to demand. Nuclear reactors, on the other hand, can never throttle below 30% of maximum power output. Lastly, fusion reactors are not self-starting; they require a large quantity of electric power provided by another reactor in order to initiate fusion. Once they're started they're self-sustaining, so you can leave that initial power source behind on the launch pad if you want.
