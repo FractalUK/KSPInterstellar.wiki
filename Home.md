@@ -69,3 +69,6 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 
 * Resource Storage
     * [Deuterium Tritium Tank](wiki/Deuterium-Tritium-Tank)
+
+### Have a Question?
+Checkout the [FAQ] (Frequently Asked Questions) if that doesn't help, either I or another player will be happy to help on the forum thread.
