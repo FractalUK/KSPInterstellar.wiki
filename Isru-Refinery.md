@@ -1,4 +1,4 @@
-The In-Situ Resource Refinery is a wonder of compact technology. It has three uses:
+The In-Situ Resource Refinery is a wonder of compact technology. It has four uses:
 
 * [Electrolysis](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolysis)
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
