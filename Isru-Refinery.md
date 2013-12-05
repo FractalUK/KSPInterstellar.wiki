@@ -2,7 +2,7 @@ The In-Situ Resource Refinery is a wonder of compact technology. It has three us
 
 * [Electrolysis](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolysis)
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
-* [Sabatier Process](#sabatier-process)
+* [Sabatier Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#sabatier-process)
 * [Uranium and Thorium Mining](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#uranium-and-thorium-mining)
 
 ## Reprocess Nuclear Fuel
