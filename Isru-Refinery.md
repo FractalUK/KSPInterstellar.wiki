@@ -2,6 +2,7 @@ The In-Situ Resource Refinery is a wonder of compact technology. It has three us
 
 * [Electrolysis](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolysis)
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
+* [Sabatier Process](#sabatier-process)
 * [Uranium and Thorium Mining](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#uranium-and-thorium-mining)
 
 ## Reprocess Nuclear Fuel
@@ -17,6 +18,12 @@ Likewise, when landed on the water-ice surface of Vall, operation is the same as
 On Duna, electrolysis of water can also be performed but the water must also be baked out of the soil before the electrolysis can take place, this increases the energy cost of producing each ton of fuel by around 25% and consequently slows the process.
 
 On the Mun, Ike and Tylo, you will instead use Electrolysis to produce [Aluminum](Aluminum) and Oxygen from the local crust. This will provide fuel for the [Aluminum Hybrid Rocket](Aluminum-Hybrid-Rocket).
+
+## Sabatier Process
+
+Discovered by Paul Sabatier in 1910, this chemical reaction combines hydrogen and carbon dioxide gas at high temperature and in the presence of a nickel or ruthenium catalyst to produce methane and water. As the atmosphere of Duna consists almost entirely of carbon dioxide gas, you can refill a methane/oxidizer tank on Duna, provided you've brought along a suitable supply of hydrogen gas.
+
+At present the water is not available separately. It is instead electrolyzed, allowing the oxygen to be used as oxidizer and the hydrogen to be run automatically through the Sabatier process again to produce methane.
 
 ## Uranium and Thorium Mining
 
