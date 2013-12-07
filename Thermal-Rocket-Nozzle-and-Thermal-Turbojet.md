@@ -16,4 +16,4 @@ _This part must be connected directly to a reactor in order to function_
 
 To modify for Liquid Fuel and Oxidiser - multiply thrust by 2.67 and multiply Isp by 0.75.
 
-To modify for Kethane - multiply thrust by 1.79 and multiply Isp by 0.56.
+To modify for Kethane or LqdMethane - multiply thrust by 1.79 and multiply Isp by 0.56.
