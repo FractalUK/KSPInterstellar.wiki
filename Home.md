@@ -62,7 +62,7 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 * [Science Lab](wiki/Science-Lab) - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Resource Storage
-* [Deuterium Tritium Tank](wiki/Deuterium-Tritium-Tank)
+* [Deuterium Tritium Tank](wiki/Deuterium-Tritium-Tank) - Store Deuterium and Tritium
 
 ### Science
 * [Computer Core](wiki/Computer-Core) - Computerised control part that can become artificially intelligent and perform its own science research.
