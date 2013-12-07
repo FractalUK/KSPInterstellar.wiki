@@ -1,14 +1,10 @@
 KSP Interstellar is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilising In-Situ resources to expand the reach of Kerbal civilisation.
 
-Players begin with relatively standard technologies like nuclear reactors and electrical generators but have the potential to build up to using fusion and antimatter power for their vessels.
+Players will first gain access to contemporary technologies that have not been widely applied to real space programs such as nuclear reactors, electrical generators and thermal rockets.  By continuing down the tech tree and performing more research, these parts can be upgraded and later surpassed by novel new technologies such as fusion and even antimatter power.
 
-All the technologies included are reasonably realistic, if rather speculative. Antimatter is perfectly real and really is as powerful as the mod suggests, but nobody's ever managed to store even one milligram of antiprotons in one place, let alone whole grams. Also, blithely pumping it around the ship from tank to tank is quite scary.
+We attempt to portray both the tremendous power of these technologies as well as their drawbacks, including the tremendous difficulty of obtaining resources like antimatter and the difficulties associated with storing it safely.  The goal being to reward players who develop advanced infrastructure on other planets with new, novel and powerful technologies capable of helping Kerbals explore planets in new and exciting ways.
 
-At the other extreme, the warp drive is based on a mathematically sound idea of how to build a drive that warps the fabric of space-time to move around really fast. Of course, the math requires us to assume the existence of matter that has negative mass (generally called 'exotic' matter) which has never been observed. Exotic stuff indeed.
-
-However, because the warp drive is based on a mathematically-sound idea, it turns out that it isn't over-powered. Because the drive warps the fabric of space-time, but doesn't actually change your momentum, you'll find that navigating with the warp drive is quite a challenge. Just as learning how to deal with orbital mechanics required learning an unintuitive set of rules, so to does the warp drive.
-
-It also includes an upgrade mechanism.  Many parts can be upgraded simply by researching a new technology, when you first gain a technology you will gain access to its basic functionality but once you reach a certain level of technological advancement, those components will improve and become substantially better.  New parts that you add in the VAB after researching the appropriate technology will be automatically upgraded but older parts on ships already in space require an additional science cost to upgrade to their newer versions.
+The principal goal of KSP Interstellar is to expand Kerbal Space Program with interesting technologies and to provide a logical and compelling technological progression beginning with technologies that could have been available in the 1970s/1980s, then technologies that could be available within the next few years, progressing to technologies that may not be available for many decades, all the way out to speculative technologies that are physically reasonably but may or may not ever be realisable in practise.
 
 ## Parts
 
