@@ -1,4 +1,7 @@
 * **Power Consumption** 2500 MW
+* **Mass:** 10t
+* **Thrust:** 1100 kN
+* **Isp:** 15,500s (full throttle) - 1,500,00s (1% throttle)
 
 The Deuterium/Tritium Vista Interial Fusion Engine is a type of spacecraft propulsion system that ejects small pellets of [deuterium](Deuterium)/[tritium](Tritium) fuel out of the spacecraft where they are ignited by an ultra-high power laser beam. This laser beam vaporizes the pellet instantly and causes compression of the fusion fuel at its core, initiating a fusion reaction that releases substantially more energy than the laser energy imparted to it.
 
