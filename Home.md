@@ -35,6 +35,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Science Lab](wiki/Science-Lab) - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Resource Storage
+* [Antimatter Containment Device](wiki/Antimatter-Tank) - Store Antimatter
 * [Deuterium Tritium Tank](wiki/Deuterium-Tritium-Tank) - Store Deuterium and Tritium
 
 ### Science
