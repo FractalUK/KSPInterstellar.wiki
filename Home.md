@@ -48,7 +48,6 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 ### Propellants
 * [Lithium](wiki/Lithium) - Used in the production of [tritium](Tritium), and also as an alternative propellant for Electric Engines.
-* [Xenon](wiki/Xenon) - Noble gas propellant for ion drives
 * [Argon](wiki/Argon) - Alternate noble gas propellant for ion drives. It offers superior specific impulse but lower thrust to the heavier Xenon.
 
 ### Fuels
