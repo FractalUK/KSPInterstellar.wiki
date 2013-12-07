@@ -23,7 +23,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum
 
 ### Resource Detection
-* [Dual Technique Magnetometer](wiki/DT-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
+* [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
 * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
 
 ### Resource Gathering
