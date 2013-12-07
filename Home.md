@@ -33,42 +33,43 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 * [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [Alcubierre Drive](wikiAlcubierre-Drive) to consume as much energy as you want to feed it, but without starving other components.)
 * [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the WasteHeat bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
 
+## Parts
 
+### Warp Drive
+* [Alcubierre Drive](wiki/Alcubierre-Drive)
 
-### Parts
+### Energy Production
+* [Reactors](wiki/Reactors) - Can be Fission, Fusion or Antimatter.
+* [Electrical Generators](wiki/Electrical-Generators) - Takes power from a reactor and produces electrical energy.
 
-* Warp Drive
-    * [Alcubierre Drive](wiki/Alcubierre-Drive)
+### "Conventional" Propulsion
+* [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel
+* [Deinonychus 1D Liquid Methane/Oxygen Engine](wiki/Deinonychus-1D-Liquid-MethaneOxygen-Engine) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
+* [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped interial fusion engine
+* [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust
+* [Plasma Engine](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
 
-* Energy Production
-    * [Nuclear Fission, Nuclear Fusion and Antimatter Reactors](wiki/Reactors)
-    * [Electrical Generators](wiki/Electrical-Generators)
+### Resource Detection
+* [Dual Technique Magnetometer](wiki/DT-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
+* [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
 
-* "Conventional" Propulsion
-    * [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket)
-    * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet)
-    * [Plasma Engine](wiki/Plasma-Engine)
-    * [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine)
+### Resource Gathering
+* [Antimatter Collectors](wiki/Antimatter-Collectors) - Gather Antimatter from radiation belts
+* [Atmospheric Scoop](wiki/Atmospheric-Scoop) - Scoop resources from the local atmosphere
+* [ISRU Refinery](wiki/ISRU-Refinery) - Resource gathering from planetary surfaces
+* [Microwave Power Transmitter](wiki/Microwave Power Transmitter) - Transmit microwave beamed power
+* [Microwave Power Receivers](wiki/Microwave Power Receivers) - Receive microwave beamed power
+* [Science Lab](wiki/Science-Lab) - Perform science research, produce antimatter or centrifuge deuterium
 
-* Resource Gathering
-    * [Antimatter Collectors](wiki/Antimatter-Collectors)
-    * [Atmospheric Scoop](wiki/Atmospheric-Scoop)
-    * [Dual Technique Magnetometer](wiki/DT-Magnetometer)
-    * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer)
-    * [ISRU Refinery](wiki/ISRU-Refinery)
-    * [Microwave Power Transmitter](wiki/Microwave Power Transmitter)
-    * [Microwave Power Receivers](wiki/Microwave Power Receivers)
-    * [Science Lab](wiki/Science-Lab)
+### Resource Storage
+* [Deuterium Tritium Tank](wiki/Deuterium-Tritium-Tank)
 
-* Thermal Management
-    * [Radiators](wiki/Radiators)
+### Science
+* [Computer Core](wiki/Computer-Core) - Computerised control part that can become artificially intelligent and perform its own science research.
+* [Science Lab](wiki/Science-Lab) - Perform science research, produce antimatter or centrifuge deuterium
 
-* Upgrades
-    * [Computer Core](wiki/Computer-Core)
-    * [Science Lab](wiki/Science-Labs)
-
-* Resource Storage
-    * [Deuterium Tritium Tank](wiki/Deuterium-Tritium-Tank)
+### Thermal Management
+* [Radiators](wiki/Radiators) - Dissipate waste heat into space
 
 ### Have a Question?
 Check out the [FAQ] (wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the forum thread.
