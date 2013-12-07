@@ -72,5 +72,21 @@ It also includes an upgrade mechanism.  Many parts can be upgraded simply by res
 * [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [Alcubierre Drive](wikiAlcubierre-Drive) to consume as much energy as you want to feed it, but without starving other components.)
 * [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the WasteHeat bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
 
+## Technology
+
+![Tech Tree](http://i.imgur.com/55xVHqY.png)
+
+Current upgradeable parts and the Technologies which unlock upgrades (More soon!)
+
+*     [Per Part] Alcubierre Drive: Standard Field Geometry ----> Advanced Field Geometry (Faster charging times and higher maximum speeds)
+*     [Ultra-High Energy Physics] Antimatter Reactor: Solid/Liquid Core Reactor ----> Liquid/Plasma Core Reactor (3x power output)
+*     [Per Part] Computer Core: Standard Mainframe ----> Artificial General Intelligence (AGI) Core (Guaranteed to open the pod bay doors while within warranty period!)
+*     [Experimental Electrics] Electric Generator: Brayton Turbine ----> KTEC Thermoelectric
+*     [Fusion Power] Nuclear Reactor: Solid Core Reactor ----> Gas Core Reactor (3x power output)
+*     [Ultra-High Energy Physics] Plasma Thruster: Magnetoplasdynamic ----> Quantum Vacuum Plasma Thruster
+*     [Fusion Power] Thermal Turbojet: Atmospheric Thermal Jet ----> Hybrid Thermal Rocket (Basic version can only work in atmosphere, Upgraded version can toggle over to internal fuel)
+*     [Experimental Electrics] Heat Radiator: Mo Li Heat Pipe ----> Graphene Radiator
+*     [Antimatter Power] D-T Inertial Fusion Reactor ----> High-Q Intertial Fusion Reactor
+
 ## Have a Question?
 Check out the [FAQ] (wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the forum thread.
