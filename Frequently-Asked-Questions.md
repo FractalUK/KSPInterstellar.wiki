@@ -31,3 +31,7 @@ Oxidiser requires fuel crossfeed capable components or fuel lines in order to be
 In the base KSP game, rockets have specific impulses that vary between a sea level and vacuum rating, however the thrust of base game KSP engines is fixed.  That means fuel needs to be pumped into the engine faster on the ground compared to in space.  That isn't terribly realistic, real rocket engines pump fuel at the same rate, they simply have to deal with lower thrust on the ground and that is the way that the thermal rocket works as well.
 
 Once in space and even in the upper atmosphere, you will see much improved thrust.
+
+**How do I upgrade components**
+
+When you research the appropriate technology in the R&D center (see [[Home#technology]], any parts that you construct are automatically upgraded. Any upgradable parts that are on craft already in flight are not automatically upgraded; you can right click on them and upgrade them individually.
