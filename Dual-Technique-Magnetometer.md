@@ -3,4 +3,4 @@ A magnetometer is used to measure the magnetic field of a planetary body, it dis
 * **|B|:** Absolute magnitude of magnetic field strength, a measure of the overall magnetic field strength.
 * **B_r:**  Strength of the magnetic field pointing in the radial direction.
 * **B_T:**  Strength of the magnetic field pointing in the azimuthal direction (north->south perpendicular to the surface).
-* **Antimatter Flux:** The amount of antimatter available per second (shown in scientific notation).
+* **Antimatter Flux:** The amount of antimatter available per second (this number is reported in [scientific notation](http://en.wikipedia.org/wiki/Scientific_notation#E_notation)).
