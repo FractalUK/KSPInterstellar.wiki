@@ -2,6 +2,7 @@
 1. [Parts](#parts)
 1. [Resources](#resources)
 1. [Technology](#technology)
+1. [Guides](#guides)
 1. [Have a Question?](#have-a-question)
 
 ## Introduction
@@ -100,6 +101,20 @@ Some parts are only ever upgraded individually:
 
 * Alcubierre Drive: Standard Field Geometry → Advanced Field Geometry (Faster charging times and higher maximum speeds)
 * Computer Core: Standard Mainframe → Artificial General Intelligence (AGI) Core (Guaranteed to open the pod bay doors while within warranty period!)
+
+## Guides
+
+This is a fairly large and complicated mod, with a lot of interlocking subsystems. As such, it may be helpful to take a guided tour or two. These could be considered spoilers; you should perhaps attempt these yourself as the exploration of these systems is highly satisfying.
+
+(editor's note: we haven't written any guides yet, so I've just thought up some titles off the top of my head; feel free to pitch in and elaborate on them.)
+
+* [[Long-duration nuclear airplanes]]
+* [[Fusion SSTO spaceplanes]]
+* [[Ultra-light beamed-solar spacecraft]]
+* [[Ultra-light beamed-thermal launch craft]]
+* [[Antimatter infrastructure]]
+* [[Basic warp navigation]]
+* [[Advanced warp navigation]]
 
 ## Have a Question?
 Check out the [FAQ] (wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the forum thread.
