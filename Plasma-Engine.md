@@ -14,18 +14,18 @@ This is a table of the thrusts you will get from a plasma engine powered by one 
 * **Efficiency:** 72%
 
 ### Lithium
-* **Specific Impulse:** 6470s
+* **Specific Impulse:** 6,470s
 * **Efficiency:** 86%
 
 ### Monopropellant (Hydrazine)
-* **Specific Impulse:** 2803s
+* **Specific Impulse:** 2,803s
 * **Efficiency:** 52%
 
 ### Argon
-* **Specific Impulse:** 2491s
+* **Specific Impulse:** 2,491s
 * **Efficiency:** 76%
 
 
 ### Xenon
-* **Specific Impulse:** 1384s
+* **Specific Impulse:** 1,384s
 * **Efficiency:** 69%
