@@ -20,7 +20,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Electrical Generators](wiki/Electrical-Generators) - Takes power from a reactor and produces electrical energy.
 
 ### FTL Propulsion
-* [Alcubierre Drive](wiki/Alcubierre-Drive)
+* [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum
 
 ### Resource Detection
 * [Dual Technique Magnetometer](wiki/DT-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
