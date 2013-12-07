@@ -14,6 +14,38 @@ Reactors be upgraded, which increases both their power output and core temperatu
 
 ![Reactor Outputs](http://i.imgur.com/Sk6JrMS.png)
 
-### Tritium Breeding
+## Summary of Part Options
 
-Nuclear reactors can also be used to breed [Tritium](Tritium), an important isotope of Hydrogen used in nuclear fusion. Enabling tritium breeding requires a source of [Lithium](Tritium) on the ship, this Lithium will slowly be turned into Tritium. Tritium is used in fusion reactions; the [DT Vista Inertial Fusion Engine](DT Vista Inertial Fusion Engine) is currently the only component using fusion.
+### Activate/Deactivate/Toggle Reactor
+* **Available to:** Fusion Reactor, Antimatter Reactor
+* **EVA Only:** No
+
+Fusion and Antimatter Reactors can be started and shutdown at will.  Fusion reactors do require the available power to run their laser or they will immediately shutdown.
+
+### Enable/Disable Tritium Breeding
+* **Available to:** Fission Reactor, Fusion Reactor.
+* **EVA Only:** No
+
+Nuclear reactors can also be used to breed [Tritium](Tritium), an important isotope of Hydrogen used in nuclear fusion. Enabling tritium breeding requires a source of [Lithium](Tritium) on the ship, this Lithium will slowly be turned into Tritium.
+
+### Manual Restart/Shutdown
+* **Available to:** Fission Reactor
+* **EVA Only:** Yes
+
+Nuclear reactors require an EVA to turn off and restart.  Once the reactor has been shutdown, it will continue to produce a small amount of power for the next three days, this is from the radioactive decay of fission products inside the reactor.  The amount of power available will decay with a 9 hour half-life.  It is not safe to do anything further with the reactor until the decay heating period has ended.
+
+### Refuel ThF4/UF4
+* **Available to:** Fission Reactor
+* **EVA Only:** Yes
+
+This option is only available when the Fission Reactor is shutdown and the decay heating period has ended (see the Manual Restart/Shutdown section).
+
+It is possible to refuel the reactor whenever the reactor is less than 100% full of Actinides, though more fuel can be contained if the reactor is relatively free of Actinides.  Refueling transfers the fuel from an available container of the appropriate resource type in to the nuclear reactor.
+
+### Swap Fuel
+* **Available to:** Fission Reactor
+* **EVA Only:** Yes
+
+This option is only available when the Fission Reactor is shutdown and the decay heating period has ended (see the Manual Restart/Shutdown section) and the Reactor is (essentially) free of Actinides.
+
+This option changes the reactor from using UF4 Fuel to ThF4 fuel, or vice-versa.  In order to do this, you need not only a supply of the new fuel type but you also need some spare tank capacity of the old fuel type to put the old reactor fuel in.
