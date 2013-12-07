@@ -1,9 +1,9 @@
-1. [Introduction](/wiki#introduction)
-1. [Parts](/wiki#parts)
-1. [Resources](/wiki#resources)
-1. [Technology](/wiki#technology)
-1. [Guides](/wiki#guides)
-1. [Have a Question?](/wiki#have-a-question)
+1. [Introduction](wiki#introduction)
+1. [Parts](wiki#parts)
+1. [Resources](wiki#resources)
+1. [Technology](wiki#technology)
+1. [Guides](wiki#guides)
+1. [Have a Question?](wiki#have-a-question)
 
 ## Introduction
 
