@@ -34,7 +34,7 @@ Once in space and even in the upper atmosphere, you will see much improved thrus
 
 **How do I upgrade components?**
 
-When you research the appropriate technology in the R&D center (see [[Home#technology]], any parts that you construct are automatically upgraded. Any upgradable parts that are on craft already in flight are not automatically upgraded; you can right click on them and upgrade them individually.
+When you research the appropriate technology in the R&D center (see [[Home#technology]]), any parts that you construct are automatically upgraded. Any upgradable parts that are on craft already in flight are not automatically upgraded; you can right click on them and upgrade them individually.
 
 **How do you switch fuels in the nuclear reactor?**
 
