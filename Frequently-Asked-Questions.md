@@ -35,3 +35,7 @@ Once in space and even in the upper atmosphere, you will see much improved thrus
 **How do I upgrade components?**
 
 When you research the appropriate technology in the R&D center (see [[Home#technology]], any parts that you construct are automatically upgraded. Any upgradable parts that are on craft already in flight are not automatically upgraded; you can right click on them and upgrade them individually.
+
+**How do you switch fuels in the nuclear reactor?**
+
+See [[the reactor page||Reactors]] for all the details, but basically you eva and do a manual shutdown, then wait for the most dangerous daughter products to themselves decay away (a 9hr half-life), then you can refuel or swap fuels. Make sure you have enough room to put the uranium after it comes out of the reactor; the larger reactors need more than one tank's worth of space.
