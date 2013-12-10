@@ -1,12 +1,12 @@
-1. [[Will the science lab generate research when my ship isn't the active vessel?|Frequently-Asked-Questions#Will-the-science-lab-generate-research-when-my-ship-isnt-the-active-vessel]]
-1. [[Will my ship continue collect/produce antimatter while my collector/science lab isn't on the active vessel?|Frequently-Asked-Questions#Will-my-ship-continue-collect/produce-antimatter-while-my-collector/science-lab-isnt-on-the-active-vessel?]]
-1. [[I can't seem to connect the side node of the ISRU refinery to anything in the VAB even with part clipping enabled. Am I doing something wrong?|Frequently-Asked-Questions#I-cant-seem-to-connect-the-side-node-of-the-ISRU-refinery-to-anything-in-the-VAB-even-with-part-clipping-enabled-Am-I-doing something wrong]]
-1. [[I'd like to test out some ships without worrying about dissipating WasteHeat, how do I do this?|Frequently-Asked-Questions#Id-like-to-test-out-some-ships-without-worrying-about-dissipating-WasteHeat-how-do-I-do-this]]
-1. [[My fusion reactors won't start, what do I do?|Frequently-Asked-Questions#My-fusion-reactors-wont-start-what-do-I-do]]
-1. [[I have a refinery on the Mun and I'm trying to refuel my Aluminium Hybrid Rocket but I'm not getting any Oxidiser, why is this?|Frequently-Asked-Questions#I-have-a-refinery-on-the-Mun-and-Im-trying-to-refuel-my-Aluminium-Hybrid-Rocket-but-Im-not-getting-any-Oxidiser-why-is-this]]
-1. [[I've built a thermal rocket with a reactor on the launchpad but I'm not getting anywhere near the thrust it says in the table, why is this?|Frequently-Asked-Questions#Ive-built-a-thermal-rocket-with-a-reactor-on-the-launchpad-but-Im-not-getting-anywhere-near-the-thrust-it-says-in-the-table-why-is-this]]
-1. [[How do I upgrade components?|Frequently-Asked-Questions#How-do-I-upgrade-components]]
-1. [[How do you switch fuels in the nuclear reactor?|Frequently-Asked-Questions#!How-do-you-switch-fuels-in-the-nuclear-reactor]]
+1. [[Will the science lab generate research when my ship isn't the active vessel?|Frequently-Asked-Questions#will-the-science-lab-generate-research-when-my-ship-isnt-the-active-vessel]]
+1. [[Will my ship continue collect/produce antimatter while my collector/science lab isn't on the active vessel?|Frequently-Asked-Questions#will-my-ship-continue-collect/produce-antimatter-while-my-collector/science-lab-isnt-on-the-active-vessel?]]
+1. [[I can't seem to connect the side node of the ISRU refinery to anything in the VAB even with part clipping enabled. Am I doing something wrong?|Frequently-Asked-Questions#i-cant-seem-to-connect-the-side-node-of-the-isru-refinery-to-anything-in-the-vab-even-with-part-clipping-enabled-am-i-doing something wrong]]
+1. [[I'd like to test out some ships without worrying about dissipating WasteHeat, how do I do this?|Frequently-Asked-Questions#id-like-to-test-out-some-ships-without-worrying-about-dissipating-wasteheat-how-do-i-do-this]]
+1. [[My fusion reactors won't start, what do I do?|Frequently-Asked-Questions#my-fusion-reactors-wont-start-what-do-i-do]]
+1. [[I have a refinery on the Mun and I'm trying to refuel my Aluminium Hybrid Rocket but I'm not getting any Oxidiser, why is this?|Frequently-Asked-Questions#i-have-a-refinery-on-the-mun-and-im-trying-to-refuel-my-aluminium-hybrid-rocket-but-im-not-getting-any-oxidiser-why-is-this]]
+1. [[I've built a thermal rocket with a reactor on the launchpad but I'm not getting anywhere near the thrust it says in the table, why is this?|Frequently-Asked-Questions#ive-built-a-thermal-rocket-with-a-reactor-on-the-launchpad-but-im-not-getting-anywhere-near-the-thrust-it-says-in-the-table-why-is-this]]
+1. [[How do I upgrade components?|Frequently-Asked-Questions#how-do-i-upgrade-components]]
+1. [[How do you switch fuels in the nuclear reactor?|Frequently-Asked-Questions#how-do-you-switch-fuels-in-the-nuclear-reactor]]
 
 ## Will the science lab generate research when my ship isn't the active vessel?
 
