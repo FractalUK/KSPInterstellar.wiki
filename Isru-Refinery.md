@@ -1,9 +1,9 @@
 The In-Situ Resource Refinery is a wonder of compact technology. It has many uses:
 
 * [Anthraquinone Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Anthraquinone-Process)
-* [Electrolyse Aluminium](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Electrolyse-Aluminium)
-* [Electrolyse Water](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Electrolyse-Water)
-* [Monopropellant Production] ((https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Produce-Monopropellant)
+* [Electrolyse Aluminium](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolyse-aluminium)
+* [Electrolyse Water](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolyse-water)
+* [Monopropellant Production] ((https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#produce-monopropellant)
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
 * [Sabatier Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#begin-sabatier-isru)
 * [Uranium and Thorium Mining](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#mine-uraniumthorium)
