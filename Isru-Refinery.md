@@ -1,6 +1,9 @@
-The In-Situ Resource Refinery is a wonder of compact technology. It has four uses:
+The In-Situ Resource Refinery is a wonder of compact technology. It has many uses:
 
-* [Electrolysis](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#activate-electrolysis)
+* [Anthraquinone Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Anthraquinone-Process)
+* [Electrolyse Aluminium](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Electrolyse-Aluminium)
+* [Electrolyse Water](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Electrolyse-Water)
+* [Monopropellant Production] ((https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#Produce-Monopropellant)
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
 * [Sabatier Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#begin-sabatier-isru)
 * [Uranium and Thorium Mining](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#mine-uraniumthorium)
@@ -19,12 +22,12 @@ Discovered by Paul Sabatier in 1910, this chemical reaction combines hydrogen an
 
 At present the water is not available separately. It is instead electrolyzed, allowing the oxygen to be used as oxidizer and the hydrogen to be run automatically through the Sabatier process again to produce methane.
 
-### Electrolysis Aluminium
+### Electrolyse Aluminium
 * **Power Consumption:** 40 MW
 
 Aluminium electrolysis requires Alumina (Aluminium Oxide) and allows the prodution of Aluminium and Oxidiser.
 
-### Electrolysis Water
+### Electrolyse Water
 * **Power Consumption:** 40 MW
 
 Water electrolysis naturally requires the LqdWater resource and allows the production of LiquidFuel and Oxidiser.  Since water is mostly oxygen by mass, far more Oxidiser than LiquidFuel is produced.
