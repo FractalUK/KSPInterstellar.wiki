@@ -7,16 +7,10 @@ The In-Situ Resource Refinery is a wonder of compact technology. It has four use
 
 ## Summary of Part Options
 
-### Activate Electrolysis
-* **Power Consumption:** 40 MW
+### Anthraquinone Process
+* **Power Consumption:** 1 MW
 
-Electrolysis has a variety of functions depending upon the location in which you make use of it.  When splashed down in ocean, you can use the option to produce Hydrogen and Oxygen (LiquidFuel and Oxidiser) from the water in the ocean.
-
-Likewise, when landed on the water-ice surface of Vall, operation is the same as above.
-
-On Duna, electrolysis of water can also be performed but the water must also be baked out of the soil before the electrolysis can take place, this increases the energy cost of producing each ton of fuel by around 25% and consequently slows the process.
-
-On the Mun, Ike and Tylo, you will instead use Electrolysis to produce [Aluminum](Aluminum) and Oxygen from the local crust. This will provide fuel for the [Aluminum Hybrid Rocket](Aluminum-Hybrid-Rocket).
+The Anthraquinone Process is the mechanism for the production of Hydrogen Peroxide (H202) from Water.
 
 ### Begin Sabatier ISRU
 * **Power Consumption:** 40 MW
@@ -25,12 +19,27 @@ Discovered by Paul Sabatier in 1910, this chemical reaction combines hydrogen an
 
 At present the water is not available separately. It is instead electrolyzed, allowing the oxygen to be used as oxidizer and the hydrogen to be run automatically through the Sabatier process again to produce methane.
 
+### Electrolysis Aluminium
+* **Power Consumption:** 40 MW
+
+Aluminium electrolysis requires Alumina (Aluminium Oxide) and allows the prodution of Aluminium and Oxidiser.
+
+### Electrolysis Water
+* **Power Consumption:** 40 MW
+
+Water electrolysis naturally requires the LqdWater resource and allows the production of LiquidFuel and Oxidiser.  Since water is mostly oxygen by mass, far more Oxidiser than LiquidFuel is produced.
+
 ### Mine Uranium/Thorium
 * **Power Consumption:** 10 MW
 
 Dig Uranium or Thorium out of the ground and process it until useable [UF4](UF4) or [ThF4](ThF4) fuel. The rate at which the resources are extracted depends on the abundance of the resource in the area.
 
 Nuclear resource abundances can measured with a [Gamma Ray Spectrometer](Gamma Ray Spectrometer).
+
+### Produce Monopropellant
+* **Power Consumption:** 5 MW
+
+Uses the Pechiney-Ugine-Kuhlmann process to produce Monopropellant (Hydrazine) from Hydrogen Peroxide and Ammonia.
 
 ### Reprocess Nuclear Fuel
 * **Power Consumption:** 5 MW
