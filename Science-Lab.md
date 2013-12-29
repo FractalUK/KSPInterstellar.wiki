@@ -36,6 +36,20 @@ Note: this function will only work in career mode.
 
 Landing a lab on the surface of a celestial body will also grant an increased science rate.
 
+The following science multipliers apply:
+
+Duna, Eve, Ike, Gilly: 5
+Mun, Minmus: 2.5
+Jool, Tylo, Pol, Bop: 10
+Laythe, Vall: 12
+Eloo, Moho: 20
+Dres: 7.5
+Kerbin: 1
+Kerbol (Sun): 15
+
+The landing multiplier is 3 for Tylo, 2.5 for Eve and 2 for everything else.
+
+
 ### Reprocess Nuclear Fuel
 * **Power Consumption:** 5 MW
 
