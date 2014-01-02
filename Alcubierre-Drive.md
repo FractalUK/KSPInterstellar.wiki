@@ -9,7 +9,7 @@ Alcubierre drives are powered by [[Exotic Matter]]; the drive will automatically
 ### Advanced Warp Navigation
 The fact that the warp drive affects your physical location but does not change your momentum can be used to your advantage with clever jump techniques.
 
-If you jump toward your parent body, your orbit's periapsis will be closer to the body, and if you jump away from it your apoapsis will be even higher.  You can raise, lower, or circularize your orbit using zero fuel by properly timing your jumps.
+If you jump toward your parent body, your orbit's periapsis will be closer to the body, and if you jump away from it your apoapsis will be higher.  You can raise, lower, or circularize your orbit using zero fuel by properly timing your jumps.
 
 Similarly, you can perform a gravity-assisted capture using multiple jumps.  If you arrive at your target with too fast of a relative velocity to stabilize, you can slow yourself down by first warping to a point where your ship is close to the parent body and has a relative velocity that points directly away from it.  Let your ship get slowed down by gravity, then as you are close to leaving the planetary SoI, jump back directly toward the planet.  You can repeat this process indefinitely until you have a velocity slow enough to easily establish an orbit.
 
