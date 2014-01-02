@@ -24,4 +24,5 @@ The thermal turbojet can also be upgraded to a Hybrid rocket, at which point it 
 ![Thermal Rocket Thrust/Isp](http://i.imgur.com/Sk6JrMS.png)
 
 _To modify for LFO - multiply thrust by 2.67 and multiply Isp by 0.75._
+
 _To modify for Kethane or LqdMethane - multiply thrust by 1.79 and multiply Isp by 0.56._
