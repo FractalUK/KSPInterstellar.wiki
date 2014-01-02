@@ -11,9 +11,9 @@ The available options are:
 * Liquid fuel:  Superior specific impulse.
 * LFO: Much higher thrust due to the chemical reaction at the expense of a lower ISP.
 * Kethane:  Inferior less thrust and ISP than LFO, but no refining required.
-* LqdMethane:  <To do>
-* Water: <To do>
-* Ammonia: <To do>
+* LqdMethane:  (To do)
+* Water: (To do)
+* Ammonia: (To do)
 
 The thermal turbojet operates on a similar principle to the thermal rocket.  However, instead of an onboard reaction mass, it uses the atmosphere as propellant (either IntakeAtm or IntakeAir).  Thus, the thermal turbojet requires no fuel and can fly as long as the attached reactor has fuel, which can be several years in the case of a nuclear reactor.
 
