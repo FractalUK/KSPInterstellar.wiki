@@ -10,7 +10,7 @@ The thermal rocket nozzle can switch between different propellants on the fly.  
 The available options are:
 * Liquid fuel:  Superior specific impulse.
 * LFO: Much higher thrust due to the chemical reaction at the expense of a lower ISP.
-* Kethane:  Inferior less thrust and ISP than LFO, but no refining required.
+* Kethane:  Inferior thrust and ISP compared to LFO, but no refining required.
 * LqdMethane:  (To do)
 * Water: (To do)
 * Ammonia: (To do)
