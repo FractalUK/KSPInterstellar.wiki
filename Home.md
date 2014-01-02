@@ -36,46 +36,47 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
 
 ### Resource Gathering
-* [Antimatter Collectors](wiki/Antimatter-Collectors) - Gather Antimatter from radiation belts
-* [Atmospheric Scoop](wiki/Atmospheric-Scoop) - Scoop resources from the local atmosphere
-* [ISRU Refinery](wiki/ISRU-Refinery) - Resource gathering from planetary surfaces
+* [[Antimatter Collectors]] - Gather Antimatter from radiation belts
+* [[Atmospheric Scoop]] - Scoop resources from the local atmosphere
+* [[ISRU Refinery]] - Resource gathering from planetary surfaces
 * [Microwave Power Transmitter](wiki/Microwave Power Transmitter) - Transmit microwave beamed power
 * [Microwave Power Receivers](wiki/Microwave Power Receivers) - Receive microwave beamed power
-* [Science Lab](wiki/Science-Lab) - Perform science research, produce antimatter or centrifuge deuterium
+* [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Resource Storage
-* [Antimatter Containment Device](wiki/Antimatter-Contaiment-Device) - Store Antimatter
-* [Deuterium Tritium Tank](wiki/Deuterium-Tritium-Tank) - Store Deuterium and Tritium
+* [[Antimatter Containment Device]] - Store Antimatter
+* [[Deuterium Tritium Tank]] - Store Deuterium and Tritium
+* [[UF4 Tank]] and [[ThF4 Tank]] - Store fission fuels
 
 ### Science
-* [Computer Core](wiki/Computer-Core) - Computerised control part that can become artificially intelligent and perform its own science research.
-* [Science Lab](wiki/Science-Lab) - Perform science research, produce antimatter or centrifuge deuterium
+* [[Computer Core]] - Computerised control part that can become artificially intelligent and perform its own science research.
+* [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Thermal Management
-* [Radiators](wiki/Radiators) - Dissipate waste heat into space
+* [[Radiators]] - Dissipate waste heat into space
 
 ## Resources 
 
 ### Propellants
-* [Lithium](wiki/Lithium) - Used in the production of [tritium](Tritium), and also as an alternative propellant for Electric Engines.
-* [Argon](wiki/Argon) - Alternate noble gas propellant for ion drives. It offers superior specific impulse but lower thrust to the heavier Xenon.
+* [[Lithium]] - Used in the production of [tritium](Tritium), and also as an alternative propellant for Electric Engines.
+* [[Argon]] - Alternate noble gas propellant for ion drives. It offers superior specific impulse but lower thrust to the heavier Xenon.
 
 ### Fuels
-* [Antimatter](wiki/Antimatter) - Each unit represents 1mg of Anti-Hydrogen.  When combined with matter it violently annihilates, producing lots of energy to power your reactors if done in a controlled fashion or exploding with cataclysmic results if handled improperly.
-* [Deuterium](wiki/Deuterium) - Used in fusion engines and fusion reactors, produced via centrifuge at the [Science Lab](wiki/Science-Labs).
-* [Tritium](wiki/Tritium) - Used in fusion engines and fusion reactors, produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
-* [UF4](wiki/UF4) - Uranium Tetraflouride, fuel for powering nuclear reactors
-* [ThF4](wiki/ThF4) - Thorium Tetraflouride, alternative fuel for powering nuclear reactors
-* [Aluminum](wiki/Aluminum) - fuel component of the [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket)
+* [[Antimatter]] - Each unit represents 1mg of Anti-Hydrogen.  When combined with matter it violently annihilates, producing lots of energy to power your reactors if done in a controlled fashion or exploding with cataclysmic results if handled improperly.
+* [[Deuterium]] - Used in fusion engines and fusion reactors, produced via centrifuge at the [[Science Lab]].
+* [[Tritium]] - Used in fusion engines and fusion reactors, produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
+* [[UF4]] - Uranium Tetraflouride, fuel for powering nuclear reactors
+* [[ThF4]] - Thorium Tetraflouride, alternative fuel for powering nuclear reactors
+* [[Aluminum]] - fuel component of the [[Aluminum Hybrid Rocket]]
 
 ### Other Resources
 
-* [Actinides](wiki/Actinides) - Heavy actinide wastes produced by fission reactors, this stuff is the nasty nuclear waste, it cannot be removed from reactors, the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](wiki/UF4) or [ThF4](wiki/ThF4)) and [DepletedFuels](wiki/DepletedFuels).
-* [DepletedFuels](wiki/DepletedFuels) - Waste containing some highly radioative but short lived fission products and non-fissionable heavy elements
-* [ExoticMatter](wiki/ExoticMatter) - produced by the [Alcubierre Drive](wiki/Alcubierre-Drive) and consumed on every jump
-* [ThermalPower](wiki/ThermalPower) - All reactors produce heat, which you can then use in several ways
-* [MegaJoules](wiki/MegaJoules) - Electrical generators consume ThermalPower to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [Alcubierre Drive](wikiAlcubierre-Drive) to consume as much energy as you want to feed it, but without starving other components.)
-* [WasteHeat](wiki/WasteHeat) - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the WasteHeat bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
+* [[Actinides]] - Heavy actinide wastes produced by fission reactors.  This stuff is the nasty nuclear waste; it cannot be removed from reactors, so the only way to get rid of it is to reprocess it into fresh nuclear fuel ([[UF4]] or [[ThF4]]) and [[Depleted Fuels]].
+* [[Depleted Fuels]] - Waste containing some highly radioactive but short lived fission products and non-fissionable heavy elements
+* [[Exotic Matter]] - produced by the [[Alcubierre Drive]] and consumed on every jump
+* [[Thermal Power]] - All reactors produce heat, which you can then use in several ways
+* [[MegaJoules]] - Electrical generators consume Thermal Power to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [[Alcubierre Drive]] to consume as much energy as you want to feed it without starving other components.)
+* [[Waste Heat]] - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the [[Waste Heat]] bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
 
 ## Technology
 
@@ -118,4 +119,4 @@ This is a fairly large and complicated mod, with a lot of interlocking subsystem
 * [[Advanced warp navigation]]
 
 ## Have a Question?
-Check out the [FAQ] (wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the forum thread.
+Check out the [FAQ](wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the forum thread.
