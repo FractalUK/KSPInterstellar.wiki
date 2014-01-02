@@ -1,14 +1,12 @@
-Generators convert the thermal power output by a reactor into electrical power. They generate both [Megajoules](MegaJoules) and stock [ElectricCharge](ElectricCharge) according to whatever is needed at the time (ElectricCharge is generated first).
+Generators convert the [[thermal power]] output by a [reactor](Reactors) into electrical power and waste heat. They generate both [[Megajoules]] and stock Electric Charge according to whatever is needed at the time (ElectricCharge is generated first).  Their efficiency determines what percentage of that thermal power is converted into electricity.  The rest becomes waste heat.
 
-The effectiveness of the electric generator is principally determined by its percentage of [Carnot efficiency](https://en.wikipedia.org/wiki/Heat_engine) parameter. An ideal heat engine generates power at the theoretical Carnot efficiency but only lower efficiences are achievable in practice. Typical heat engines in space use closed cycle [Brayton gas turbines](https://en.wikipedia.org/wiki/Brayton_cycle).
+The effectiveness of the electric generator is principally determined by its percentage of [Carnot efficiency](https://en.wikipedia.org/wiki/Heat_engine) parameter. An ideal heat engine generates power at the theoretical Carnot efficiency, but in practice they operate at a somewhat lesser efficiency.  Your true efficiency is dependent on the temperature of your reactor and the temperature of your [[radiators]].  The hotter your reactor and the colder your radiators are, the closer your efficiency will be to the maximum.
 
-Upgrading the electric generators changes them from Brayton Cycle Turbines to a solid state heat engine with no moving parts - this ups the efficiency considerably!
+Typical heat engines in space use closed cycle [Brayton gas turbines](https://en.wikipedia.org/wiki/Brayton_cycle).  These give a maximum theoretical efficiency of 24%.  Upgrading the electric generators changes them from Brayton Cycle Turbines to a solid state heat engine with no moving parts - this ups the theoretical efficiency to 60%!
+
+If you use a Fusion reactor, you can tweak the generator to a Direct Conversion generator instead.  Direct conversion generators are vastly superior to regular generators and offer a theoretical efficiency of 85%.  However, these generators only operate on charged particles, which are only produced by fusion reactors.
 
 **_This part must be connected directly to a reactor in order to function._**
 
-_Below is stats for SANDBOX Reactor/Generator combo's, output ratings are at 55%, 60% is possible but results may very based on atmosphere and number of radiators used._
+_Below are stats for upgraded Reactor/Generator combos.  Output ratings are at 55%.  Results may very based on atmosphere thickness and number of radiators used._
 ![Sandbox Reactors](http://i.imgur.com/tQuNwbD.jpg)
-
-**Pro Tip**
-
-AM Reactors require the same size Generator, but the Nuclear Reactors can use smaller sized Generators.  This can save several tons on a craft.  The reason being that the Generators are designed to work with the AM Reactors which produce far more power then the same size Nuclear Reactors, so larger Nuclear Reactors will work on smaller Generators.  _Just don't expect a 62.5cm Generator to work well on a 3.75m Nuclear Reactor....._
