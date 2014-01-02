@@ -2,9 +2,7 @@ Chemical fueled rockets derive their thrust from a chemical reaction that produc
 
 As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.
 
-The ISP of a thermal rocket is dependent on the temperature of the reactor.  The hotter the reactor, the higher the ISP becomes.  The amount of thrust a reactor provides is depends on both the power of the reactor and the ISP.  The higher the power, the more thrust it produces.  The higher the ISP, the less thrust it produces.  The exact relation is given by the equation
-`P=1/2 * F * ISP * G0`
-where P is the power of the engine, F is the thrust it provides, ISP is it's ISP, and G0 is the force of gravity at Earth's or Kerbin's surface (9.81 m/s^2).
+The ISP of a thermal rocket is dependent on the temperature of the reactor.  The hotter the reactor, the higher the ISP becomes.  The amount of thrust a reactor provides is depends on both the power of the reactor and the ISP.  The higher the power, the more thrust it produces.  The higher the ISP, the less thrust it produces.  The exact relation is given by the equation `P=1/2 * F * ISP * G0`, where P is the power of the engine, F is the thrust it provides, ISP is it's ISP, and G0 is the force of gravity at Earth's or Kerbin's surface (9.81 m/s^2).
 
 The thermal rocket nozzle can switch between different propellants on the fly.  Each option provides different levels of thrust and ISP.  They all obey the same formula given above, with one exception.  The power of the LFO reaction is higher than the power of the reactor due to the additional chemical reaction between the liquid fuel and oxidizer.
 The available options are:
