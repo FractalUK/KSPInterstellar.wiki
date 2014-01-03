@@ -48,4 +48,4 @@ When you research the appropriate technology in the R&D center (see [[Home#techn
 
 ## How do you switch fuels in the nuclear reactor?
 
-See [[the reactor page||Reactors]] for all the details, but basically you eva and do a manual shutdown, then wait for the most dangerous daughter products to themselves decay away (a 9hr half-life), then you can refuel or swap fuels. Make sure you have enough room to put the uranium after it comes out of the reactor; the larger reactors need more than one tank's worth of space.
+See [[the reactor page|Reactors]] for all the details, but basically you eva and do a manual shutdown, then wait for the most dangerous daughter products to themselves decay away (a 9hr half-life), then you can refuel or swap fuels. Make sure you have enough room to put the uranium after it comes out of the reactor; the larger reactors need more than one tank's worth of space.
