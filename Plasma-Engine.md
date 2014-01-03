@@ -12,20 +12,24 @@ This is a table of the thrusts you will get from a plasma engine powered by one 
 ### Liquid Fuel (Hydrogen)
 * **Specific Impulse:** 11,213s
 * **Efficiency:** 72%
+* **Thrust:** 13.5 kN per gigawatt
 
 ### Lithium
 * **Specific Impulse:** 6,470s
 * **Efficiency:** 86%
+* **Thrust:** (TBD)
 
 ### Monopropellant (Hydrazine)
 * **Specific Impulse:** 2,803s
 * **Efficiency:** 52%
+* **Thrust:** (TBD)
 
 ### Argon
 * **Specific Impulse:** 2,491s
 * **Efficiency:** 76%
-
+* **Thrust:** (TBD)
 
 ### Xenon
 * **Specific Impulse:** 1,384s
 * **Efficiency:** 69%
+* **Thrust:** (TBD)
