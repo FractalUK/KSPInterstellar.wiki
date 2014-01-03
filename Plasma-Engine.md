@@ -18,9 +18,16 @@ The plasma engine can use multiple types of fuels.  You can toggle between Liqui
 
 The plasma engine is not perfectly efficient at turning electricity into thrust.  The different propellants have different efficiencies.  This determines how much of the consumed power is converted into thrust.  It also determines how much [[Waste Heat]] the plasma engine produces - the less efficient the propellant, the more energy is wasted as heat.
 
-This is a table of the thrusts you will get from a plasma engine powered by one reactor+generator in all the upgrade configurations, i.e. no upgraded parts, just the reactor upgraded, just the generator upgraded and both parts upgraded. This list is by no means exhaustive of the possible combinations you might have. 
+This is a table of the thrusts you will get from a plasma engine powered by one reactor+generator in all the upgrade configurations, i.e. no upgraded parts, just the reactor upgraded, just the generator upgraded and both parts upgraded. This list is by no means exhaustive of the possible combinations you might have.
 
 ![thrusts](http://i.imgur.com/UKLJD4y.png)
+
+## Using the Plasma Engine
+Before you unlock [[antimatter reactors|Reactors]], it is very difficult to get a decent amount of thrust from a plasma thruster.  The best possible case - using Xenon, an upgraded [[fusion reactor|Reactors]] burning pure [[He-3|Helium-3]], and an upgraded [[direct conversion generator|Electrical Generators]] - will only produce 32 kN of thrust.  In this configuration, it has half the thrust of a LV-N and a bit less than twice the ISP.  When using fission reactors, the performance is utterly abysmal.
+
+However, this does not mean plasma engines are useless until you unlock antimatter.  In fact, it is fairly simple to run a plasma engine using nothing but [[microwave-beamed power|Microwave Power Transceiver]]. By setting up a simple power transmission network, it is possible to get decent levels of thrust using nothing but unupgraded nuclear reactors in orbit.  If you are having trouble getting significant levels of thrust, don't be afraid to swap to lower-ISP, higher-thrust fuels.  All the available fuels beat every stock engine except the ion engine in ISP, so they are still superior in performance.  Lithium and Liquid fuel both beat even the Ion engine in ISP.
+
+Once you unlock upgraded Antimatter reactors, antimatter [[thermal rockets|Thermal Rocket Nozzle and Thermal Turbojet]] will actually have better ISP than liquid-fueled plasma engines.  However, plasma engines will unlock the quantum vacuum upgrade at the same time, and thus plasma engines will continue to be useful even in the very late endgame.
 
 ## Propellants
 ### Liquid Fuel (Hydrogen)
