@@ -1,3 +1,11 @@
+* **62.5 cm Nozzle:** 0.11 t
+* **1.25 m Nozzle:** 0.4 t
+* **2.5 m Nozzle:** 1.5 t
+* **3.75 m Nozzle:** 3 t
+
+* *1.25 m Turbojet:** (TBD)
+* *2.5 m Turbojet:** (TBD)
+
 Chemical-fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [[reactor|(Reactors]]; they derive their thrust from the high temperature of the reactor.
 
 As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
