@@ -29,40 +29,40 @@ ALL radiators are less effective in space, so be sure to test your craft in both
 
 ### Small Inline Radiator
 * **Mass:** 0.05 t
-* **Maximum Temperature:** 970 K / 3500 K
 * **Maximum Heat Radiated:** 0.063 MW / 10.636 MW
+* **Maximum Temperature:** 970 K / 3500 K
 * **Radiator Area:** 1.25
 * **Convection Bonus:** 20x
 
 ### Medium Inline Radiator
 * **Mass:** 0.2 t
-* **Maximum Temperature:** 1350 K / 3500 K
 * **Maximum Heat Radiated:** 0.942 MW / 42.546 MW
+* **Maximum Temperature:** 1350 K / 3500 K
 * **Radiator Area:** 5
 * **Convection Bonus:** 20x
 
 ### Large Inline Radiator
 * **Mass:** 0.8 t
-* **Maximum Temperature:** 1350 K / 3500 K
 * **Maximum Heat Radiated:** 3.767 MW / 170.182 MW
+* **Maximum Temperature:** 1350 K / 3500 K
 * **Radiator Area:** 20
 * **Convection Bonus:** 20x
 
 ### Small Radiator
 * **Mass:** 0.005 t
-* **Maximum Temperature:** 1350 K / 3500 K
 * **Maximum Heat Radiated:** 18.834 MW / 850.91 MW
+* **Maximum Temperature:** 1350 K / 3500 K
 * **Radiator Area:** 100
 
 ### Medium Radiator
 * **Mass:** 0.005 t
-* **Maximum Temperature:** 1350 K / 3500 K
 * **Maximum Heat Radiated:** 75.337 MW / 3,403.64 MW
+* **Maximum Temperature:** 1350 K / 3500 K
 * **Radiator Area:** 400
 
 ### Large Radiator
 * **Mass:** 0.005 t
-* **Maximum Temperature:** 1350 K / 3500 K
 * **Maximum Heat Radiated:** 301.347 MW / 13,614.57 MW
+* **Maximum Temperature:** 1350 K / 3500 K
 * **Radiator Area:** 1600
 
