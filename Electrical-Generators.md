@@ -6,7 +6,7 @@ Typical heat engines in space use closed cycle [Brayton gas turbines](https://en
 
 If you use a Fusion reactor, you can tweak the generator to a Direct Conversion generator instead.  Direct conversion generators are vastly superior to regular generators and offer a theoretical efficiency of 85%.  However, these generators only operate on charged particles, which are only produced by fusion reactors.
 
-**_This part must be connected directly to a reactor in order to function._**
+**This part must be connected directly to a [[reactor|Reactors]] in order to function**
 
 _Below are stats for upgraded Reactor/Generator combos.  Output ratings are at 55%.  Results may very based on atmosphere thickness and number of radiators used._
 ![Sandbox Reactors](http://i.imgur.com/tQuNwbD.jpg)
