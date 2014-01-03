@@ -2,7 +2,6 @@
 * **1.25 m Nozzle:** 0.4 t
 * **2.5 m Nozzle:** 1.5 t
 * **3.75 m Nozzle:** 3 t
-
 * **1.25 m Turbojet:** (TBD)
 * **2.5 m Turbojet:** (TBD)
 
