@@ -7,11 +7,11 @@
 
 Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximize energy density in order to keep weight to a minimum.
 
-In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [thermal rockets and turbojets](Thermal Rocket Nozzle and Thermal Turbojet) to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
+In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [[thermal rockets and turbojets|Thermal Rocket Nozzle and Thermal Turbojet]] to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
 
 This pack includes three types of reactors in various sizes:
 
-* Nuclear reactors, powered by either [uranium tetraflouride](UF4) or [thorium tetraflouride](ThF4).  They provide long term amounts of low power.
+* Nuclear reactors, powered by either [[uranium tetraflouride|UF4]] or [[thorium tetraflouride|ThF4]].  They provide long term amounts of low power.
 * Fusion reactors, powered by [[deuterium]] and [[tritium]], requires MJ to start and operate the reaction laser.  They provide a medium amount of power but with a shorter lifetime.
 * Antimatter reactors, powered by (you guessed it) [[antimatter]].  They provide insane amounts of power but eat antimatter at an alarming rate.
 
@@ -39,7 +39,7 @@ A fusion reaction is more complex than a fission reaction to maintain.  Thus, fu
 
 Fusion reactors are unique in that in a portion of their power output is in the form of [[charged particles]] rather than [[thermal power]].  Charged particles are similar to thermal power, but they can only be used to generate electricity.  The conversion rate of charged particles to electricity is much more efficient than thermal power at a theoretical maximum efficiency of 85%.  In order to utilize charged particles, the attached generator must be a Direct Conversion generator, which can be set in the VAB.
 
-The ratio of thermal power to charged particles a fusion reactor produces is dependent on the fuel it uses.  By default, they come with a supply of [[Deuterium]] and [[Tritium]].  D/T produces 80% thermal power and 20% charged particles.  It is therefore a good combination to use as a thermal rocket, as the 80% thermal power can be used to power the rocket while the 20% charged particles are used generate the power needed to sustain the reaction.  If you have a supply of [[Helium-3]], you can also run the reactor in D/He-3 mode or pure He-3 mode.  D/He-3 mode offers 21% thermal power and 79% charged particles, which makes it much more efficient than D/T when making electricity.  A thermal rocket would not provide much thrust while D/He-3 mode, but a second generator may be attached instead to collect the thermal power, giving you more total electricity.  Pure He-3 mode produces 100% charged particles and so provides the most efficient way to generate electricity with fusion.  However, thermal rockets cannot be used with a He-3 reactor at all.
+The ratio of thermal power to charged particles a fusion reactor produces is dependent on the fuel it uses.  By default, they come with a supply of [[deuterium]] and [[tritium]].  D/T produces 80% thermal power and 20% charged particles.  It is therefore a good combination to use as a thermal rocket, as the 80% thermal power can be used to power the rocket while the 20% charged particles are used generate the power needed to sustain the reaction.  If you have a supply of [[helium-3]], you can also run the reactor in D/He-3 mode or pure He-3 mode.  D/He-3 mode offers 21% thermal power and 79% charged particles, which makes it much more efficient than D/T when making electricity.  A thermal rocket would not provide much thrust while D/He-3 mode, but a second generator may be attached instead to collect the thermal power, giving you more total electricity.  Pure He-3 mode produces 100% charged particles and so provides the most efficient way to generate electricity with fusion.  However, thermal rockets cannot be used with a He-3 reactor at all.
 
 All three fuel modes have the same core temperature and total power output.  Fuel and power consumption, however, is different.  D/He-3 fusion consumes the least amount of fuel mass per unit of power generated and requires 1.5x the power of D/T to sustain the reaction.  Pure He-3 is the most mass inefficient and requires 2x the power of D/T to sustain the reaction.  The fuel mode of a reactor can be swapped at any time, provided you have the fuel for it.
 
@@ -70,7 +70,7 @@ Fusion and Antimatter Reactors can be started and shutdown at will.  Fusion reac
 * **Available to:** Fission Reactor, Fusion Reactor.
 * **EVA Only:** No
 
-Nuclear reactors can also be used to breed [Tritium](Tritium), an important isotope of Hydrogen used in nuclear fusion. Enabling tritium breeding requires a source of [Lithium](Tritium) on the ship, this Lithium will slowly be turned into Tritium.
+Nuclear reactors can also be used to breed [[Tritium]], an important isotope of Hydrogen used in nuclear fusion. Enabling tritium breeding requires a source of [[Lithium]] on the ship, this Lithium will slowly be turned into Tritium.
 
 ### Manual Restart/Shutdown
 * **Available to:** Fission Reactor
