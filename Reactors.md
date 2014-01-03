@@ -1,6 +1,6 @@
-1. [Reactor Types](Reactors#Reactor Types)
-1. [Charts](Reactors#Charts)
-1. [Summary of Part Options](Reactors#Summary of Part Options)
+1. [Reactor Types](Reactors##Reactor Types)
+1. [Charts](Reactors##Charts)
+1. [Summary of Part Options](Reactors##Summary of Part Options)
 
 ## Overview
 
