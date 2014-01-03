@@ -53,8 +53,6 @@ All of the antimatter reactors are powerful enough to launch payloads to orbit u
 Powering these beasts requires [[antimatter]].  Antimatter is difficult to collect, and is the only resource that cannot be procured from the VAB.  It must be created in a science lab or collected by an orbital collector farm.  A thousand or so units of antimatter should be sufficient for most short-term missions.  Unlike fission or fusion reactors, antimatter reactors will only consume antimatter when necessary, so you can get by with very little if you only perform a small amount of burns.  It is recommended to provide a secondary power source such as a fission or fusion reactor in order to power the antimatter containment devices.  Otherwise, you are likely to burn up your entire antimatter supply powering the containment devices during the long transfers.
 
 ## Charts
-_TODO: Chart is outdated_
-
 ![Reactor Outputs](http://i.imgur.com/Sk6JrMS.png)
 ![Fusion Reactor Outputs](http://i.imgur.com/jNrLBZR.png)
 
