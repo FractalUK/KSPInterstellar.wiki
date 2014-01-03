@@ -59,7 +59,7 @@ Powering these beasts requires [[antimatter]].  Antimatter is difficult to colle
 _All outputs assume liquid fuel.  Visit the [[Thermal Rocket Nozzle and Thermal Turbojet]] page for a complete breakdown of different fuels_
 
 ## Part Stats
-_Fission reactor stats are for Uranium_
+_Fission reactor stats are for Uranium. To adjust for Thorium, multiply core temperature by 1.18 and power output by 1.38_
 ### 62.5 cm Fission Reactor
 * **Mass:** 0.3375 t (0.225 t dry)
 * **Resources:** 0.0225 m^3 [[UF4]] (0.1125 t)
