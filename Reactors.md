@@ -1,8 +1,9 @@
-1. [Reactor Types](Reactors##Reactor Types)
-1. [Charts](Reactors##Charts)
-1. [Summary of Part Options](Reactors##Summary of Part Options)
+1. [Overview](Reactors#Overview)
+1. [Reactor Types](Reactors#Reactor Types)
+1. [Charts](Reactors#Charts)
+1. [Summary of Part Options](Reactors#Summary of Part Options)
 
-## Overview
+# Overview
 
 Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximise energy density in order to keep weight to a minimum.
 
@@ -18,7 +19,7 @@ Reactor effectiveness is determined by two properties: Power -- which is simply 
 
 When upgraded, a reactor's power and core temperature both increase by a significant amount, along with fuel consumption to match.
 
-## Reactor Types
+# Reactor Types
 
 ### Fission Reactors
 Fission reactors are the first type of reactor you can unlock.  They have the lowest temperature and thermal power of all the reactors, but they balance out with their long-lasting stores of UF4 or ThF4.  Fission reactors can last a very long time without refueling.  The actinide waste can also be reprocessed using a refinery or a science lab to vastly increase their lifespan, and the reactors can be refueled to extend it indefinitely.  The fission reaction requires a minimum power level to sustain itself, and so these reactors cannot go below 30% power production unless they are shut off.
@@ -51,11 +52,11 @@ All of the antimatter reactors are powerful enough to launch payloads to orbit u
 
 Powering these beasts requires [[antimatter]].  Antimatter is difficult to collect, and is the only resource that cannot be procured from the VAB.  It must be created in a science lab or collected by an orbital collector farm.  A thousand or so units of antimatter should be sufficient for most short-term missions.  Unlike fission or fusion reactors, antimatter reactors will only consume antimatter when necessary, so you can get by with very little if you only perform a small amount of burns.  It is recommended to provide a secondary power source such as a fission or fusion reactor in order to power the antimatter containment devices.  Otherwise, you are likely to burn up your entire antimatter supply powering the containment devices during the long transfers.
 
-## Charts
+# Charts
 ![Reactor Outputs](http://i.imgur.com/Sk6JrMS.png)
 ![Fusion Reactor Outputs](http://i.imgur.com/jNrLBZR.png)
 
-## Summary of Part Options
+# Summary of Part Options
 
 ### Activate/Deactivate/Toggle Reactor
 * **Available to:** Fusion Reactor, Antimatter Reactor
