@@ -1,13 +1,13 @@
-1. [Overview](Reactors#Overview)
-1. [Reactor Types](Reactors#Reactor-Types)
-1. [Charts](Reactors#Charts)
-1. [Summary of Part Options](Reactors#Summary-of-Part-Options)
+1. [Overview](Reactors#overview)
+1. [Reactor Types](Reactors#reactor-types)
+1. [Charts](Reactors#charts)
+1. [Summary of Part Options](Reactors#summary-of-part-options)
 
 ## Overview
 
-Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximise energy density in order to keep weight to a minimum.
+Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximize energy density in order to keep weight to a minimum.
 
-In KSP Intersteller, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [thermal rockets and turbojets](Thermal Rocket Nozzle and Thermal Turbojet) to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
+In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [thermal rockets and turbojets](Thermal Rocket Nozzle and Thermal Turbojet) to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
 
 This pack includes three types of reactors in various sizes:
 
@@ -55,6 +55,7 @@ Powering these beasts requires [[antimatter]].  Antimatter is difficult to colle
 ## Charts
 ![Reactor Outputs](http://i.imgur.com/Sk6JrMS.png)
 ![Fusion Reactor Outputs](http://i.imgur.com/jNrLBZR.png)
+
 _All outputs assume liquid fuel.  Visit the [[Thermal Rocket Nozzle and Thermal Turbojet]] page for a complete breakdown of different fuels_
 
 ## Summary of Part Options
