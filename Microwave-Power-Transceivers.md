@@ -1,33 +1,8 @@
-1. [[Part Stats|Microwave-Power-Transceivers#part-stats]]
 1. [[Overview|Microwave-Power-Transceivers#overview]]
 1. [[Transmitting Power|Microwave-Power-Transceivers#transmitting-power]]
 1. [[Relaying Power|Microwave-Power-Transceivers#relaying-power]]
 1. [[Receiving Power|Microwave-Power-Transceivers#receiving-power]]
-
-## Part Stats
-### Small Receiver
-* **Mass:** 0.025 t
-* **Collector Area:** 0.75 m^2
-
-### Medium Phased Array Transceiver
-* **Mass:** 0.025 t
-* **Collector Area:** 4.9 m^2
-
-### Large Phased Array Transceiver
-* **Mass:** 0.025 t
-* **Collector Area:** 98.2 m^2
-
-### Small Thermal Receiver
-* **Mass:** 1 t
-* **Collector Area:** 1.5625 m^2
-
-### Medium Thermal Receiver
-* **Mass:** 2 t
-* **Collector Area:** 6.25 m^2
-
-### Large Thermal Receiver
-* **Mass:** 3.5 t
-* **Collector Area:** 14.0625 m^2
+1. [[Part Stats|Microwave-Power-Transceivers#part-stats]]
 
 ## Overview
 Microwave power transmission uses high-energy beams of microwaves to transmit electrical power over vast distances.  Any excess [[MegaJoules]] produced by a ship can be transmitted by a Microwave Transceiver set to transmit mode.  This power will be broadcast to all ships that have line-of-sight of the transmitting ship.  This power can be collected by a Microwave Transceiver set to receive mode, or the small dedicated receiver.  Additionally, you can set a transceiver to relay mode so that it acts as a relay, bouncing microwave beams off of them in order to give line-of-sight to vessels that could not otherwise see each other.
@@ -56,3 +31,28 @@ The efficiency of a receiver depends on three factors:  Distance, Angle, and Atm
 The angle your receiver is at also affects the efficiency.  A receiver is most effective when pointed directly at the transmitter or relay satellite.  For the transceivers, this is directly in front of the dish.  For thermal receivers, this is anywhere directly tangent to the side of the receiver.  It is a good idea to place multiple receivers on your vessel in order to catch power from all sides, unless you can guarantee that it will be facing in a certain direction at all times (e.g. a surface base).
 
 Finally, an atmosphere diminishes the effectiveness of microwave transmissions.  If your craft is in-atmosphere, the efficiency of the receivers will diminish.
+
+## Part Stats
+### Small Receiver
+* **Mass:** 0.025 t
+* **Collector Area:** 0.75 m^2
+
+### Medium Phased Array Transceiver
+* **Mass:** 0.025 t
+* **Collector Area:** 4.9 m^2
+
+### Large Phased Array Transceiver
+* **Mass:** 0.025 t
+* **Collector Area:** 98.2 m^2
+
+### Small Thermal Receiver
+* **Mass:** 1 t
+* **Collector Area:** 1.5625 m^2
+
+### Medium Thermal Receiver
+* **Mass:** 2 t
+* **Collector Area:** 6.25 m^2
+
+### Large Thermal Receiver
+* **Mass:** 3.5 t
+* **Collector Area:** 14.0625 m^2
