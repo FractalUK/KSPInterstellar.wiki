@@ -5,10 +5,12 @@
 * **1.25 m Turbojet:** (TBD)
 * **2.5 m Turbojet:** (TBD)
 
+## Overview
 Chemical-fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [[reactor|Reactors]]; they derive their thrust from the high temperature of the reactor.
 
-As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
+As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle and turbojet function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
 
+## Thermal Rocket Nozzles
 The ISP of a thermal rocket is dependent on the temperature of the reactor.  The hotter the reactor, the higher the ISP becomes.  The amount of thrust a reactor provides is depends on both the power of the reactor and the ISP.  The higher the power, the more thrust it produces.  The higher the ISP, the less thrust it produces.  The exact relation is given by the equation `P=1/2 * F * ISP * G0`, where P is the power of the engine, F is the thrust it provides, ISP is it's ISP, and G0 is the force of gravity at Earth's or Kerbin's surface (9.81 m/s^2).
 
 The thermal rocket nozzle can switch between different propellants on the fly.  Each option provides different levels of thrust and ISP.  They all obey the same formula given above, with one exception.  The power of the LFO reaction is higher than the power of the reactor due to the additional chemical reaction between the liquid fuel and oxidizer.
@@ -20,7 +22,10 @@ The available options are:
 * [[Water]]: Higher thrust and lower ISP compared to Kethane or [[LqdMethane]].
 * [[Ammonia]]: Slightly lower thrust and higher ISP compared to Kethane or [[LqdMethane]].
 
-The thermal turbojet operates on a similar principle to the thermal rocket.  However, instead of using an onboard reaction mass, it uses the atmosphere as propellant (either IntakeAtm or IntakeAir).  Thus, the thermal turbojet requires no fuel of it's own and can fly as long as the attached reactor has fuel, which can be several years in the case of a nuclear reactor.
+## Thermal Turbojets
+The thermal turbojet operates on a similar principle to the thermal rocket.  However, instead of using an onboard reaction mass, it uses the atmosphere as propellant.  Since they do not combust anything, they will function on any planetary body that has an atmosphere, regardless of whether it has oxygen.  Thus, the thermal turbojet requires no fuel of it's own and can fly as long as the attached reactor has fuel, which can be several years in the case of a nuclear reactor.  They will automatically throttle themselves based on the amount of intake air you are getting, so unlike regular turbojets they will not flame out under most conditions.
+
+Thermal turbojets use integrated turbomachinery in order to compress the incoming atmosphere.  This has the practical result of reducing the ISP but increasing the thrust.  This means that even though a nuclear thermal rocket has very low thrust, a nuclear thermal turbojet will have enough thrust to comfortably fly in-atmosphere.  The low ISP also means that the thermal turbojets do not function well at high altitudes, and thrust will drop off sharply as you run low on intake air.
 
 The thermal turbojet can also be upgraded to a hybrid thermal rocket, at which point it is capable of toggling to an internal fuel source.  In this mode, it functions identically to a thermal rocket nozzle.  This makes it the thermal equivalent of a RAPIER engine and is ideal for spaceplanes.
 
