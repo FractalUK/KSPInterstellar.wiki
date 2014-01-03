@@ -1,4 +1,12 @@
+1. [Reactor Types](Reactors#Reactor Types)
+1. [Charts](Reactors#Charts)
+1. [Summary of Part Options](Reactors#Summary of Part Options)
+
+## Overview
+
 Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximise energy density in order to keep weight to a minimum.
+
+In KSP Intersteller, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [thermal rockets and turbojets](Thermal Rocket Nozzle and Thermal Turbojet) to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
 
 This pack includes three types of reactors in various sizes:
 
@@ -9,6 +17,8 @@ This pack includes three types of reactors in various sizes:
 Reactor effectiveness is determined by two properties: Power -- which is simply the amount of [[thermal power]] they produce -- and core temperature, which determines the efficiency that [generators](Electrical Generators) operate and the specific impulse of attached [thermal rockets](Thermal Rocket Nozzle and Thermal Turbojet).  In general, antimatter reactors produce the more power than fusion reactors of the same size.  Likewise, fusion reactors produce more power than fission reactors.  Fusion reactors have higher core temperatures than fission reactors.  The core temperature of antimatter reactors depend on the size of the reactor.
 
 When upgraded, a reactor's power and core temperature both increase by a significant amount, along with fuel consumption to match.
+
+## Reactor Types
 
 ### Fission Reactors
 Fission reactors are the first type of reactor you can unlock.  They have the lowest temperature and thermal power of all the reactors, but they balance out with their long-lasting stores of UF4 or ThF4.  Fission reactors can last a very long time without refueling.  The actinide waste can also be reprocessed using a refinery or a science lab to vastly increase their lifespan, and the reactors can be refueled to extend it indefinitely.  The fission reaction requires a minimum power level to sustain itself, and so these reactors cannot go below 30% power production unless they are shut off.
