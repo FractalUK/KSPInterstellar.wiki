@@ -1,10 +1,10 @@
 1. [[Overview|Reactors#overview]]
 1. [[Reactor Types|Reactors#reactor-types]]
 1. [[Charts|Reactors#charts]]
+1. [[Part Stats|Reactors#part-stats]]
 1. [[Summary of Part Options|Reactors#summary-of-part-options]]
 
 ## Overview
-
 Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximize energy density in order to keep weight to a minimum.
 
 In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [[thermal rockets and turbojets|Thermal Rocket Nozzle and Thermal Turbojet]] to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
@@ -58,8 +58,84 @@ Powering these beasts requires [[antimatter]].  Antimatter is difficult to colle
 
 _All outputs assume liquid fuel.  Visit the [[Thermal Rocket Nozzle and Thermal Turbojet]] page for a complete breakdown of different fuels_
 
-## Summary of Part Options
+## Part Stats
+_Fission reactor stats are for Uranium_
+### 62.5 cm Fission Reactor
+* **Mass:** 0.3375 t (0.225 t dry)
+* **Resources:** 0.0225 m^3 [[UF4]] (0.1125 t)
+* **Core Temperature:** 1674 K / 11,590 K
+* **Power Output:** 1.5 MW / 4.5 MW
+* **Consumption:** 7.82e-6 m^3 per day / 2.35e-5 m^3 per day
+* **Lifetime at 30%:** 26 years 100 days / 8 years 277 days
+* **Lifetime at full power:** 7 years 322 days / 2 years 229 days
 
+### 1.25 m Fission Reactor
+* **Mass:** 2.5 t (1.5 t dry)
+* **Resources:** 0.2 m^3 [[UF4]] (1 t)
+* **Core Temperature:** 1674 K / 11,590 K
+* **Power Output:** 40 MW / 120 MW
+* **Consumption:** 8.31e-5 m^3 per day / 2.49e-4 m^3 per day
+* **Lifetime at 30%:** 21 years 357 days / 7 years 119 days
+* **Lifetime at full power:** 6 years 217 days / 2 years 72 days
+
+### 2.5 m Fission Reactor
+* **Mass:** 14 t (8 t dry)
+* **Resources:** 1.2 m^3 [[UF4]] (6 t)
+* **Core Temperature:** 1674 K / 11,590 K
+* **Power Output:** 500 MW / 1500 MW
+* **Consumption:** 1.04e-3 m^3 per day / 3.12e-3 m^3 per day
+* **Lifetime at 30%:** 10 years 196 days / 3 years 187 days
+* **Lifetime at full power:** 3 years 59 days / 1 years 20 days
+
+### 3.75 m Fission Reactor
+* **Mass:** 43 t (28 t dry)
+* **Resources:** 3 m^3 [[UF4]] (15 t)
+* **Core Temperature:** 1674 K / 11,590 K
+* **Power Output:** 3 GW / 9 GW
+* **Consumption:** 6.24e-3 m^3 per day / 0.0187 m^3 per day
+* **Lifetime at 30%:** 4 years 143 days / 1 year 169 days
+* **Lifetime at full power:** 1 year 116 days / 160 days
+
+### 62.5 cm Fusion Reactor
+* **Mass:** 0.2063 t (0.2 t dry)
+* **Resources:** 3.125 kg [[Deuterium]] (0.0031 t), 3.125 kg [[Tritium]] (0.0031 t)
+* **Core Temperature:** 10,394 K / 57,742 K
+* **Power Output:** 22 MW / 66 MW
+* **Consumption:** 5.51e-3 kg per day / 0.0165 kg per day
+* **Lifetime at 30%:** 10 years 131 days / 3 years 165 days
+* **Lifetime at full power:** 3 years 39 days / 1 year 13 days
+
+### 1.25 m Fusion Reactor
+* **Mass:** 1.55 t (1.5 t dry)
+* **Resources:** 25 kg [[Deuterium]] (0.025 t), 25 kg [[Tritium]] (0.025 t)
+* **Core Temperature:** 10,394 K / 57,742 K
+* **Power Output:** 175 MW / 575 MW
+* **Consumption:** 0.0438 kg per day / 0.131 kg per day
+* **Lifetime at 30%:** 10 years 155 days / 3 years 173 days
+* **Lifetime at full power:** 3 years 46 days / 1 year 16 days
+
+### 1.25 m Antimatter Reactor
+* **Mass:** 2 t
+* **Core Temperature:** 6698 K / 140,278 K
+* **Power Output:** 5 GW / 15 GW
+* **Consumption:** 0.1385 mg per second / 0.4155 mg per second
+* **Runtime on 1000 mg of Antimatter**: 2 hours 20 seconds / 40 minutes 7 seconds
+
+### 2.5 m Antimatter Reactor
+* **Mass:** 16 t
+* **Core Temperature:** 15,012 K / 409,977 K
+* **Power Output:** 40 GW / 120 GW
+* **Consumption:** 1.108 mg per second / 3.324 mg per second
+* **Runtime on 1000 mg of Antimatter**: 15 minutes 3 seconds / 5 minutes 1 second
+
+### 3.75 m Antimatter Reactor
+* **Mass:** 54 t
+* **Core Temperature:** 22,922 K / 646,146 K
+* **Power Output:** 135 GW / 405 GW
+* **Consumption:** 3.7395 mg per second / 11.2185 mg per second
+* **Runtime on 1000 mg of Antimatter**: 4 minutes 27 seconds / 1 minute 29 seconds
+
+## Summary of Part Options
 ### Activate/Deactivate/Toggle Reactor
 * **Available to:** Fusion Reactor, Antimatter Reactor
 * **EVA Only:** No
