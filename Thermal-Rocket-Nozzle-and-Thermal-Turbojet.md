@@ -20,12 +20,13 @@ The thermal turbojet can also be upgraded to a Hybrid rocket, at which point it 
 **This part must be connected directly to a reactor in order to function**
 
 _TODO: Chart is outdated_
+
 ![Thermal Rocket Thrust/Isp](http://i.imgur.com/Sk6JrMS.png)
 
-_To modify for LFO - multiply thrust by 3.7 and multiply Isp by 0.6._
+_To modify for LFO - multiply thrust by 3.7 and multiply Isp by 0.6_
 
-_To modify for Kethane or [[LqdMethane]] - multiply thrust by 1.79 and multiply Isp by 0.56._
+_To modify for Kethane or [[LqdMethane]] - multiply thrust by 1.79 and multiply Isp by 0.56_
 
-_To modify for [[Water]] - multiply thrust by 2.13 and multiply Isp by 0.47.
+_To modify for [[Water]] - multiply thrust by 2.13 and multiply Isp by 0.47_
 
-_To modify for [[Ammonia]] - multiply thrust by 1.59 and multiply Isp by 0.63
+_To modify for [[Ammonia]] - multiply thrust by 1.59 and multiply Isp by 0.63_
