@@ -63,7 +63,8 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 ### Fuels
 * [[Antimatter]] - Each unit represents 1mg of Anti-Hydrogen.  When combined with matter it violently annihilates, producing lots of energy to power your reactors if done in a controlled fashion or exploding with cataclysmic results if handled improperly.
 * [[Deuterium]] - Used in fusion engines and fusion reactors, produced via centrifuge at the [[Science Lab]].
-* [[Tritium]] - Used in fusion engines and fusion reactors, produced in nuclear reactors via tritium breeding, which consumes [Lithium](Lithium).
+* [[Tritium]] - Used in fusion engines and fusion reactors, produced in nuclear reactors via tritium breeding, which consumes [[Lithium]].
+* [[Helium-3]] - Used in fusion reactors, produced via the natural decay of [[Tritium]].
 * [[UF4]] - Uranium Tetraflouride, fuel for powering nuclear reactors
 * [[ThF4]] - Thorium Tetraflouride, alternative fuel for powering nuclear reactors
 * [[Aluminum]] - fuel component of the [[Aluminum Hybrid Rocket]]
