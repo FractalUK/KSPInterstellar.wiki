@@ -1,0 +1,1 @@
+Microwave power transmission uses microwave beams in order to transmit power over vast distances.
