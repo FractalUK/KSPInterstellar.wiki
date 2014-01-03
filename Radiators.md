@@ -29,7 +29,7 @@ ALL radiators are less effective in space, so be sure to test your craft in both
 
 ### Small Inline Radiator
 * **Mass:** 0.05 t
-* **Maximum Temperature:** 1350 K / 3500 K
+* **Maximum Temperature:** 970 K / 3500 K
 * **Maximum Heat Radiated:** 0.063 MW / 10.636 MW
 * **Radiator Area:** 1.25
 * **Convection Bonus:** 20x
