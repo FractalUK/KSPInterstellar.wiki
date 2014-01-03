@@ -111,7 +111,7 @@ This is a fairly large and complicated mod, with a lot of interlocking subsystem
 * [[Long-duration nuclear airplanes]]
 * [[Fusion SSTO spaceplanes]]
 * [[Waste heat management]]
-* [[Ultra-light beamed-solar spacecraft]]
+* [[Microwave-beamed plasma spacecraft]]
 * [[Ultra-light beamed-thermal launch craft]]
 * [[Antimatter infrastructure]]
 * [[Basic warp navigation]]
