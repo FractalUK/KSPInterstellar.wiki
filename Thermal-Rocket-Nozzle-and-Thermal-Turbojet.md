@@ -1,4 +1,4 @@
-Chemical fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [reactor](Reactors); they derive their thrust from the high temperature of the reactor.
+Chemical-fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [[reactor|(Reactors]]; they derive their thrust from the high temperature of the reactor.
 
 As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
 
@@ -7,17 +7,17 @@ The ISP of a thermal rocket is dependent on the temperature of the reactor.  The
 The thermal rocket nozzle can switch between different propellants on the fly.  Each option provides different levels of thrust and ISP.  They all obey the same formula given above, with one exception.  The power of the LFO reaction is higher than the power of the reactor due to the additional chemical reaction between the liquid fuel and oxidizer.
 The available options are:
 * Liquid fuel:  Baseline
-* LFO: Much higher thrust due to the chemical reaction at the expense of a slightly lower ISP.
+* LFO: Much higher thrust due to the chemical reaction at the expense of a somewhat lower ISP.
 * Kethane:  Higher thrust than liquid fuel, but less ISP.  Less thrust and ISP compared to LFO.
 * [[LqdMethane]]:  Same as Kethane.
 * [[Water]]: Higher thrust and lower ISP compared to Kethane or [[LqdMethane]].
 * [[Ammonia]]: Slightly lower thrust and higher ISP compared to Kethane or [[LqdMethane]].
 
-The thermal turbojet operates on a similar principle to the thermal rocket.  However, instead of an onboard reaction mass, it uses the atmosphere as propellant (either IntakeAtm or IntakeAir).  Thus, the thermal turbojet requires no fuel and can fly as long as the attached reactor has fuel, which can be several years in the case of a nuclear reactor.
+The thermal turbojet operates on a similar principle to the thermal rocket.  However, instead of using an onboard reaction mass, it uses the atmosphere as propellant (either IntakeAtm or IntakeAir).  Thus, the thermal turbojet requires no fuel of it's own and can fly as long as the attached reactor has fuel, which can be several years in the case of a nuclear reactor.
 
-The thermal turbojet can also be upgraded to a Hybrid rocket, at which point it is capable of toggling to an internal fuel source.  In this mode, it functions identically to a thermal rocket nozzle.  This makes it the thermal equivalent of a RAPIER engine and is ideal for spaceplanes.
+The thermal turbojet can also be upgraded to a hybrid thermal rocket, at which point it is capable of toggling to an internal fuel source.  In this mode, it functions identically to a thermal rocket nozzle.  This makes it the thermal equivalent of a RAPIER engine and is ideal for spaceplanes.
 
-**This part must be connected directly to a reactor in order to function**
+**This part must be connected directly to a [[reactor|Reactors]] in order to function**
 
 _TODO: Chart is outdated_
 
