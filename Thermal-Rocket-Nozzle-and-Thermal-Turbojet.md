@@ -25,9 +25,6 @@ The thermal turbojet operates on a similar principle to the thermal rocket.  How
 The thermal turbojet can also be upgraded to a hybrid thermal rocket, at which point it is capable of toggling to an internal fuel source.  In this mode, it functions identically to a thermal rocket nozzle.  This makes it the thermal equivalent of a RAPIER engine and is ideal for spaceplanes.
 
 **This part must be connected directly to a [[reactor|Reactors]] in order to function**
-
-_TODO: Chart is outdated_
-
 ![Thermal Rocket Thrust/Isp](http://i.imgur.com/Sk6JrMS.png)
 
 _To modify for LFO - multiply thrust by 3.7 and multiply Isp by 0.6_
