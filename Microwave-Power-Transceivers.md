@@ -1,3 +1,27 @@
+### Small Receiver
+* **Mass:** 0.025 t
+* **Collector Area:** 0.75 m^2
+
+### Medium Phased Array Transceiver
+* **Mass:** 0.025 t
+* **Collector Area:** 4.9 m^2
+
+### Large Phased Array Transceiver
+* **Mass:** 0.025 t
+* **Collector Area:** 98.2 m^2
+
+### Small Thermal Receiver
+* **Mass:** 1 t
+* **Collector Area:** 1.5625 m^2
+
+### Medium Thermal Receiver
+* **Mass:** 2 t
+* **Collector Area:** 6.25 m^2
+
+### Large Thermal Receiver
+* **Mass:** 3.5 t
+* **Collector Area:** 14.0625 m^2
+
 Microwave power transmission uses high-energy beams of microwaves to transmit electrical power over vast distances.  Any excess [[MegaJoules]] produced by a ship can be transmitted by a Microwave Transceiver set to transmit mode.  This power will be broadcast to all ships that have line-of-sight of the transmitting ship.  This power can be collected by a Microwave Transceiver set to receive mode, or the small dedicated receiver.  Additionally, you can set a transceiver to relay mode so that it acts as a relay, bouncing microwave beams off of them in order to give line-of-sight to vessels that could not otherwise see each other.
 
 Thanks to the low weight of a transceiver or receiver, microwave-powered vessels will be much lower in weight compared to vessels that carry their own reactors.  This is especially beneficial for the [[Plasma Engine]], which otherwise offers very low thrust compared to the weight needed for the reactor to power it (unless you use antimatter).  A 3.75m fission reactor/generator combination weighs in at 31 tons.  By using microwave transmission, you can utilize the same or even more power than what such a combo would provide, yet still only have to carry a half-ton of receivers onboard your craft.  However, power networks require a lot more work in order to set up.
