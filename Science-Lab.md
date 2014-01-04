@@ -1,8 +1,8 @@
 Science Labs can do many things 
-* [Research Science](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#begin-research)
-* [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#reprocess-nuclear-fuel)
-* [Create Antimatter](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#activate-antimatter-factory)
-* [Centrifuge Deuterium](https://github.com/FractalUK/KSPInterstellar/wiki/Science-Lab#activate-centrifuge)
+* [[Research Science|Science Lab#begin-research]]
+* [[Reprocess Nuclear Fuel|Science-Lab#reprocess-nuclear-fuel]]
+* [[Create Antimatter|Science Lab#activate-antimatter-factory]]
+* [[Centrifuge Deuterium|Science-Lab#activate-centrifuge]]
 
 ## Summary of Part Options
 
