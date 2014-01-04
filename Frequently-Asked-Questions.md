@@ -7,7 +7,7 @@
 1. [[I've built a thermal rocket with a reactor on the launchpad but I'm not getting anywhere near the thrust it says in the table, why is this?|Frequently-Asked-Questions#ive-built-a-thermal-rocket-with-a-reactor-on-the-launchpad-but-im-not-getting-anywhere-near-the-thrust-it-says-in-the-table-why-is-this]]
 1. [[How do I upgrade components?|Frequently-Asked-Questions#how-do-i-upgrade-components]]
 1. [[How do you switch fuels in the nuclear reactor?|Frequently-Asked-Questions#how-do-you-switch-fuels-in-the-nuclear-reactor]]
-1. [[I have enough radiators to cool my ship, but my waste heat keeps going up!  What's wrong?|Frequently-Asked-Questions]]
+1. [[I added radiators to my ship, but my waste heat keeps going up!  What's wrong?|Frequently-Asked-Questions#i-added-radiators-to-my-ship-but-my-waste-heat-keeps-going-up--whats-wrong]]
 
 ## Will the science lab generate research when my ship isn't the active vessel?
 
