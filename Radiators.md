@@ -9,6 +9,7 @@ The amount of waste heat your craft generates is based on the energy it produces
 
 ## Radiators Necessary
 _Main Article: [[Waste Heat Management]]_
+
 If you want to be safe, a good rule of thumb is to have enough radiators to dissipate an equal amount of heat that your reactors will produce at 100% power.  The level of power reactors produce and radiators radiate can be found in the VAB.  In practice, you can usually get away with less radiators, especially if you are using only a thermal rocket nozzle.  Fission and fusion reactors run at a minimum of 30% power, so you should always have enough radiators to radiate that much power.  Antimatter reactors have no such minimum.  Solar panels produce half as much waste heat as they do electric charge (1 EC/s = 1 kW).  This amount is usually small enough that any radiator can handle it, unless you have an excessive amount of solar panels or you are very close to the sun.
 
 The collapsible radiator panels are designed to be effective in space, and thus radiate much more heat than the inline or radial radiators.  The inline and radial radiators are designed to be more effective at in-atmosphere cooling, and so get a large bonus to convection.  They are also usually sufficient to cool small solar-powered craft.
@@ -20,52 +21,52 @@ ALL radiators are less effective in space, so be sure to test your craft in both
 * **Mass:** 0.005 t
 * **Maximum Heat Radiated:** 0.013 MW / 2.127 MW
 * **Maximum Temperature:** 970 K / 3500 K
-* **Radiator Area:** 0.25
+* **Radiator Area:** 0.25 m^2
 * **Convection Bonus:** 20x
 
 ### Large Radial Radiator
 * **Mass:** 0.02 t
 * **Maximum Heat Radiated:** 0.050 MW / 8.509 MW
 * **Maximum Temperature:** 970 K / 3500 K
-* **Radiator Area:** 1
+* **Radiator Area:** 1 m^2
 * **Convection Bonus:** 20x
 
 ### Small Inline Radiator
 * **Mass:** 0.05 t
 * **Maximum Heat Radiated:** 0.063 MW / 10.636 MW
 * **Maximum Temperature:** 970 K / 3500 K
-* **Radiator Area:** 1.25
+* **Radiator Area:** 1.25 m^2
 * **Convection Bonus:** 20x
 
 ### Medium Inline Radiator
 * **Mass:** 0.2 t
 * **Maximum Heat Radiated:** 0.942 MW / 42.546 MW
 * **Maximum Temperature:** 1350 K / 3500 K
-* **Radiator Area:** 5
+* **Radiator Area:** 5 m^2
 * **Convection Bonus:** 20x
 
 ### Large Inline Radiator
 * **Mass:** 0.8 t
 * **Maximum Heat Radiated:** 3.767 MW / 170.182 MW
 * **Maximum Temperature:** 1350 K / 3500 K
-* **Radiator Area:** 20
+* **Radiator Area:** 20 m^2
 * **Convection Bonus:** 20x
 
 ### Small Radiator
 * **Mass:** 0.005 t
 * **Maximum Heat Radiated:** 18.834 MW / 850.91 MW
 * **Maximum Temperature:** 1350 K / 3500 K
-* **Radiator Area:** 100
+* **Radiator Area:** 100 m^2
 
 ### Medium Radiator
 * **Mass:** 0.005 t
 * **Maximum Heat Radiated:** 75.337 MW / 3,403.64 MW
 * **Maximum Temperature:** 1350 K / 3500 K
-* **Radiator Area:** 400
+* **Radiator Area:** 400 m^2
 
 ### Large Radiator
 * **Mass:** 0.005 t
 * **Maximum Heat Radiated:** 301.347 MW / 13,614.57 MW
 * **Maximum Temperature:** 1350 K / 3500 K
-* **Radiator Area:** 1600
+* **Radiator Area:** 1600 m^2
 
