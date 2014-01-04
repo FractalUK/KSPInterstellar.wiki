@@ -20,13 +20,17 @@ To figure out how many radiators you need, first you need to figure out what tem
 Example:  You have an unupgraded 1.25 fission reactor (40 MW @ 1674 K) and you would like to get at least 8 MW (20% efficiency, 32 MW of waste heat) of electricity out of it using an unupgraded generator (Theoretical 31% maximum efficiency).
 
 `Tc = (1 - E/Et) * Th
+
 Tc = (1 - 0.2/0.31) * 1674
+
 Tc = 594`
 
 You will need a radiator temperature of 594 K or lower.  To achieve that temperature, you will need enough radiator area to dissipate your waste heat at that temperature:
 
 `A = P / (o * e * T^4)
+
 A = 32,000,000 / (5.6704e-8 * 1 * 594^4)
+
 A = 4,533.05`
 
 You will need 4,533.05 m^2 of radiator area.  In order to achieve this, you will need 3 huge radiators (1600 m^2 area each for a total of 4800 m^2) or 12 medium radiators (400 m^2 each for a total of 4800 m^2)
