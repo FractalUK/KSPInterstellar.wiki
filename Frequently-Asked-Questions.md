@@ -7,6 +7,7 @@
 1. [[I've built a thermal rocket with a reactor on the launchpad but I'm not getting anywhere near the thrust it says in the table, why is this?|Frequently-Asked-Questions#ive-built-a-thermal-rocket-with-a-reactor-on-the-launchpad-but-im-not-getting-anywhere-near-the-thrust-it-says-in-the-table-why-is-this]]
 1. [[How do I upgrade components?|Frequently-Asked-Questions#how-do-i-upgrade-components]]
 1. [[How do you switch fuels in the nuclear reactor?|Frequently-Asked-Questions#how-do-you-switch-fuels-in-the-nuclear-reactor]]
+1. [[I have enough radiators to cool my ship, but my waste heat keeps going up!  What's wrong?|Frequently-Asked-Questions]]
 
 ## Will the science lab generate research when my ship isn't the active vessel?
 
@@ -49,3 +50,9 @@ When you research the appropriate technology in the R&D center (see [[Home#techn
 ## How do you switch fuels in the nuclear reactor?
 
 See [[the reactor page|Reactors]] for all the details, but basically you eva and do a manual shutdown, then wait for the most dangerous daughter products to themselves decay away (a 9hr half-life), then you can refuel or swap fuels. Make sure you have enough room to put the uranium after it comes out of the reactor; the larger reactors need more than one tank's worth of space.
+
+## I added radiators to my ship, but my waste heat keeps going up!  What's wrong?
+
+In all likelihood, nothing is wrong.  In version 0.9, waste heat mechanics were changed.  Prior to that, if you had enough radiators, your ship would never accumulate any waste heat at all.  Otherwise, your waste heat would accumulate slowly until you overheated.  When the version 0.9 came out, it was changed so that your radiators' temperature was dependent on your level of waste heat.  This means that you will gradually accumulate waste heat until your radiators heat up enough to dissipate the heat at the same rate as it is produced.
+
+If you have enough radiators for your ship, you will eventually reach thermal equilibrium and your waste heat level will stabilize.  You can visit [[Waste Heat Management]] for more details on how to determine how many radiators is enough.
