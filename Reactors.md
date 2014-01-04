@@ -32,6 +32,8 @@ Reactors can be shut down via an EVA.  They will also automatically shut down if
 
 Prior to being upgraded, fission reactors are difficult to use in thermal rockets.  The unupgraded 62.5cm and 1.25m reactors are inferior to the stock LV-N when used as thermal rockets.  They are best used to provide large amounts of electricity or to power thermal turbojets.  The 2.5m reactor is usually somewhat inferior to the LV-N when using Uranium, but can match it in effectiveness when using Thorium.  The 3.75m reactor is superior to the LV-N (albeit only when flying very heavy craft) using either fuel.  Once you upgrade the reactors, they are all superior to the LV-N (With exception, perhaps, to the tiny 62.5cm reactor)
 
+Reactors can also use [[thorium tetraflouride|ThF4]], using ThF4 gives increased power over UF4 but has drawbacks in that its output will decline over time meaning that it should not be used for unmanned long range craft.  Its increased performance comes with increase maintenance in the form of fuel reprocessing using the ISRU.  
+
 ### Fusion Reactors
 Fusion reactors are the second reactor type unlocked, and they serve as the mid-range reactor.  They provide more power to mass than nuclear reactors and have comparable core temperatures to the upgraded fission reactors (which are unlocked at the same time as fusion reactors).
 
