@@ -22,6 +22,8 @@ Protip:  You can use that giant, 28-ton reactor to your advantage.  By strapping
 ### Step 3: Launching relays
 In order to ensure your plasma craft will receive adequate power during your entire trip, you will need to place relays in orbit around Kerbin.  A triangle pattern of three relays set 120 degrees apart from each other is enough to ensure you will always have power.  The relays require only a transceiver set to relay mode, and so will be very light compared to the power satellites.
 
+![Illustration of proper relay configuration](http://i.imgur.com/DFkPjVr.png)
+
 For Kerbin, the minimum orbit for these relays is 600 km.  However, to give ourselves some margin for error, it's best to make the orbit at least 700 km.  This gives us about 5 degrees of leeway in our relay placement.  Feel free to increase that height even more if you are unsure about your ability to accurately place the relays.  You want the orbits of the satellites to be about equal in height, and you want them all to be as close to circular and equatorial as you can get.
 
 Bonus: If you want to be able to fire your engine at any point in the Mun's SoI, you will need to place at least one relay to give you power when the Mun is between you and Kerbin.  The best way to ensure you always have power is to place three relays in the same pattern as you made around Kerbin.  The minimum orbit for these relays is 200 km.
