@@ -23,6 +23,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped interial fusion engine
 * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust
 * [Plasma Engine](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
+* [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft
 
 ### Energy Production
 * [Reactors](wiki/Reactors) - Can be Fission, Fusion or Antimatter.
