@@ -1,0 +1,1 @@
+A solar sail is a method of propulsion that provides small amounts of thrust even during non-physical time warp.
