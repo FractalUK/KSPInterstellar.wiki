@@ -1,0 +1,1 @@
+An electrothermal rocket that provides more thrust than a plasma thruster forlower isp
