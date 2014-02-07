@@ -1,0 +1,9 @@
+Infrared telescopes are great for looking out across the universe to see what's out there; think [Hubble Space Telescope](https://en.wikipedia.org/wiki/Hubble_Space_Telescope). Like all good infrared telescopes, this one is cryogenicly cooled in order to boost sensitivity to low light levels; it thus requires a source of [[Liquid Helium]].
+
+There are two basic mission profiles:
+
+### Deep Field Survey
+This mission is quite simple: just put the telescope in orbit; your scientists use it to gradually accumulate science.
+
+### Direct Planetary Observation
+A very ambitious mission to use Kerbol's gravitational field as a focusing lens. Put the telescope into a 550AU (7500Gm) solar orbit in order to study the closest neighboring solar systems.
