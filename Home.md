@@ -47,8 +47,10 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[Antimatter Containment Device]] - Store Antimatter
 * [[Deuterium Tritium Tank]] - Store Deuterium and Tritium
 * [[UF4 Tank]] and [[ThF4 Tank]] - Store fission fuels
+* [[Helium Cryostat]] - holds [[Liquid Helium]] for cooling scientific instruments
 
 ### Science
+* [[IR Telescope]] - explore the [distant reaches of the universe](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
 * [[Computer Core]] - Computerised control part that can become artificially intelligent and perform its own science research.
 * [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 
@@ -72,6 +74,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 ### Other Resources
 
+* [[Liquid Helium]] - this is ordinary He4, used for cryogenic cooling of scientific instruments
 * [[Actinides]] - Heavy actinide wastes produced by fission reactors.  This stuff is the nasty nuclear waste; it cannot be removed from reactors, so the only way to get rid of it is to reprocess it into fresh nuclear fuel ([[UF4]] or [[ThF4]]) and [[Depleted Fuels]].
 * [[Depleted Fuels]] - Waste containing some highly radioactive but short lived fission products and non-fissionable heavy elements
 * [[Exotic Matter]] - produced by the [[Alcubierre Drive]] and consumed on every jump
