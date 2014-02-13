@@ -1,3 +1,3 @@
-Computer cores are 3.75m diameter parts that can act as a command module, have a small amount of SAS reaction wheel torque, are able to store up to 5000 science, and can be upgraded to an Artificial General Intelligence (AGI) core, capable of performing scientific research much like a science lab. Computer cores use 1MW of power if available initially, and use 5MW of power after being upgraded.
+Computer cores are 3.75m diameter parts that can act as a command module with a small amount of SAS reaction wheel torque. A computer core can be upgraded in-flight with Science to an Artificial General Intelligence (AGI) core capable of performing scientific research, much like a science lab, while retaining command module functions.
 
-Like Science labs, these are capable of transmitting and receiving scientific data.  Transmitted science data must be received within 30 minutes of transmission.
+If Megajoule power is available, a computer core will use 1MW and an AGI core will use 5MW.
