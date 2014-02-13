@@ -9,4 +9,4 @@ This mission is quite simple: just put the telescope in orbit; your scientists u
 A very ambitious mission to use Kerbol's gravitational field as a focusing lens. Put the telescope into a 550AU (7500Gm) solar orbit in order to study the closest neighboring solar systems.
 
 ### How to Use
-The IR Telescopr is known to have problems with switching vessels as switching vessels cause you to lose all efficency on the telescope recquering a eva to restore efficency of the telescope       
+The IR Telescopr is known to have problems with switching vessels as switching vessels cause you to lose all efficency on the telescope recquering a eva to restore efficency of the telescope. For the
