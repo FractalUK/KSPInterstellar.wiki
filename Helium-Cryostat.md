@@ -1,0 +1,1 @@
+A container which holds [[Liquid Helium]].  The rate at which it loses Liquid Helium depends on whether it has power or not.
