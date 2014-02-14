@@ -53,7 +53,7 @@ You can use an ISRU Refinery to turn your [Actinide waste](Actinides) back into 
 ### Uranium Ammonolysis
 * **Power Consumption:** 12 MW
 
-You can use an ISRU Refinery to convert [UF4](Uranium tetraflouride) and Ammonia into Uranium Nitride. 
+You can use an ISRU Refinery to convert [UF4](Uranium tetraflouride) and Ammonia into Uranium Nitride. The Fluorine is not stored during the process and is presumably vented.
 
 ### Stop Current Activity
 
