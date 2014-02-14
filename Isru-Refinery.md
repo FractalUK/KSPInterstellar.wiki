@@ -7,6 +7,7 @@ The In-Situ Resource Refinery is a wonder of compact technology. It has many use
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
 * [Sabatier Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#begin-sabatier-isru)
 * [Uranium and Thorium Mining](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#mine-uraniumthorium)
+* [Uranium Ammonolysis](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#uranium-ammonolysis)
 
 ## Summary of Part Options
 
@@ -48,6 +49,11 @@ Uses the Pechiney-Ugine-Kuhlmann process to produce Monopropellant (Hydrazine) f
 * **Power Consumption:** 5 MW
 
 You can use an ISRU Refinery to turn your [Actinide waste](Actinides) back into nuclear fuel. 80% of the Actinide waste becomes new fuel, either [UF4](UF4) or [ThF4](ThF4) and the remaining 20% becomes [DepletedFuels](DepletedFuels).  You must have somewhere to store the DepletedFuels in order to conduct fuel reprocessing.
+
+### Uranium Ammonolysis
+* **Power Consumption:** 12 MW
+
+You can use an ISRU Refinery to convert [UF4](Uranium tetraflouride) and Ammonia into Uranium Nitride. 
 
 ### Stop Current Activity
 
