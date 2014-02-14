@@ -1,0 +1,1 @@
+Used to cool scientific instruments such as the [[IR Telescope]].  This material is difficult to store as it is constantly boiling off, the temperature at which it does so varies depending on whether there the unit has sufficient power to keep itself cool.  Note that even powered units still have some Liquid Helium boil off.
