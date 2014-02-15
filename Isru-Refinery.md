@@ -1,4 +1,4 @@
-The In-Situ Resource Refinery is a wonder of compact technology. It has many uses:
+The In-Situ Resource Refinery and Inline Refinery are wonders of compact technology. They have many uses:
 
 * [Anthraquinone Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#anthraquinone-process)
 * [Electrolyse Aluminium](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolyse-aluminium)
@@ -6,8 +6,8 @@ The In-Situ Resource Refinery is a wonder of compact technology. It has many use
 * [Monopropellant Production] (https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#produce-monopropellant)
 * [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
 * [Sabatier Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#begin-sabatier-isru)
-* [Uranium and Thorium Mining](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#mine-uraniumthorium)
 * [Uranium Ammonolysis](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#uranium-ammonolysis)
+* [Resource Extraction](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#resource-extraction) (ISRU Only)
 
 ## Summary of Part Options
 
@@ -33,13 +33,6 @@ Aluminium electrolysis requires Alumina (Aluminium Oxide) and allows the produti
 
 Water electrolysis naturally requires the LqdWater resource and allows the production of LiquidFuel and Oxidiser.  Since water is mostly oxygen by mass, far more Oxidiser than LiquidFuel is produced.
 
-### Mine Uranium/Thorium
-* **Power Consumption:** 10 MW
-
-Dig Uranium or Thorium out of the ground and process it until useable [UF4](UF4) or [ThF4](ThF4) fuel. The rate at which the resources are extracted depends on the abundance of the resource in the area.
-
-Nuclear resource abundances can measured with a [Gamma Ray Spectrometer](Gamma Ray Spectrometer).
-
 ### Produce Monopropellant
 * **Power Consumption:** 5 MW
 
@@ -58,3 +51,22 @@ You can use an ISRU Refinery to convert [UF4](Uranium tetraflouride) and Ammonia
 ### Stop Current Activity
 
 Stops whatever the refinery is currently doing so you can select a different option.
+
+
+### Resource Extraction
+
+The ISRU can also extract a number of resources from a planets surface or ocean. The rate at which the resources are extracted depends on the abundance of the resource in the area.
+
+Nuclear resource abundances can measured with a [Gamma Ray Spectrometer](Gamma Ray Spectrometer). Similarly, oceanic resource abundance may be measured with a [Liquid Chromatograph Mass Spectrometer](LCMassSpectrometer).
+
+The power consumption depends on the resource being extracted:
+
+Resource | Power Consumption (Land) (MW) | Power Consumption (Ocean) (MW)
+:--: | :--: | :--: 
+Water | 40 | 0.001
+Ammonia | 30 | 0.1
+[Lithium](Lithium) | 40 | 40
+Aluminia | 10 | N/A
+[UF4](UF4) | 10 | 100
+[ThF4](ThF4) | 10 | 0.001
+
