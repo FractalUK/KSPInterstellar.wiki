@@ -20,7 +20,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 ### Conventional Propulsion
 * [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel
 * [Deinonychus 1D Liquid Methane/Oxygen Engine](wiki/Deinonychus-1D-Liquid-Methane-Oxygen-Engine) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
-* [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped interial fusion engine
+* [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped intertial fusion engine
 * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust
 * [Plasma Engine](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
 * [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft
@@ -44,9 +44,15 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Resource Storage
+* [[Ammonia Storage Tank]]
+* [[Water Storage Tank]]
 * [[Antimatter Containment Device]] - Store Antimatter
+* [[Small Antimatter Bottle]] - Store small amounts of Antimatter
 * [[Deuterium Tritium Tank]] - Store Deuterium and Tritium
-* [[UF4 Tank]] and [[ThF4 Tank]] - Store fission fuels
+* [[Deuterium Tritium Cryostat]] - Store Liquid Deuterium/Tritium at cryogenic temperatures
+* [[Lithium Tank]]
+* [[UF4 Tank]], [[ThF4 Tank]], or [[Uranium Nitride Tank]] - Store fission fuels
+* [[Helium-3 Tank]] - Store Helium-3
 * [[Helium Cryostat]] - holds [[Liquid Helium]] for cooling scientific instruments
 
 ### Science
