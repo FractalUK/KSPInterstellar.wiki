@@ -11,7 +11,7 @@ In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by ei
 
 This pack includes three types of reactors in various sizes:
 
-* Nuclear reactors, powered by either [[uranium tetraflouride|UF4]], [[thorium tetraflouride|ThF4]], or [[UraniumNitride|Uranium Nitride]].  They provide long term amounts of low power.
+* Nuclear reactors, powered by either [[uranium tetraflouride|UF4]], [[thorium tetraflouride|ThF4]], or [[Uranium Nitride]].  They provide long term amounts of low power.
 * Fusion reactors, powered by [[deuterium]] and [[tritium]], requires MJ to start and operate the reaction laser.  They provide a medium amount of power but with a shorter lifetime.
 * Antimatter reactors, powered by (you guessed it) [[antimatter]].  They provide insane amounts of power but eat antimatter at an alarming rate.
 
@@ -38,7 +38,7 @@ Reactors can also use [[thorium tetraflouride|ThF4]], using ThF4 gives increased
 
 **Tier 2: Particle Bed/Dusty Plasma Fission Reactors**
 
-The "Sethlans" Particle Bed Fission Reactors are new as of KSPI v.10.  The second tier of fission reactors uses [[UraniumNitride|Uranium Nitride]] as the fuel.
+The "Sethlans" Particle Bed Fission Reactors are new as of KSPI v.10.  The second tier of fission reactors uses [[Uranium Nitride]] as the fuel.
 
 ### Fusion Reactors
 Fusion reactors are the second reactor type unlocked, and they serve as the mid-range reactor.  They provide more power to mass than nuclear reactors and have comparable core temperatures to the upgraded fission reactors (which are unlocked at the same time as fusion reactors).
