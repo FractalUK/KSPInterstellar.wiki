@@ -1,0 +1,1 @@
+Alternate noble gas propellant for ion drives and [[plasma engines|Plasma Engine]]. It offers superior specific impulse but considerably lower thrust to the heavier Xenon.
