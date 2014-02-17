@@ -2,11 +2,11 @@ Infrared telescopes are great for looking out across the universe to see what's 
 
 There are two basic mission profiles:
 
-### Deep Field Survey
+### Mission 1: Deep Field Survey
 This mission is quite simple: just put the telescope in orbit; your scientists use it to gradually accumulate science.
 
-### Direct Planetary Observation
+### Mission 2: Direct Planetary Observation
 A very ambitious mission to use Kerbol's gravitational field as a focusing lens. Put the telescope into a STABLE  550AU (7500Gm) solar orbit (eccentricity less than 1) in order to study the closest neighboring solar systems. The gravitational lens experiment requires a manned capsule or a upgraded computer core.  The science generated is considerably more than is gained by a Deep Field Survey.
 
-### How to Use
+### How to Use & Potential Issues
 The IR telescope is known to have problems with switching vessels as switching vessels cause you to lose all efficiency on the telescope requiring a EVA to restore efficiency of the telescope.
