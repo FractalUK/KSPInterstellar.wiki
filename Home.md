@@ -45,15 +45,15 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 ### Resource Storage
 * [[Ammonia Storage Tank]]
-* [[Water Storage Tank]]
 * [[Antimatter Containment Device]] - Store Antimatter
-* [[Small Antimatter Bottle]] - Store small amounts of Antimatter
 * [[Deuterium Tritium Tank]] - Store Deuterium and Tritium
 * [[Deuterium Tritium Cryostat]] - Store Liquid Deuterium/Tritium at cryogenic temperatures
 * [[Lithium Tank]]
-* [[UF4 Tank]], [[ThF4 Tank]], or [[Uranium Nitride Tank]] - Store fission fuels
 * [[Helium-3 Tank]] - Store Helium-3
 * [[Helium Cryostat]] - holds [[Liquid Helium]] for cooling scientific instruments
+* [[Small Antimatter Bottle]] - Store small amounts of Antimatter
+* [[UF4 Tank]], [[ThF4 Tank]], or [[Uranium Nitride Tank]] - Store fission fuels
+* [[Water Storage Tank]]
 
 ### Science
 * [[IR Telescope]] - explore the [distant reaches of the universe](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
