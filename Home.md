@@ -39,7 +39,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 ### Resource Gathering
 * [[Antimatter Collectors]] - Gather Antimatter from radiation belts
 * [[Atmospheric Scoop]] - Scoop resources from the local atmosphere
-* [[ISRU Refinery]] - Resource gathering from planetary surfaces
+* [[ISRU Refinery]] (and Inline Refinery) - Resource gathering from planetary surfaces
 * [[Microwave Power Transceivers]] - Transmit or receive microwave beamed power
 * [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 
