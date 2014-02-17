@@ -12,3 +12,4 @@ The antimatter collectors do not need to be on the focused vessel to collect ant
 
 * A single properly placed collector in orbit of Kerbin can yield almost 4 AM per day.
 * A single properly placed collector in orbit of Jool can yield over 570 AM per day.
+* Multiple collectors can be placed on a craft to yield large amounts of AM, even in  Kerbin orbit.
