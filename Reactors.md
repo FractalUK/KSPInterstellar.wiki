@@ -11,7 +11,7 @@ In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by ei
 
 This pack includes three types of reactors in various sizes:
 
-* Nuclear reactors, powered by either [[uranium tetraflouride|UF4]] or [[thorium tetraflouride|ThF4]].  They provide long term amounts of low power.
+* Nuclear reactors, powered by either [[uranium tetraflouride|UF4]], [[thorium tetraflouride|ThF4]], or [[UraniumNitride|Uranium Nitride]].  They provide long term amounts of low power.
 * Fusion reactors, powered by [[deuterium]] and [[tritium]], requires MJ to start and operate the reaction laser.  They provide a medium amount of power but with a shorter lifetime.
 * Antimatter reactors, powered by (you guessed it) [[antimatter]].  They provide insane amounts of power but eat antimatter at an alarming rate.
 
@@ -22,7 +22,9 @@ When upgraded, a reactor's power and core temperature both increase by a signifi
 ## Reactor Types
 
 ### Fission Reactors
-Fission reactors are the first type of reactor you can unlock.  They have the lowest temperature and thermal power of all the reactors, but they balance out with their long-lasting stores of UF4 or ThF4.  Fission reactors can last a very long time without refueling.  The actinide waste can also be reprocessed using a refinery or a science lab to vastly increase their lifespan, and the reactors can be refueled to extend it indefinitely.  The fission reaction requires a minimum power level to sustain itself, and so these reactors cannot go below 30% power production unless they are shut off.
+Fission reactors are the first type of reactor you can unlock.  There are two tiers of fission reactors.  The first tier available are molten salt reactors which have low temperature and power generation, but longer reactor lifespans.  The second tier is unlocked later in the tech tree and are based on particle bed reactor design which feature higher temperatures and power generation capabilities which are inversely related to the reactor temp.  The second tier, when upgraded produces a large amount of charged particles.
+
+**Tier 1: Molten Salt Fission Reactors**  They have the lowest temperature and thermal power of all the reactors, but they balance out with their long-lasting stores of UF4 or ThF4.  Fission reactors can last a very long time without refueling.  The actinide waste can also be reprocessed using a refinery or a science lab to vastly increase their lifespan, and the reactors can be refueled to extend it indefinitely.  The fission reaction requires a minimum power level to sustain itself, and so these reactors cannot go below 30% power production unless they are shut off.
 
 The smaller reactors last longer than the larger ones.  However, the larger reactors have a better power to mass ratio, and so it is usually beneficial to use one larger reactor rather than several smaller reactors.
 
@@ -33,6 +35,10 @@ Reactors can be shut down via an EVA.  They will also automatically shut down if
 Prior to being upgraded, fission reactors are difficult to use in thermal rockets.  The unupgraded 62.5cm and 1.25m reactors are inferior to the stock LV-N when used as thermal rockets.  They are best used to provide large amounts of electricity or to power thermal turbojets.  The 2.5m reactor is usually somewhat inferior to the LV-N when using Uranium, but can match it in effectiveness when using Thorium.  The 3.75m reactor is superior to the LV-N (albeit only when flying very heavy craft) using either fuel.  Once you upgrade the reactors, they are all superior to the LV-N (With exception, perhaps, to the tiny 62.5cm reactor)
 
 Reactors can also use [[thorium tetraflouride|ThF4]], using ThF4 gives increased power over UF4 but has drawbacks in that its output will decline over time meaning that it should not be used for unmanned long range craft.  Its increased performance comes with increase maintenance in the form of fuel reprocessing using the ISRU.  
+
+**Tier 2: Particle Bed/Dusty Plasma Fission Reactors**
+
+The "Sethlans" Particle Bed Fission Reactors are new as of KSPI v.10.  The second tier of fission reactors uses [[UraniumNitride|Uranium Nitride]] as the fuel.
 
 ### Fusion Reactors
 Fusion reactors are the second reactor type unlocked, and they serve as the mid-range reactor.  They provide more power to mass than nuclear reactors and have comparable core temperatures to the upgraded fission reactors (which are unlocked at the same time as fusion reactors).
