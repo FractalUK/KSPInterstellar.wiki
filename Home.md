@@ -70,6 +70,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[Helium-3]] - Used in fusion reactors, produced via the natural decay of [[Tritium]].
 * [[UF4]] - Uranium Tetraflouride, fuel for powering nuclear reactors
 * [[ThF4]] - Thorium Tetraflouride, alternative fuel for powering nuclear reactors
+* [[Uranium Nitride]] - Used in particle bed fission reactors.
 * [[Aluminum]] - fuel component of the [[Aluminum Hybrid Rocket]]
 
 ### Other Resources
