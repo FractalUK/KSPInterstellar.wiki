@@ -1,4 +1,4 @@
-Antimatter Containment Devices are storage vessels for [[Antimatter]].  These tanks require [[MegaJoules]] to remain powered, the amount of which depends on how full the device is.  The devices are empty until filled using either a [[Science Lab]] or [[Antimatter Collector]].
+Antimatter Containment Devices are storage vessels for [[Antimatter]].  These tanks require [[MegaJoules]] to remain powered, the amount of which depends on how full the device is.  The devices are empty until filled using either a [[Science Lab]] or [[Antimatter Collectors]].
 
 If a tank contains Antimatter and becomes unpowered for long enough, it is likely to explode.
 
