@@ -2,9 +2,9 @@ _TODO: Add Pictures_
 
 This guide will help you build a basic microwave power network and a plasma spacecraft that isn't useless using only basic fission reactors and microwave transceivers.
 
-At first glance, the [[Plasma Engine]] seems to be rather lackluster when first unlocked.  When paired with an unupgraded [1.25m fission reactor](Reactors) and [generator](Electrical Generators) and fueled with Xenon, it produces equal thrust to the stock Ion Engine, but with less ISP and more weight.  Any other combination performs just as bad.
+At first glance, the [[Plasma Engine]] seems to be rather lackluster when first unlocked.  When paired with an un-upgraded [1.25m fission reactor](Reactors) and [generator](Electrical Generators) and fueled with Xenon, it produces equal thrust to the stock Ion Engine, but with less ISP and more weight.  Any other combination performs just as bad.
 
-However, that doesn't make the plasma engine useless.  Unupgraded fission reactors are far to heavy to carry around for the power they generate.  However, if you use [microwave transmission](Microwave Power Transceiver), _you don't have to!_  In fact, it is perfectly possible to build a plasma-powered spacecraft capable of flying to the Mun and back ten times in a row without refueling using nothing but unupgraded fission reactors and microwave transceivers.
+However, that doesn't make the plasma engine useless.  Un-upgraded fission reactors are far to heavy to carry around for the power they generate.  However, if you use [microwave transmission](Microwave Power Transceiver), _you don't have to!_  In fact, it is perfectly possible to build a plasma-powered spacecraft capable of flying to the Mun and back ten times in a row without refueling using nothing but un-upgraded fission reactors and microwave transceivers.
 
 Here's how.
 
@@ -29,16 +29,16 @@ For Kerbin, the minimum orbit for these relays is 600 km.  However, to give ours
 Bonus: If you want to be able to fire your engine at any point in the Mun's SoI, you will need to place at least one relay to give you power when the Mun is between you and Kerbin.  The best way to ensure you always have power is to place three relays in the same pattern as you made around Kerbin.  The minimum orbit for these relays is 200 km.
 
 ## Building and piloting the craft
-Congratulations! You now have a basic microwave power network.  It was a lot of work, but it will provide you with 2 gigawatts of power no matter where you are in Kerbin's orbit.  They will run out of fuel eventually, but they can be either reprocessed using a docked [refinery](ISRU refinery) or [[science lab]], or they can be deorbited and replaced with fresh satellites.  You can also upgrade your network by launching more satellites, and thanks to your relay system, it doesn't matter where you put them as long as they're in orbit.
+Congratulations! You now have a basic microwave power network.  It was a lot of work, but it will provide you with 2 gigawatts of power no matter where you are in Kerbin's orbit.  They will run out of fuel eventually, but they can be either reprocessed using a docked [refinery](ISRU refinery) or [[science lab]], or they can be de-orbited and replaced with fresh satellites.  You can also upgrade your network by launching more satellites, and thanks to your relay system, it doesn't matter where you put them as long as they're in orbit.
 
 Now that we've finished that, on to our craft.
 
 ### Step 4: Designing the craft
-This part is very simple.  We need a plasma engine, some radiators, some liquid fuel, a cockpit, and a few microwave receivers.  We'll start with liquid fuel.  We can use the MK-I or MK-II fuselage for our fuel.  The MK-I looks better, but the MK-II holds slightly more fuel with the same weight of tank.  Attached to that, we should add a cockpit on top and a 1.25m plasma engine on the bottom.
+This part is very simple.  We need a plasma engine, some radiators, some [liquid fuel](http://wiki.kerbalspaceprogram.com/wiki/Liquid_fuel), a cockpit, and a few microwave receivers.  We'll start with liquid fuel.  We can use the MK-I or MK-II fuselage for our fuel.  The MK-I looks better, but the MK-II holds slightly more fuel with the same weight of tank.  Attached to that, we should add a cockpit on top and a 1.25m plasma engine on the bottom.
 
 Next, we add some radiators.  We can get by with only two medium-sized radiators, as we don't have an onboard reactor and we can shut off the receivers when we aren't running the engine.
 
-Finally, we add the recievers.  We will need several of them to ensure that we get a good angle.  Spread them out so that most sides of the vessel are covered.
+Finally, we add the receivers.  We will need several of them to ensure that we get a good angle.  Spread them out so that most sides of the vessel are covered.
 
 ### Step 5: Flying the craft
 Flying a microwave-powered craft is simple.  You just have to be mindful of your receiver's angle, as it will affect the amount of power you will be receiving.
