@@ -1,0 +1,1 @@
+When all you need is a tiny amount of [[Antimatter]] then this is the container for you.  The Small Antimatter Bottle holds minuscule amounts of the resource.
