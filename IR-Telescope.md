@@ -16,7 +16,7 @@ To conduct this kind of mission, there are four criteria which must be satisfied
 
 1. The craft must have **either a manned capsule or an _upgraded_ [[Computer Core]]**.
 
-2. The craft must be in a **stable orbit around Kerbol** at a distance of at least 550 AU (7500Gm).  Orbital eccentricity should be close to 1.  If you travel out to this location using the [[Alcubierre Drive]] then this may mean having to scrub off over 9km/s of delta-v.  A suitably high-powered engine will be necessary.
+2. The craft must be in a **stable orbit around Kerbol** at a distance of at least 550 AU (equal to 7500Gm altitude from [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol)).  Orbital eccentricity should be approximately ~1 and there should be ~0 degree inclination.  If you travel out to this location using the [[Alcubierre Drive]] then this may mean having to scrub off over 9km/s of delta-v.  A suitably high-powered engine will be necessary.
 
 3. **[[Liquid Helium]]**.  Lots of it.  More than you might think.  Each active gravitational-lens telescope uses ~9.3 units per second when active.
 
