@@ -1,5 +1,7 @@
 Infrared telescopes are great for looking out across the universe to see what's out there. Like all good infrared telescopes, this one is cooled via a cryogenic process in order to boost sensitivity to low light levels; it thus requires a source of [[Liquid Helium]] which is stored in the [[Helium Cryostat]].
 
+The IR Telescope was added in KSPI v.10.
+
 There are two basic mission profiles:
 
 ## Mission 1: Deep Field Survey
@@ -23,4 +25,4 @@ To conduct this kind of mission, there are four criteria which must be satisfied
 Thanks to _xfrankie_ from the forums for this list.  Source: [KSPI Thread on the KSP forums] (http://forum.kerbalspaceprogram.com/threads/43839-0-23-KSP-Interstellar-%28Thermal-Helper-Solar-Sail-Impactors-Fusion%29-Version-0-10-3/page673).
 
 ## Potential Issues
-The IR telescope is known to have problems with switching vessels as switching vessels cause you to lose all efficiency on the telescope requiring a EVA to restore efficiency of the telescope.
+The IR telescope is known to have problems with switching vessels as switching vessels cause you to lose all efficiency on the telescope requiring a EVA to restore efficiency of the telescope.  Thus, the IR telescope only produces meaningful amounts of science when it is the active vessel and has a high efficiency percentage.
