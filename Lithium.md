@@ -1,0 +1,1 @@
+Lithium is used as a fuel for the [[plasma engines|plasma engine]] as well as a resource for creating [[Tritium]].
