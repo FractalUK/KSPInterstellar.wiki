@@ -59,6 +59,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[IR Telescope]] - explore the [distant reaches of the universe](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
 * [[Computer Core]] - Computerised control part that can become artificially intelligent and perform its own science research.
 * [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
+* [[Double-C Seismic Accelerometer]] - Preform impactor type experiments.  Replaces stock accelerometer function.
 
 ### Thermal Management
 * [[Radiators]] - Dissipate waste heat into space
