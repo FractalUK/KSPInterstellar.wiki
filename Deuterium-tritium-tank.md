@@ -1,1 +1,3 @@
 A small hexagonal container that can contain 100 units each of [deuterium](Deuterium) and [tritium](Tritium).  This container starts with 100/100 Deuterium and 0/100 Tritium.  Tritium can be produced in fission and fusion reactors by using the "Enable Tritium Breeding" option.  Breeding Tritium requires a supply of Lithium on hand.
+
+Note that, on a focused vessel, Tritium will decay into [Helium-3](Helium-3) with a half-life of 12 years.
