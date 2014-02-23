@@ -7,7 +7,7 @@ Since 10.0 released it is possible to preform impactor type experiments
 Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it.
 You will see message "Impact recorded, blablabla"
 5. Go to accelerometer probe, click on it - "Collect Impact Data"
-6. Transmit data(You need a lot of Electricity) or land probe on Kerbin and recover it to get science.
+6. Transmit data(You will need a lot of Electricity) or land probe on Kerbin and recover it to get science.
 
 The amount of science you get depends on the number of detectors you have and their position (more detectors will give you a bit more science beyond what one will give you).
 It's infinitely repeatable but the gains will get smaller with each impact, the result of that is on low science worlds, like Kerbin, only a few experiments are neccessary to get almost all the science that is practically available but distant, high science worlds, will be viable for a larger number of experiments.
@@ -32,7 +32,7 @@ Or 1312.5 science if you use six detectors(two on poles, four on equator on 0 90
 * Information about preformed impactor experimets is stored in WarpPlugin.cfg (not in save file). If you preform experiment and load savegame- science will be lost;
 * If you dislike your result or you lost it in quickload you can go to saves\savename\WarpPlugin.cfg and delete SEISMIC_SCIENCE_CELESTIALBODYNAME{--many lines--} and preform experiment on CELESTIALBODYNAME again. Backup this file and quicksave before you make changes;
 * The runway is a model so crashing into it doesn't generate the right behaviour. You need to crash into the ground;
-* If you want the stock science functionality of accelerometer back, go GameData\WarpPlugin\science.cfg and delete this:
-!MODULE[ModuleScienceExperiment]
-{
+* If you want the stock science functionality of accelerometer back, go GameData\WarpPlugin\science.cfg and delete this:<br>
+!MODULE[ModuleScienceExperiment]<br>
+{<br>
 }
