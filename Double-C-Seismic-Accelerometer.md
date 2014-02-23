@@ -3,7 +3,8 @@ Since 10.0 released it is possible to preform impactor type experiments
 1. Attach accelerometer(a little yellow stock science thing) on the probe.
 2. Land it (gently) on the surface
 3. Click  on accelerometer - "Record Seismic data". It will say "Surface will be monitored for impact events"
-4. Smash some spacecraft into the ground FOR THE SCIENCE! Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it.
+4. Smash some spacecraft into the ground FOR THE SCIENCE!<br>
+Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it.
 You will see message "Impact recorded, blablabla"
 5. Go to accelerometer probe, click on it - "Collect Impact Data"
 6. Transmit data(You need a lot of Electricity) or land probe on Kerbin and recover it to get science.
@@ -13,17 +14,19 @@ It's infinitely repeatable but the gains will get smaller with each impact, the 
 
 Here is Impactor Science Multipliers:
 
-DUNA EVE IKE GILLY multiplier = 7.5
-MUN MINMUS         multiplier = 5
-JOOL TYLO POL BOP  multiplier = 12.5
-LAYTHE VALL        multiplier = 15
-EELOO MOHO         multiplier = 25
-DRES               multiplier = 9.25
-KERBIN             multiplier = 0.5
+DUNA EVE IKE GILLY multiplier = 7.5<br>
+MUN MINMUS         multiplier = 5<br>
+JOOL TYLO POL BOP  multiplier = 12.5<br>
+LAYTHE VALL        multiplier = 15<br>
+EELOO MOHO         multiplier = 25<br>
+DRES               multiplier = 9.25<br>
+KERBIN             multiplier = 0.5<br>
 
-Max science for first impact with one detector is 50*multiplier. Max science for first impact with multiple detectors is 3.5*50*multiplier
+Max science for first impact with one detector is 50*multiplier.<br>
+Max science for first impact with multiple detectors is 3.5*50*multiplier
 
-For example, on Duna you can get 375 science for first impact, if you use one detector. Or 1312.5 science if you use six detectors(two on poles, four on equator on 0 90 180 270 longtitudes)
+For example, on Duna you can get 375 science for first impact, if you use one detector. <br>
+Or 1312.5 science if you use six detectors(two on poles, four on equator on 0 90 180 270 longtitudes)
 
 * Speed of impactor does not matter to science amount. It must be more than 40m/s.
 * Information about preformed impactor experimets is stored in WarpPlugin.cfg (not in save file). If you preform experiment and load savegame- science will be lost;
