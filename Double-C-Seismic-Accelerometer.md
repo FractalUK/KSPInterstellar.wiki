@@ -1,12 +1,12 @@
-Since 10.0 released it is possible to preform impactor type experiments
+Since 10.0 released it is possible to preform impactor type experiments.
 
 1. Attach accelerometer(a little yellow stock science thing) on the probe.
-2. Land it (gently) on the surface
-3. Click  on accelerometer - "Record Seismic data". It will say "Surface will be monitored for impact events"
+2. Land it (gently) on the surface.
+3. Click  on accelerometer - "Record Seismic data". It will say "Surface will be monitored for impact events".
 4. Smash some spacecraft into the ground FOR THE SCIENCE!<br>
-Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it. Impactor must be active vessel(you must to control it, not watching from the surface or orbit)
-You will see message "Impact recorded, science report cn now be accessed from one of your accelerometers deployed on this body"
-5. Go to accelerometer probe, click on it - "Collect Impact Data"
+Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it. Impactor must be active vessel (You have to control it when it crash, rather than watching from the surface or from orbit).
+You will see message "Impact recorded, science report cn now be accessed from one of your accelerometers deployed on this body".
+5. Go to accelerometer probe, click on it - "Collect Impact Data".
 6. Transmit data(You will need a lot of Electricity) or land probe on Kerbin and recover it to get science.
 
 The amount of science you get depends on the number of detectors you have and their position (more detectors will give you a bit more science beyond what one will give you).
