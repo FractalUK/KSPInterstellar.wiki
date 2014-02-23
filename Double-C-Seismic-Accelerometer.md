@@ -4,8 +4,8 @@ Since 10.0 released it is possible to preform impactor type experiments
 2. Land it (gently) on the surface
 3. Click  on accelerometer - "Record Seismic data". It will say "Surface will be monitored for impact events"
 4. Smash some spacecraft into the ground FOR THE SCIENCE!<br>
-Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it.
-You will see message "Impact recorded, blablabla"
+Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it. Impactor must be active vessel(you must to control it, not watching from the surface or orbit)
+You will see message "Impact recorded, science report cn now be accessed from one of your accelerometers deployed on this body"
 5. Go to accelerometer probe, click on it - "Collect Impact Data"
 6. Transmit data(You will need a lot of Electricity) or land probe on Kerbin and recover it to get science.
 
@@ -28,7 +28,7 @@ Max science for first impact with multiple detectors is 3.5*50*multiplier
 For example, on Duna you can get 375 science for first impact, if you use one detector. <br>
 Or 1312.5 science if you use six detectors(two on poles, four on equator on 0 90 180 270 longtitudes)
 
-* Speed of impactor does not matter to science amount. It must be more than 40m/s.
+* Speed and mass of impactor does not matter to science amount. Speed must be more than 40m/s.
 * Information about preformed impactor experimets is stored in WarpPlugin.cfg (not in save file). If you preform experiment and load savegame- science will be lost;
 * If you dislike your result or you lost it in quickload you can go to saves\savename\WarpPlugin.cfg and delete SEISMIC_SCIENCE_CELESTIALBODYNAME{--many lines--} and preform experiment on CELESTIALBODYNAME again. Backup this file and quicksave before you make changes;
 * The runway is a model so crashing into it doesn't generate the right behaviour. You need to crash into the ground;
