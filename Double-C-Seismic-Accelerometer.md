@@ -13,19 +13,17 @@ It's infinitely repeatable but the gains will get smaller with each impact, the 
 
 Here is Impactor Science Multipliers:
 
-DUNA EVE IKE GILLY multiplier = 7.5;
-MUN MINMUS         multiplier = 5;
-JOOL TYLO POL BOP  multiplier = 12.5;
-LAYTHE VALL        multiplier = 15;
-EELOO MOHO         multiplier = 25;
-DRES               multiplier = 9.25;
-KERBIN             multiplier = 0.5;
+DUNA EVE IKE GILLY multiplier = 7.5
+MUN MINMUS         multiplier = 5
+JOOL TYLO POL BOP  multiplier = 12.5
+LAYTHE VALL        multiplier = 15
+EELOO MOHO         multiplier = 25
+DRES               multiplier = 9.25
+KERBIN             multiplier = 0.5
 
-Max science for first impact with one detector is 50*multiplier
-Max science for first impact with multiple detectors is 3.5*50*multiplier
+Max science for first impact with one detector is 50*multiplier. Max science for first impact with multiple detectors is 3.5*50*multiplier
 
-For example, on Duna you can get 375 science for first impact, if you use one detector;
-Or 1312.5 science if you use six detectors(two on poles, four on equator on 0 90 180 270 longtitudes)
+For example, on Duna you can get 375 science for first impact, if you use one detector. Or 1312.5 science if you use six detectors(two on poles, four on equator on 0 90 180 270 longtitudes)
 
 * Speed of impactor does not matter to science amount. It must be more than 40m/s.
 * Information about preformed impactor experimets is stored in WarpPlugin.cfg (not in save file). If you preform experiment and load savegame- science will be lost;
