@@ -7,20 +7,20 @@
 
 ## Introduction
 
-KSP Interstellar is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilising In-Situ resources to expand the reach of Kerbal civilisation.
+KSP Interstellar is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilizing In-Situ resources to expand the reach of Kerbal civilization.
 
 Players will first gain access to contemporary technologies that have not been widely applied to real space programs such as nuclear reactors, electrical generators and thermal rockets.  By continuing down the tech tree and performing more research, these parts can be upgraded and later surpassed by novel new technologies such as fusion and even antimatter power.
 
 We attempt to portray both the tremendous power of these technologies as well as their drawbacks, including the tremendous difficulty of obtaining resources like antimatter and the difficulties associated with storing it safely.  The goal being to reward players who develop advanced infrastructure on other planets with new, novel and powerful technologies capable of helping Kerbals explore planets in new and exciting ways.
 
-The principal goal of KSP Interstellar is to expand Kerbal Space Program with interesting technologies and to provide a logical and compelling technological progression beginning with technologies that could have been available in the 1970s/1980s, then technologies that could be available within the next few years, progressing to technologies that may not be available for many decades, all the way out to speculative technologies that are physically reasonably but may or may not ever be realisable in practise.
+The principal goal of KSP Interstellar is to expand Kerbal Space Program with interesting technologies and to provide a logical and compelling technological progression beginning with technologies that could have been available in the 1970s/1980s, then technologies that could be available within the next few years, progressing to technologies that may not be available for many decades, all the way out to speculative technologies that are physically reasonably but may or may not ever be realizable in practice.
 
 ## Parts
 
 ### Conventional Propulsion
 * [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel
 * [Deinonychus 1D Liquid Methane/Oxygen Engine](wiki/Deinonychus-1D-Liquid-Methane-Oxygen-Engine) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
-* [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped intertial fusion engine
+* [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped inertial fusion engine
 * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust
 * [Plasma Engine](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
 * [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft
@@ -57,7 +57,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 ### Science
 * [[IR Telescope]] - explore the [distant reaches of the universe](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
-* [[Computer Core]] - Computerised control part that can become artificially intelligent and perform its own science research.
+* [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
 * [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 * [[Double-C Seismic Accelerometer]] - Preform impactor type experiments.  Replaces stock accelerometer function.
 
