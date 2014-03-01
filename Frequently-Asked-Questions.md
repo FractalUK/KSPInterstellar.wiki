@@ -10,6 +10,7 @@
 1. [[How do you switch fuels in the nuclear reactor?|Frequently-Asked-Questions#how-do-you-switch-fuels-in-the-nuclear-reactor]]
 1. [[I added radiators to my ship, but my waste heat keeps going up!  What's wrong?|Frequently-Asked-Questions#i-added-radiators-to-my-ship-but-my-waste-heat-keeps-going-up--whats-wrong]]
 1. [[Can you make the thermal helper window go away? I experience anguish every time I see it.|Frequently-Asked-Questions#can-you-make-the-thermal-helper-window-go-away-I-experience-anguish-every-time-I-see-it]]
+
 ## Will the science lab generate research when my ship isn't the active vessel?
 
 Yes it will.  In order to receive the science from your labs, you will need to switch back to the science lab after you have been using other vessels, at this point you will see a message on screen which will tell you how much science has been added to the R&D centre.
