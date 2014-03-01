@@ -68,7 +68,7 @@ _All outputs assume liquid fuel.  Visit the [[Thermal Rocket Nozzle and Thermal 
 
 ## Part Stats
 _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core temperature by 1.18 and power output by 1.38_
-### 62.5 cm Fission Reactor
+### 62.5 cm "SAFE-1500" Fission Reactor
 * **Mass:** 0.3375 t (0.225 t dry)
 * **Resources:** 0.0225 m^3 [[UF4]] (0.1125 t)
 * **Core Temperature:** 1674 K / 15,590 K
@@ -77,7 +77,7 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Lifetime at 25%:** 31 years 192 days / 10 years 186 days
 * **Lifetime at full power:** 7 years 322 days / 2 years 229 days
 
-### 1.25 m Fission Reactor
+### 1.25 m "KIWI" Fission Reactor
 * **Mass:** 2.5 t (1.5 t dry)
 * **Resources:** 0.2 m^3 [[UF4]] (1 t)
 * **Core Temperature:** 1674 K / 15,590 K
@@ -86,7 +86,7 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Lifetime at 25%:** 26 years 133 days / 8 years 287 days
 * **Lifetime at full power:** 6 years 217 days / 2 years 72 days
 
-### 2.5 m Fission Reactor
+### 2.5 m "Aegletes" Fission Reactor
 * **Mass:** 14 t (8 t dry)
 * **Resources:** 1.2 m^3 [[UF4]] (6 t)
 * **Core Temperature:** 1674 K / 15,590 K
@@ -95,7 +95,7 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Lifetime at 25%:** 15 years 298 days / 5 years 99 days
 * **Lifetime at full power:** 3 years 348 days / 1 years 116 days
 
-### 3.75 m Fission Reactor
+### 3.75 m "Aegletes 2" Fission Reactor
 * **Mass:** 43 t (28 t dry)
 * **Resources:** 3 m^3 [[UF4]] (15 t)
 * **Core Temperature:** 1674 K / 15,590 K
@@ -104,23 +104,42 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Lifetime at 25%:** 6 years 342 days / 2 year 114 days
 * **Lifetime at full power:** 1 year 268 days / 211 days
 
-### 62.5 cm Fusion Reactor
-* **Mass:** 0.2063 t (0.2 t dry)
+### 62.5 cm "GEKKO" Fusion Reactor
+* **Mass:** 0.2813 t (0.275 t dry)
 * **Resources:** 3.125 kg [[Deuterium]] (0.0031 t), 3.125 kg [[Tritium]] (0.0031 t)
 * **Core Temperature:** 10,394 K / 57,742 K
 * **Power Output:** 22 MW / 66 MW
+* **Laser Power Required:** 0.875 MW
 * **Consumption:** 5.51e-3 kg per day / 0.0165 kg per day
 * **Lifetime at 30%:** 10 years 131 days / 3 years 165 days
 * **Lifetime at full power:** 3 years 39 days / 1 year 13 days
 
-### 1.25 m Fusion Reactor
+### 1.25 m "OMEGA" Fusion Reactor
 * **Mass:** 1.55 t (1.5 t dry)
 * **Resources:** 25 kg [[Deuterium]] (0.025 t), 25 kg [[Tritium]] (0.025 t)
 * **Core Temperature:** 10,394 K / 57,742 K
 * **Power Output:** 175 MW / 575 MW
 * **Consumption:** 0.0438 kg per day / 0.131 kg per day
-* **Lifetime at 30%:** 10 years 155 days / 3 years 173 days
+* **Lifetime at 30%:** 10 years 153 days / 3 years 173 days
 * **Lifetime at full power:** 3 years 46 days / 1 year 16 days
+
+### 2.5 m Fusion Reactor
+* **Mass:** 9.205 t (9 t dry)
+* **Resources:** 100 kg [[Deuterium]] (0.1 t), 100 kg [[Lithium]] (0.1 t), 5 kg [[Tritium]] (0.005 t)
+* **Core Temperature:** 15,513 K / 93,078 K
+* **Power Output:** 2277 MW / 6831 MW
+* **Consumption:** 0.57 kg per day / 1.71 kg per day
+* **Lifetime at 10%:** 9 years 222 days / 3 years 74 days
+* **Lifetime at full power:** 351 days / 117 days
+
+### 3.75 m Fusion Reactor
+* **Mass:** 38.105 t (36.5 t dry)
+* **Resources:** 800 kg [[Deuterium]] (0.8 t), 800 kg [[Lithium]] (0.8 t), 5 kg [[Tritium]] (0.005 t)
+* **Core Temperature:** 15,513 K / 93,078 K
+* **Power Output:** 18216 MW / 54648 MW
+* **Consumption:** 4.56 kg per day / 13.69 kg per day
+* **Lifetime at 10%:** 9 years 222 days / 3 years 74 days
+* **Lifetime at full power:** 351 days / 117 days
 
 ### 1.25 m Antimatter Reactor
 * **Mass:** 2 t
