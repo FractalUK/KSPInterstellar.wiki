@@ -24,7 +24,7 @@ When upgraded, a reactor's power and core temperature both increase by a signifi
 ### Fission Reactors
 Fission reactors are the first type of reactor you can unlock.  There are two tiers of fission reactors.  The first tier available are molten salt reactors which have low temperature and power generation, but longer reactor lifespans.  The second tier is unlocked later in the tech tree and are based on particle bed reactor design which feature higher temperatures and power generation capabilities which are inversely related to the reactor temp.  The second tier, when upgraded produces a large amount of charged particles.
 
-**Tier 1: Molten Salt Fission Reactors**  They have the lowest temperature and thermal power of all the reactors, but they balance out with their long-lasting stores of UF4 or ThF4.  Fission reactors can last a very long time without refueling.  The actinide waste can also be reprocessed using a refinery or a science lab to vastly increase their lifespan, and the reactors can be refueled to extend it indefinitely.  The fission reaction requires a minimum power level to sustain itself, and so these reactors cannot go below 30% power production unless they are shut off.
+**Tier 1: Molten Salt Fission Reactors**  They have the lowest temperature and thermal power of all the reactors, but they balance out with their long-lasting stores of UF4 or ThF4.  Fission reactors can last a very long time without refueling.  The actinide waste can also be reprocessed using a refinery or a science lab to vastly increase their lifespan, and the reactors can be refueled to extend it indefinitely.  The fission reaction requires a minimum power level to sustain itself, and so these reactors cannot go below 25% power production unless they are shut off.
 
 The smaller reactors last longer than the larger ones.  However, the larger reactors have a better power to mass ratio, and so it is usually beneficial to use one larger reactor rather than several smaller reactors.
 
@@ -71,38 +71,38 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 ### 62.5 cm Fission Reactor
 * **Mass:** 0.3375 t (0.225 t dry)
 * **Resources:** 0.0225 m^3 [[UF4]] (0.1125 t)
-* **Core Temperature:** 1674 K / 11,590 K
+* **Core Temperature:** 1674 K / 15,590 K
 * **Power Output:** 1.5 MW / 4.5 MW
 * **Consumption:** 7.82e-6 m^3 per day / 2.35e-5 m^3 per day
-* **Lifetime at 30%:** 26 years 100 days / 8 years 277 days
+* **Lifetime at 25%:** 31 years 192 days / 10 years 186 days
 * **Lifetime at full power:** 7 years 322 days / 2 years 229 days
 
 ### 1.25 m Fission Reactor
 * **Mass:** 2.5 t (1.5 t dry)
 * **Resources:** 0.2 m^3 [[UF4]] (1 t)
-* **Core Temperature:** 1674 K / 11,590 K
+* **Core Temperature:** 1674 K / 15,590 K
 * **Power Output:** 40 MW / 120 MW
 * **Consumption:** 8.31e-5 m^3 per day / 2.49e-4 m^3 per day
-* **Lifetime at 30%:** 21 years 357 days / 7 years 119 days
+* **Lifetime at 25%:** 26 years 133 days / 8 years 287 days
 * **Lifetime at full power:** 6 years 217 days / 2 years 72 days
 
 ### 2.5 m Fission Reactor
 * **Mass:** 14 t (8 t dry)
 * **Resources:** 1.2 m^3 [[UF4]] (6 t)
-* **Core Temperature:** 1674 K / 11,590 K
+* **Core Temperature:** 1674 K / 15,590 K
 * **Power Output:** 500 MW / 1500 MW
 * **Consumption:** 1.04e-3 m^3 per day / 3.12e-3 m^3 per day
-* **Lifetime at 30%:** 10 years 196 days / 3 years 187 days
-* **Lifetime at full power:** 3 years 59 days / 1 years 20 days
+* **Lifetime at 25%:** 15 years 298 days / 5 years 99 days
+* **Lifetime at full power:** 3 years 348 days / 1 years 116 days
 
 ### 3.75 m Fission Reactor
 * **Mass:** 43 t (28 t dry)
 * **Resources:** 3 m^3 [[UF4]] (15 t)
-* **Core Temperature:** 1674 K / 11,590 K
+* **Core Temperature:** 1674 K / 15,590 K
 * **Power Output:** 3 GW / 9 GW
 * **Consumption:** 6.24e-3 m^3 per day / 0.0187 m^3 per day
-* **Lifetime at 30%:** 4 years 143 days / 1 year 169 days
-* **Lifetime at full power:** 1 year 116 days / 160 days
+* **Lifetime at 25%:** 6 years 342 days / 2 year 114 days
+* **Lifetime at full power:** 1 year 268 days / 211 days
 
 ### 62.5 cm Fusion Reactor
 * **Mass:** 0.2063 t (0.2 t dry)
