@@ -119,6 +119,7 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Resources:** 25 kg [[Deuterium]] (0.025 t), 25 kg [[Tritium]] (0.025 t)
 * **Core Temperature:** 10,394 K / 57,742 K
 * **Power Output:** 175 MW / 575 MW
+* **Laser Power Required:** 7 MW
 * **Consumption:** 0.0438 kg per day / 0.131 kg per day
 * **Lifetime at 30%:** 10 years 153 days / 3 years 173 days
 * **Lifetime at full power:** 3 years 46 days / 1 year 16 days
@@ -128,6 +129,7 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Resources:** 100 kg [[Deuterium]] (0.1 t), 100 kg [[Lithium]] (0.1 t), 5 kg [[Tritium]] (0.005 t)
 * **Core Temperature:** 15,513 K / 93,078 K
 * **Power Output:** 2277 MW / 6831 MW
+* **Laser Power Required:** 45.54 MW
 * **Consumption:** 0.57 kg per day / 1.71 kg per day
 * **Lifetime at 10%:** 9 years 222 days / 3 years 74 days
 * **Lifetime at full power:** 351 days / 117 days
@@ -137,6 +139,7 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Resources:** 800 kg [[Deuterium]] (0.8 t), 800 kg [[Lithium]] (0.8 t), 5 kg [[Tritium]] (0.005 t)
 * **Core Temperature:** 15,513 K / 93,078 K
 * **Power Output:** 18216 MW / 54648 MW
+* **Laser Power Required:** 184.69 MW
 * **Consumption:** 4.56 kg per day / 13.69 kg per day
 * **Lifetime at 10%:** 9 years 222 days / 3 years 74 days
 * **Lifetime at full power:** 351 days / 117 days
