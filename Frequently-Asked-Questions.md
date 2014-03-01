@@ -9,7 +9,7 @@
 1. [[How do I upgrade components?|Frequently-Asked-Questions#how-do-i-upgrade-components]]
 1. [[How do you switch fuels in the nuclear reactor?|Frequently-Asked-Questions#how-do-you-switch-fuels-in-the-nuclear-reactor]]
 1. [[I added radiators to my ship, but my waste heat keeps going up!  What's wrong?|Frequently-Asked-Questions#i-added-radiators-to-my-ship-but-my-waste-heat-keeps-going-up--whats-wrong]]
-
+1. [[Can you make the thermal helper window go away? I experience anguish every time I see it.|Frequently-Asked-Questions#can-you-make-the-thermal-helper-window-go-away-I-experience-anguish-every-time-I-see-it]]
 ## Will the science lab generate research when my ship isn't the active vessel?
 
 Yes it will.  In order to receive the science from your labs, you will need to switch back to the science lab after you have been using other vessels, at this point you will see a message on screen which will tell you how much science has been added to the R&D centre.
@@ -61,3 +61,7 @@ See [[the reactor page|Reactors]] for all the details, but basically you eva and
 In all likelihood, nothing is wrong.  In version 0.9, waste heat mechanics were changed.  Prior to that, if you had enough radiators, your ship would never accumulate any waste heat at all.  Otherwise, your waste heat would accumulate slowly until you overheated.  When the version 0.9 came out, it was changed so that your radiators' temperature was dependent on your level of waste heat.  This means that you will gradually accumulate waste heat until your radiators heat up enough to dissipate the heat at the same rate as it is produced.
 
 If you have enough radiators for your ship, you will eventually reach thermal equilibrium and your waste heat level will stabilize.  You can visit [[Waste Heat Management]] for more details on how to determine how many radiators is enough.
+
+## Can you make the thermal helper window go away? I experience anguish every time I see it.
+
+Fractal_UK mentioned back when this was introduced that he is planning on improving it, and on integrating it with the toolbar mod but he didn't want to delay the last release.
