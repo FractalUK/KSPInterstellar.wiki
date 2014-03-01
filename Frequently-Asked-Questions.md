@@ -10,6 +10,7 @@
 1. [[How do you switch fuels in the nuclear reactor?|Frequently-Asked-Questions#how-do-you-switch-fuels-in-the-nuclear-reactor]]
 1. [[I added radiators to my ship, but my waste heat keeps going up!  What's wrong?|Frequently-Asked-Questions#i-added-radiators-to-my-ship-but-my-waste-heat-keeps-going-up--whats-wrong]]
 1. [[Can you make the thermal helper window go away? I experience anguish every time I see it.|Frequently-Asked-Questions#wiki-can-you-make-the-thermal-helper-window-go-away-i-experience-anguish-every-time-i-see-it]]
+1. [[Why does the Sabatier Process consume energy?! It's exothermic!|wiki-why-does-the-sabatier-process-consume-energy-its-exothermic]]
 
 ## Will the science lab generate research when my ship isn't the active vessel?
 
@@ -66,3 +67,7 @@ If you have enough radiators for your ship, you will eventually reach thermal eq
 ## Can you make the thermal helper window go away? I experience anguish every time I see it.
 
 Fractal_UK mentioned back when this was introduced that he is planning on improving it, and on integrating it with the toolbar mod but he didn't want to delay the last release.
+
+## Why does the Sabatier process consume energy?! It's exothermic!
+
+Yes, the Sabatier process is exothermic. However, the mod has simplified things very slightly. The Sabatier process combines hydrogen gas with carbon dioxide gas to produce methane and water. The point of this process is to produce fuel while on Duna (or anywhere else that may happen to have a CO[sub]2[/sub] atmosphere. However, you require oxygen in order to burn fuel. Remember that triangle thing they taught you in school? Heat, Fuel and Oxygen; deprive a fire of any one of them and it dies. The refinery is automatically electrolyzing the water to recover hydrogen gas from it, as well as the oxygen. It uses this extra hydrogen gas to produce more methane, and the oxygen to produce Oxidiser. (Actually KSP Interstellar makes the simplifying assumption that LiquidFuel represents liquid hydrogen, and that Oxidiser represents liquid oxygen.) The upshot is that electrolyzing water takes power, and quite a significant amount of it. When you read about the Sabatier process on Wikipedia, it doesn't include step.
