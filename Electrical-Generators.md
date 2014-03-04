@@ -11,7 +11,16 @@ Typical heat engines in space use closed cycle [Brayton gas turbines](https://en
 
 If you use a Fusion reactor, you can tweak the generator to a Direct Conversion generator instead.  Direct conversion generators are vastly superior to regular generators and offer a theoretical efficiency of 85%.  However, these generators only operate on charged particles, which are only produced by fusion reactors.
 
-**This part must be connected directly to a [[reactor|Reactors]] in order to function**
+For reactors that output a portion of energy as Charged Particles along with Thermal Power. You can place two generators on each side of the reactor for higher total MJ output. This is done by setting one generator to Direct Conversion mode, to utilize the Charged Particles, and the other set to KTEC mode, to utilize the Thermal Power. This however precludes the use of parts that utilize Thermal Power such as Thermal Rockets or Thermal Turbojets, which must be connect directly to the reactor to function. This setup requires that the reactor produces both Charged particles and Thermal Power, and that you have unlocked the KTEC generator upgrade that comes from researching the Experimental Electronics node on the science tree.
+
+There are several types of reactor/modes that output both Charged Particles and Thermal Power.
+- Deuterium/Tritium mode Fusion
+- Deuterium/Helium-3 mode Fusion
+- "Sethlans"/"Akula" Fission
+
+Note: After unlocking Experimental Electronics, Direct Drive becomes the default mode for fusion generators. Be sure to check before launch that any generators that should be set to KTEC mode have not reverted to Direct Drive, as it sometimes does.
+
+**This part must be connected directly to a [[reactor|Reactors]] in order to function and can only utilize the output of one reactor at a time**
 
 _Below are stats for upgraded Reactor/Generator combos.  Output ratings are at 55%.  Results may very based on atmosphere thickness and number of radiators used._
 ![Sandbox Reactors](http://i.imgur.com/tQuNwbD.jpg)
