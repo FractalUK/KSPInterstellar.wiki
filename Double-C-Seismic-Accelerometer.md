@@ -4,15 +4,17 @@ Since 10.0 released it is possible to preform impactor type experiments.
 2. Land it (gently) on the surface.
 3. Click  on accelerometer - "Record Seismic data". It will say "Surface will be monitored for impact events".
 4. Smash some spacecraft into the ground FOR THE SCIENCE!<br>
-Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it. Impactor must be active vessel (You have to control it when it crash, rather than watching from the surface or from orbit).
-You will see message "Impact recorded, science report cn now be accessed from one of your accelerometers deployed on this body".
+Impactors needn't even be within physics range of an active science instrument. Just crash a ship into the ground, it doesn't need anything special on it. **The impactor must be the active vessel**: you have to control it when it crashes, rather than watching from the surface or from orbit.
+You will see message "Impact recorded, science report can now be accessed from one of your accelerometers deployed on this body".
 5. Go to accelerometer probe, click on it - "Collect Impact Data".
-6. Transmit data(You will need a lot of Electricity) or land probe on Kerbin and recover it to get science.
+6. Transmit data (you will need a lot of electricity - maybe several thousand) or land the probe back on Kerbin and recover it to get science.
 
 The amount of science you get depends on the number of detectors you have and their position (more detectors will give you a bit more science beyond what one will give you).
-It's infinitely repeatable but the gains will get smaller with each impact, the result of that is on low science worlds, like Kerbin, only a few experiments are neccessary to get almost all the science that is practically available but distant, high science worlds, will be viable for a larger number of experiments.
+It's infinitely repeatable but the gains will get smaller with each impact, the result of that is on low science worlds (like Kerbin) only a few experiments are necessary to get almost all the science that is practically available.  Distant high science worlds will be viable for a larger number of experiments.
 
-Here is Impactor Science Multipliers:
+When using multiple impactors you will need to rename each of them to a unique name; the game remembers the name of the impacts that have hit and won't award you science for repeated strikes.  Work around this by renaming them 2, 3, etc.
+
+Here are the Impactor Science Multipliers:
 
 DUNA EVE IKE GILLY multiplier = 7.5<br>
 MUN MINMUS         multiplier = 5<br>
