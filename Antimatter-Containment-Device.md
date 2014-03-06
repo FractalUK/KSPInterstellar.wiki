@@ -5,19 +5,19 @@ If a tank contains Antimatter and becomes unpowered for long enough, it is likel
 ## Part Stats
 ### 1.25m Antimatter Containment Device
 * **Mass:** 1.0 t (1.0 t dry)
-* **Resources:** ?? units
+* **Resources:** 10,000 units (10g)
 * **Minimum Power Requirement:** 20.0 KW
 * **Maximum Power Requirement:** 40.0 KW
 
 ### 2.5m Antimatter Containment Device
 * **Mass:** 2.0 t (2.0 t dry)
-* **Resources:** ?? units
+* **Resources:** 80,000 units (80g)
 * **Minimum Power Requirement:** 50.0 KW
 * **Maximum Power Requirement:** 100.0 KW
 
 ### 3.5m Antimatter Containment Device
 * **Mass:** 3.0 t (3.0 t dry)
-* **Resources:** ?? units
+* **Resources:** 270,000 units (270g)
 * **Minimum Power Requirement:** 200.0 KW
 * **Maximum Power Requirement:** 400.0 KW
 
