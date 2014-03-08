@@ -83,7 +83,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 ### Other Resources
 
 * [[Liquid Helium]] - this is ordinary He4, used for cryogenic cooling of scientific instruments
-* [[Actinides]] - Heavy actinide wastes produced by fission reactors.  This stuff is the nasty nuclear waste; it cannot be removed from reactors, so the only way to get rid of it is to reprocess it into fresh nuclear fuel ([[UF4]] or [[ThF4]]) and [[Depleted Fuels]].
+* [[Actinides]] - Heavy actinide wastes produced by fission reactors.  This stuff is the nasty nuclear waste; it cannot be removed from reactors, so the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](Uranium Tetraflouride) or [[ThF4]]) and [[Depleted Fuels]].
 * [[Depleted Fuels]] - Waste containing some highly radioactive but short lived fission products and non-fissionable heavy elements
 * [[Exotic Matter]] - produced by the [[Alcubierre Drive]] and consumed on every jump
 * [[Thermal Power]] - All reactors produce heat, which you can then use in several ways
