@@ -1,0 +1,1 @@
+A fuel used in tier 2 "Sethlans" fission reactors.  It can be made with the [[ISRU Refinery]] using the Uranium Ammonolysis (which takes UF4 and Ammonia and makes Uranium Nitride).
