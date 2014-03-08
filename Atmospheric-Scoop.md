@@ -10,4 +10,4 @@ Jool: 89% Hydrogen, 0.003% Deuterium
 
 Production varies depending on the size of the scoop used and the availability of power.  Power requirements are 6MW for the small scoop and 24MW for the large scoop.
 
-Atmospheric Scoops **must** be used with Atmospheric Intakes (not Stock Air Intakes).
+Atmospheric Scoops **must** be used with [[Atmospheric Intakes]] (not Stock Air Intakes).
