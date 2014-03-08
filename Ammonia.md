@@ -1,4 +1,4 @@
-A colorless and pungent gas.  While often used as a food or fertilizer precursor, here it is used as a component necessary to make fission reactor fuel after being processed via Uranium Ammonolysis (which takes [[UF4]] and Ammonia and makes [[Uranium Nitride]]).
+A colorless and pungent gas.  While often used as a food or fertilizer precursor, here it is used as a component necessary to make fission reactor fuel after being processed via Uranium Ammonolysis (which takes [UF4](Uranium Tetraflouride) and Ammonia and makes [[Uranium Nitride]]).
 
 ### Resource Extraction
 
