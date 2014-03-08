@@ -89,7 +89,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[Thermal Power]] - All reactors produce heat, which you can then use in several ways
 * [[MegaJoules]] - Electrical generators consume Thermal Power to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [[Alcubierre Drive]] to consume as much energy as you want to feed it without starving other components.)
 * [[Waste Heat]] - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the [[Waste Heat]] bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
-* [[Ammonia]] - a colorless gas
+* [[Ammonia]] - a colorless gas which can be used to enhance [UF4](Uranium Tetraflouride) for use in particle bed fission reactors.
 
 ## Technology
 
