@@ -47,7 +47,7 @@ The following science multipliers apply:
 * Kerbin: 1
 * Kerbol (Sun): 15
 
-The landing multiplier is 3 for Tylo, 2.5 for Eve and 2 for everything else.
+The landing multiplier is 3 for Tylo, 2.5 for Eve and 2 for everything else.  Landing a lab on Jool or Kerbol is not recommended and will void the Science Lab's warranty.
 
 
 ### Reprocess Nuclear Fuel
