@@ -7,3 +7,5 @@ Land based sources vary in concentration according to location. There is current
 Oceans have an even distribution of concentration that can be analysed using the Gas Chromatography Mass Spectrometer.
 
 It can be stored in [[Water Storage Tank]]. 10 units can also be stored in the Refineries.
+
+As far as resource compatibility; Interstellar water is defined as RESOURCE = LqdWater.
