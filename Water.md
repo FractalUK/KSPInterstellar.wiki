@@ -1,4 +1,4 @@
-Water can be extracted using the [[ISRU]] on land or slashed down in a ocean. I can be used in refinery processes by the ISRU or Inline Refinery to create Propellants.
+Water can be extracted using the [[ISRU Refinery]] on land or slashed down in a ocean. I can be used in refinery processes by the ISRU or Inline Refinery to create Propellants.
 
 
 
