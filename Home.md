@@ -35,6 +35,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 ### Resource Detection
 * [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
 * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
+* [[Liquid Chromatograph Mass Spectrometer]] - Determine the composition of oceans.
 
 ### Resource Gathering
 * [[Antimatter Collectors]] - Gather Antimatter from radiation belts
