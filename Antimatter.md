@@ -20,4 +20,4 @@ The second method is to utilize the [[Science Lab]]'s "Antimatter Factory" optio
 
 ## Resource Transfer
 
-Antimatter can be shifted around from tank to tank like most resources through the left-click method or via a plug-in such as TAC Fuel Transfer.
+Antimatter can be shifted around from tank to tank like most resources through the left-click method or via a plug-in such as [TAC Fuel Balancer](http://kerbalspaceport.com/tac-fuel-balancer-v1-0/).  Antimatter is a non-stack separated resource, similar to monopropellant.
