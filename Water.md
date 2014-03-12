@@ -1,4 +1,4 @@
-Water can be extracted using the [[ISRU Refinery]] on land or slashed down in an ocean. It can be used in refinery processes by the ISRU or Inline Refinery in the creation of various propellants. As well as utilized as a propellant itself in [thermal rockets and hybrid thermal turbojets](Thermal-Rocket-Nozzle-and-Thermal-Turbojet). 
+Water can be extracted using the [[ISRU Refinery]] on land or splashed down in an ocean. It can be used in refinery processes by the ISRU or Inline Refinery in the creation of various propellants. As well as utilized as a propellant itself in [thermal rockets and hybrid thermal turbojets](Thermal-Rocket-Nozzle-and-Thermal-Turbojet). 
 
 Water is currently found in the oceans of Kerbin, Laythe and Eve. Land based sources currently include Mun, Minimus, Vall and Duna.
 
