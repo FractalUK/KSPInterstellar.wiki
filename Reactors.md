@@ -28,7 +28,7 @@ Fission reactors are the first type of reactor you can unlock.  There are two ti
 
 The smaller reactors last longer than the larger ones.  However, the larger reactors have a better power to mass ratio, and so it is usually beneficial to use one larger reactor rather than several smaller reactors.
 
-Fission reactors have two fuel modes: Uranium and Thorium.  Thorium reactors produce more power than Uranium reactors and have a slightly higher core temperature (which is good!).  However, Thorium reactors' power output declines as actinides build up, and so they need to be reprocessed regularly in order to maintain peak efficiency.  The fuel a reactor uses can be set in the VAB, and can also be changed on-the-fly using a kerbal on EVA.  In order to swap fuels, you need to have enough of the new fuel to fill up your reactor and enough empty space for the old fuel to be stored into.  The reactor must also be shut down and cooled completely.
+Fission reactors have two fuel modes: Uranium and Thorium.  Thorium reactors produce more power than Uranium reactors and have a slightly higher core temperature (which is good!).  However, Thorium reactors' power output declines as actinides build up, and so they need to be reprocessed regularly in order to maintain peak efficiency.  The fuel a reactor uses can be set in the VAB, and can also be changed on-the-fly using a Kerbal on EVA.  In order to swap fuels, you need to have enough of the new fuel to fill up your reactor and enough empty space for the old fuel to be stored into.  The reactor must also be shut down and cooled completely.
 
 Reactors can be shut down via an EVA.  They will also automatically shut down if waste heat on your vessel exceeds 95%.  Shut down reactors enter a cooling state, where they will produce 10% of the maximum thermal power, which gradually decays down to 0% over several days.  Once they are cooled completely, they can be refueled, have their fuel type swapped, or restarted using the context menu with an EVA kerbal.
 
@@ -38,7 +38,10 @@ Reactors can also use [[thorium tetraflouride|ThF4]], using ThF4 gives increased
 
 **Tier 2: Particle Bed/Dusty Plasma Fission Reactors**
 
-The "Sethlans" Particle Bed Fission Reactors are new as of KSPI v.10.  The second tier of fission reactors uses [[Uranium Nitride]] as the fuel.
+The "Sethlans" Particle Bed Fission Reactors are new as of KSPI v.10.  The second tier of fission reactors uses [[Uranium Nitride]] as the fuel.  These reactors are considerably lighter, have a higher core temperature than molten salt designs, and they generate a high amount of charged particles.  Despite these advantages, they hold a relatively small amount of fuel which is used at a considerably higher rate.
+
+While additional fuel can be processed using the [[ISRU Refinery]], the weight of these modules/resources reduces the effectiveness of a Sethlans reactor being used as a continuous source of power. These reactors are likely to be used on non-probe missions where the reactors can be turned on and off as needed.
+
 
 ### Fusion Reactors
 Fusion reactors are the second reactor type unlocked, and they serve as the mid-range reactor.  They provide more power to mass than nuclear reactors and have comparable core temperatures to the upgraded fission reactors (which are unlocked at the same time as fusion reactors).
