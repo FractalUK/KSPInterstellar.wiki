@@ -63,7 +63,7 @@ The power consumption depends on the resource being extracted:
 
 Resource | Power Consumption (Land) (MW) | Power Consumption (Ocean) (MW)
 :--: | :--: | :--: 
-[Water] | 40 | 0.001
+[Water](Water) | 40 | 0.001
 Ammonia | 30 | 0.1
 [Lithium](Lithium) | 40 | 40
 Aluminia | 10 | N/A
