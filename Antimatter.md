@@ -17,3 +17,7 @@ The vessel with the antimatter collectors does not have to be the ship currently
 ### Antimatter Generation 
 
 The second method is to utilize the [[Science Lab]]'s "Antimatter Factory" option.  This will convert power, up to 5GW, into antimatter at an extremely low efficiency rate of 0.5%.  When fully powered, the lab will generate 2.78x10^(-4) mg antimatter/second or 24mg/day.  Much like the antimatter collectors, these labs do not need to be the vessel in focus for them to generate antimatter.  They do require a dedicated power supply to guarantee full antimatter production.
+
+## Resource Transfer
+
+Antimatter can be shifted around from tank to tank like most resources through the left-click method or via a plug-in such as TAC Fuel Transfer.
