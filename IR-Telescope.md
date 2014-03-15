@@ -2,7 +2,7 @@ Infrared telescopes are great for looking out across the universe to see what's 
 
 The IR Telescope was added in KSPI v.10.
 
-There are two basic mission profiles:
+There are two basic mission profiles for which this science generating device is useful for.  The first mission is relatively easy to do since you just need to get the device into orbit, but the second mission can be more difficult (but not impossible) in career-mode until the tech tree has almost completely been researched.  This is due to the availability of FTL in late-stage games.  Mission 2 is a 10 minute mission if running KSP in sandbox-mode.
 
 ## Mission 1: Deep Field Survey
 This mission is quite simple: just put the telescope in orbit; your scientists use it to gradually accumulate science.  The deep field survey is similar to one of the missions accomplished by the [Hubble Space Telescope](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) (a near-infrared telescope).
