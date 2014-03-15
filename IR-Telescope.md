@@ -1,5 +1,7 @@
 Infrared telescopes are great for looking out across the universe to see what's out there. Like all good infrared telescopes, this one is cooled via a cryogenic process in order to boost sensitivity to low light levels; it thus requires a source of [[Liquid Helium]] which is stored in the [[Helium Cryostat]].
 
+Important note: The telescope must be directly connected to a cryostat. You can transfer helium into this tank from anywhere on the ship, but the telescope must be connected to at least one active cryostat directly. Note that the cryostat holds helium, not helium-3.
+
 The IR Telescope was added in KSPI v.10.
 
 There are two basic mission profiles for which this science generating device is useful for.  The first mission is relatively easy to do since you just need to get the device into orbit, but the second mission can be more difficult (but not impossible) in career-mode until the tech tree has almost completely been researched.  This is due to the availability of FTL in late-stage games.  Mission 2 is a 10 minute mission if running KSP in sandbox-mode.
