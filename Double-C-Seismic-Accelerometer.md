@@ -1,4 +1,4 @@
-Since 10.0 released it is possible to preform impactor type experiments.
+Since KSPI 10.0's release it is now possible to preform impactor type experiments using a repurposed stock science collection tool.
 
 1. Attach accelerometer(a little yellow stock science thing) on the probe.
 2. Land it (gently) on the surface.
