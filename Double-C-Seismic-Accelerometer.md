@@ -30,8 +30,9 @@ Max science for first impact with multiple detectors is 3.5*50*multiplier
 For example, on Duna you can get 375 science for first impact, if you use one detector. <br>
 Or 1312.5 science if you use six detectors(two on poles, four on equator on 0 90 180 270 longtitudes)
 
-* Speed and mass of impactor does not matter to science amount. Speed must be more than 40m/s.
-* Information about preformed impactor experimets is stored in WarpPlugin.cfg (not in save file). If you preform experiment and load savegame- science will be lost;
+* Mass of impactor does not matter to science amount.
+* Speed of impactor matters in that it must be more than 40m/s.  If it is less then it will not register on the data collection device and no text will pop up after you have crashed.
+* Information about preformed impactor experiments is stored in WarpPlugin.cfg (not in save file). If you preform experiment and load savegame- science will be lost;
 * If you dislike your result or you lost it in quickload you can go to saves\savename\WarpPlugin.cfg and delete SEISMIC_SCIENCE_CELESTIALBODYNAME{--many lines--} and preform experiment on CELESTIALBODYNAME again. Backup this file and quicksave before you make changes;
 * The runway is a model so crashing into it doesn't generate the right behaviour. You need to crash into the ground;
 * If you want the stock science functionality of accelerometer back, go GameData\WarpPlugin\science.cfg and delete this:<br>
