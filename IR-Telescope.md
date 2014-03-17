@@ -16,7 +16,7 @@ A very ambitious mission to use Kerbol's gravitational field as a focusing lens.
 
 To conduct this kind of mission, there are four criteria which must be satisfied in order to collect science.
 
-1. The craft must have **either a manned capsule or an _upgraded_ [[Computer Core]]**.  The type of manned capsule appears not to matter so much, as long as there is a kerbal in it.  Users on the forum report that even the [PPD-10 Hitchhiker Storage Container](http://wiki.kerbalspaceprogram.com/wiki/PPD-10_Hitchhiker_Storage_Container) although smaller and lighter crew capsules may be more advantageous.
+1. The craft must have **either a manned science lab or an _upgraded_ [[Computer Core]]**.  
 
 2. The craft must be in a **stable orbit around Kerbol** at a distance of at least 550 AU (equal to 7500Gm altitude from [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol)).  Orbital eccentricity should be approximately ~1 and there should be ~0 degree inclination.  If you travel out to this location using the [[Alcubierre Drive]] then this may mean having to scrub off over 9km/s of delta-v.  A suitably high-powered engine will be necessary.
 
