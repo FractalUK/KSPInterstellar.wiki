@@ -12,7 +12,7 @@
 1. [[Can you make the thermal helper window go away? I experience anguish every time I see it.|Frequently-Asked-Questions#wiki-can-you-make-the-thermal-helper-window-go-away-i-experience-anguish-every-time-i-see-it]]
 1. [[Why does the Sabatier Process consume energy?! It's exothermic!|Frequently-Asked-Questions#wiki-why-does-the-sabatier-process-consume-energy-its-exothermic]]
 1. [[In career mode, the tech tree does not display the same tree as what I see in your screenshots!  What the what?|Frequently-Asked-Questions#wiki-tech-tree-does-not-display-the-same-tree-as-what-I-see-in-your-screenshots]]
-1. [[In career mode, some of the KSPI parts are grayed out when I try to use them in the VAB/SPH.  How do I fix this?|Frequently-Asked-Questions#wiki-some-of-the-KSPI-parts-are-grayed-out-when-I-try-to-use-them]]
+1. [[In career mode, some of the KSPI parts are grayed out when I try to use them in the VAB or SPH.  How do I fix this?|Frequently-Asked-Questions#wiki-in-career-mode-some-of-the-KSPI-parts-are-grayed-out-when-I-try-to-use-them-in-the-vab-or-sph-how-do-i-fix-this]]
 
 ## Will the science lab generate research when my ship isn't the active vessel?
 
@@ -86,6 +86,6 @@ Open the gamesave persistent file for your new career mode game and the one for 
 
 This should not be an issue if running the game in sandbox mode.
 
-## Some of the KSPI parts are grayed out when I try to use them.
+## In career mode, some of the KSPI parts are grayed out when I try to use them in the VAB or SPH.  How do I fix this?
 
 This should only be an issue in career mode.  Check the answer to the question above this one.  If you are using the KSPI tech tree or have recently switched to the KSPI tech tree then you may need to go back and "research" particular items in already unlocked tech tree nodes.  Go to the science building, and for each tech tree node that has a red circle and number on it, you must click on the parts which are not yet researched.  This must be done individually.  This should not cost anything in terms of research if that node has already been unlocked.  Once this is done, then return to the VAB/SPH and your parts should be ready to use.  Enjoy!
