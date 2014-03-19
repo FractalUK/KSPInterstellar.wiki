@@ -11,6 +11,8 @@
 1. [[I added radiators to my ship, but my waste heat keeps going up!  What's wrong?|Frequently-Asked-Questions#i-added-radiators-to-my-ship-but-my-waste-heat-keeps-going-up--whats-wrong]]
 1. [[Can you make the thermal helper window go away? I experience anguish every time I see it.|Frequently-Asked-Questions#wiki-can-you-make-the-thermal-helper-window-go-away-i-experience-anguish-every-time-i-see-it]]
 1. [[Why does the Sabatier Process consume energy?! It's exothermic!|Frequently-Asked-Questions#wiki-why-does-the-sabatier-process-consume-energy-its-exothermic]]
+1. [[In career mode, the tech tree does not display the same tree as what I see in your screenshots!  What the what?|Frequently-Asked-Questions#wiki-tech-tree-does-not-display-the-same-tree-as-what-I-see-in-your-screenshots]]
+1. [[In career mode, some of the KSPI parts are grayed out when I try to use them in the VAB/SPH.  How do I fix this?|Frequently-Asked-Questions#wiki-some-of-the-KSPI-parts-are-grayed-out-when-I-try-to-use-them]]
 
 ## Will the science lab generate research when my ship isn't the active vessel?
 
@@ -71,3 +73,19 @@ Fractal_UK mentioned back when this was introduced that he is planning on improv
 ## Why does the Sabatier process consume energy?! It's exothermic!
 
 Yes, the Sabatier process is exothermic. However, the mod has simplified things very slightly. The Sabatier process combines hydrogen gas with carbon dioxide gas to produce methane and water. The point of this process is to produce fuel while on Duna (or anywhere else that may happen to have a CO[sub]2[/sub] atmosphere. However, you require oxygen in order to burn fuel. Remember that triangle thing they taught you in school? Heat, Fuel and Oxygen; deprive a fire of any one of them and it dies. The refinery is automatically electrolyzing the water to recover hydrogen gas from it, as well as the oxygen. It uses this extra hydrogen gas to produce more methane, and the oxygen to produce Oxidiser. (Actually KSP Interstellar makes the simplifying assumption that LiquidFuel represents liquid hydrogen, and that Oxidiser represents liquid oxygen.) The upshot is that electrolyzing water takes power, and quite a significant amount of it. When you read about the Sabatier process on Wikipedia, it doesn't include step.
+
+## Tech tree does not display the same tree as what I see in your screenshots.
+
+If you start a _career mode game_ and then later add KSPI to your list, then KSP is attempting to use the stock tech tree with KSPI parts thrown in different nodes all over the place.  This can be a bit frustrating.  Some parts do not even display in the tree, others only come in a few sizes.  The easiest solution is to switch to the KSPI tech tree.  The main difference is that there are added nodes to represent the difficulty in researching a capable FTL drive that does more than simply hold snacks.
+
+The way to make this change is to edit the gamesave file.  If this makes you nervous, then simply start a new career mode game and you should be prompted for which tech tree you want to use (select "KSP Interstellar").  Even if you are not nervous, are feeling particularly frisky, and want to edit your gamesave, still do the previous step.
+
+Exit Kerbal Space Program.  Make a backup of your "saves" folder.  Just in case.
+
+Open the gamesave persistent file for your new career mode game and the one for your old career mode game.  One of the first lines in the file is one which determines which tech tree is used.  In the old career mode game that you wish to update, simply replace that line with the text from the new career mode saved game which specifies the use of the KSPI tech tree.  Save your file for the old career mode game.  Restart Kerbal Space Program.  Bask in the glory that is the KSPI tech tree.  Go forth and make Jeb proud!
+
+This should not be an issue if running the game in sandbox mode.
+
+## Some of the KSPI parts are grayed out when I try to use them.
+
+This should only be an issue in career mode.  Check the answer to the question above this one.  If you are using the KSPI tech tree or have recently switched to the KSPI tech tree then you may need to go back and "research" particular items in already unlocked tech tree nodes.  Go to the science building, and for each tech tree node that has a red circle and number on it, you must click on the parts which are not yet researched.  This must be done individually.  This should not cost anything in terms of research if that node has already been unlocked.  Once this is done, then return to the VAB/SPH and your parts should be ready to use.  Enjoy!
