@@ -1,11 +1,15 @@
-Science Labs can do many things 
+Science Labs can do many things, most of them require two Kerbals to do.
 * [[Create Antimatter|Science Lab#activate-antimatter-factory]]
 * [[Centrifuge Deuterium|Science-Lab#activate-centrifuge]]
 * [[Research Science|Science Lab#begin-research]]
 * [[Reprocess Nuclear Fuel|Science-Lab#reprocess-nuclear-fuel]]
+* [[Command Module for the IR Telescope's Direct Planetary Observation Mission|IR Telescope]]
+* Extra room for toothbrushes and snacks.
 
 ## Summary of Part Options
 
+Many of the activities that the Science Lab can have power requirements.  Power may be generated locally or be transmitted from a distance using a [[microwave power network|microwave power transceivers]].  This can reduce craft weight and size, but at the expense of potential power network losses through attenuation over great distances.
+ 
 ### Activate Antimatter Factory
 * **Power Consumption:** 5000 MW
 
