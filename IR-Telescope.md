@@ -1,10 +1,10 @@
-Infrared telescopes are great for looking out across the universe to see what's out there. Like all good infrared telescopes, this one is cooled via a cryogenic process in order to boost sensitivity to low light levels; it thus requires a source of [[Liquid Helium]] which is stored in the [[Helium Cryostat]].
+Infrared telescopes are great for looking out across the universe to see what's out there. Like all good infrared telescopes, this one is cooled via a cryogenic process in order to boost sensitivity to low light levels; it requires a directly attached source of [[Liquid Helium]] from a [[Helium Cryostat]].
 
-Important note: The telescope must be directly connected to a cryostat. You can transfer helium into this tank from anywhere on the ship, but the telescope must be connected to at least one active cryostat directly. Note that the cryostat holds helium, not helium-3.
-
-The IR Telescope was added in KSPI v.10.
+The IR Telescope was added in KSPI v.10.0.
 
 There are two basic mission profiles for which this science generating device is useful for.  The first mission is relatively easy to do since you just need to get the device into orbit, but the second mission can be more difficult (but not impossible) in career-mode until the tech tree has almost completely been researched.  This is due to the availability of FTL in late-stage games.  Mission 2 is a 10 minute mission if running KSP in sandbox-mode.
+
+The telescope must be directly connected to a [[Helium Cryostat]].  Note that the required cryostat holds [[Liquid Helium]] (He4), not [[Helium-3]] which is reactor fuel.  Previous versions of KSPI did not require direct attachment, but as of KSPI v.10.3, the telescope will only draw liquid helium from cryostats which are directly attached and/or stacked (similar to a rocket engine's fuel source).  If tanks are spread out over the ship, the liquid helium may be transferred into the directly attached tank from anywhere on the ship.  Tools such as the [TAC Fuel Balancer](http://kerbalspaceport.com/tac-fuel-balancer-v1-0/) (another mod) may be useful for constant resource transfer without having to constantly CTRL-RightClick cryostats. 
 
 ## Mission 1: Deep Field Survey
 This mission is quite simple: just put the telescope in orbit; your scientists use it to gradually accumulate science.  The deep field survey is similar to one of the missions accomplished by the [Hubble Space Telescope](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) (a near-infrared telescope).
