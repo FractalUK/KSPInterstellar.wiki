@@ -68,7 +68,7 @@ ALL radiators are less effective in space, so be sure to test your craft in both
 ### Heat Radiator
 * **Mass:** 0.8 t
 * **Maximum Heat Radiated:** 75.337 MW / 3,403.64 MW
-* **Maximum Temperature:** 1350 K / 3500 K2
+* **Maximum Temperature:** 1350 K / 3500 K
 * **Radiator Area:** 400 m^2
 
 ### Huge Heat Radiator
