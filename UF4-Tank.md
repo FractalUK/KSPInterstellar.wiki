@@ -1,0 +1,1 @@
+A tank which holds [[UF4]].  Do not let Jeb store snacks in these due to potential residual radioactivity.
