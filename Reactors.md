@@ -67,7 +67,7 @@ Powering these beasts requires [[antimatter]].  Antimatter is difficult to colle
 ![Reactor Outputs](http://i.imgur.com/Sk6JrMS.png)
 ![Fusion Reactor Outputs](http://i.imgur.com/jNrLBZR.png)
 
-_All outputs assume liquid fuel.  Visit the [[Thermal Rocket Nozzle and Thermal Turbojet]] page for a complete breakdown of different fuels_
+_All outputs assume liquid fuel.  Visit the [[Thermal Rocket Nozzle and Thermal Turbojet]] page for a complete breakdown of different fuels.  Does not yet include the new Tier 2 fission reactors._
 
 ## Part Stats
 _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core temperature by 1.18 and power output by 1.38.  Lifetime will be considerably shorter when Thorium fueled._
