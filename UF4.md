@@ -1,1 +1,1 @@
-Uranium Tetraflouride is a common fuel for molten salt fission reactor designs.
+Uranium Tetraflouride (UF4) is a common fuel for molten salt fission reactor designs.
