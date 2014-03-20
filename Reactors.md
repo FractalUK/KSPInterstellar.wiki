@@ -4,7 +4,7 @@
 1. [[Part Stats|Reactors#part-stats]]
 1. [[Summary of Part Options|Reactors#summary-of-part-options]]
 
-## Overview
+# Overview
 Reactors are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximize energy density in order to keep weight to a minimum.
 
 In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [[thermal rockets and turbojets|Thermal Rocket Nozzle and Thermal Turbojet]] to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
@@ -13,15 +13,16 @@ This pack includes three types of reactors in various sizes:
 
 * Nuclear reactors, powered by either [[uranium tetraflouride|UF4]], [[thorium tetraflouride|ThF4]], or [[Uranium Nitride]].  They provide long term amounts of low power.
 * Fusion reactors, powered by [[deuterium]] and [[tritium]], requires MJ to start and operate the reaction laser.  They provide a medium amount of power but with a shorter lifetime.
+* Antimatter initiated reactors, powered by a mix of conventional [[fission|Uranium Nitride]]/[[fusion fuels|Deuterium]] and [[antimatter]] to lighten fusion reactor designs.
 * Antimatter reactors, powered by (you guessed it) [[antimatter]].  They provide insane amounts of power but eat antimatter at an alarming rate.
 
 Reactor effectiveness is determined by two properties: Power -- which is simply the amount of [[thermal power]] they produce -- and core temperature, which determines the efficiency that [generators](Electrical Generators) operate and the specific impulse of attached [thermal rockets](Thermal Rocket Nozzle and Thermal Turbojet).  In general, antimatter reactors produce the more power than fusion reactors of the same size.  Likewise, fusion reactors produce more power than fission reactors.  Fusion reactors have higher core temperatures than fission reactors.  The core temperature of antimatter reactors depend on the size of the reactor.
 
 When upgraded, a reactor's power and core temperature both increase by a significant amount, along with fuel consumption to match.
 
-## Reactor Types
+# Reactor Types
 
-### Fission Reactors
+## Fission Reactors
 Fission reactors are the first type of reactor you can unlock.  There are two tiers of fission reactors.  The first tier available are molten salt reactors which have low temperature and power generation, but longer reactor lifespans.  The second tier is unlocked later in the tech tree and are based on particle bed reactor design which feature higher temperatures and power generation capabilities which are inversely related to the reactor temp.  The second tier, when upgraded produces a large amount of charged particles.
 
 **Tier 1: Molten Salt Fission Reactors**  They have the lowest temperature and thermal power of all the reactors, but they balance out with their long-lasting stores of UF4 or ThF4.  Fission reactors can last a very long time without refueling.  The actinide waste can also be reprocessed using a refinery or a science lab to vastly increase their lifespan, and the reactors can be refueled to extend it indefinitely.  The fission reaction requires a minimum power level to sustain itself, and so these reactors cannot go below 25% power production unless they are shut off.
@@ -38,12 +39,17 @@ Reactors can also use [[thorium tetraflouride|ThF4]], using ThF4 gives increased
 
 **Tier 2: Particle Bed/Dusty Plasma Fission Reactors**
 
-The "Sethlans" Particle Bed Fission Reactors are new as of KSPI v.10.  The second tier of fission reactors uses [[Uranium Nitride]] as the fuel.  These reactors are considerably lighter, have a higher core temperature than molten salt designs, and they generate a high amount of charged particles.  Despite these advantages, they hold a relatively small amount of fuel which is used at a considerably higher rate.
+The "Sethlans" and "Akula" Particle Bed / Dusty Plasma Fission Reactors are new as of KSPI v.10.  The second tier of fission reactors uses [[Uranium Nitride]] as the fuel.
 
-While additional fuel can be processed using the [[ISRU Refinery]], the weight of these modules/resources reduces the effectiveness of a Sethlans reactor being used as a continuous source of power. These reactors are likely to be used on non-probe missions where the reactors can be turned on and off as needed.
+These reactors are part of a new series of fission reactors with slightly different capabilities.  The flagship "Akula" reactor (the smaller sizes are referred to as "Sethlans" and "Sethlans 2") provides tremendous power output, operating in un-upgraded form as a Particle Bed reactor, which operates up to potentially higher temperatures than Molten Salt designs but has a power output that is inversely related to temperature.  Once upgraded, the reactor is a Dusty Plasma design capable of producing a high proportion of its power as charged particles.
 
+These reactors are considerably lighter, have a higher core temperature than molten salt designs, and they generate a high amount of charged particles.  Despite these advantages, they hold a relatively small amount of fuel which is used at a considerably higher rate.
 
-### Fusion Reactors
+Unlike the other fission reactors, the design enables the lifetime of the reactor (at full power) to be nearly the same despite the size of the reactor.  When the reactor is running at 25%, there is a slight difference in terms of fuel consumption between reactor sizes.  This difference is not terribly helpful as none of the reactors are capable of running for more than a year without refueling.
+
+While additional fuel can be processed using the [[ISRU Refinery]], the weight of these modules/resources reduces the effectiveness of a these reactor being used as a continuous source of power. These reactors are likely to be used on manned missions where the reactors can be turned on and off as needed for bursts of energy.  A kerbal is required to start and stop these reactors.
+
+## Fusion Reactors
 Fusion reactors are the second reactor type unlocked, and they serve as the mid-range reactor.  They provide more power to mass than nuclear reactors and have comparable core temperatures to the upgraded fission reactors (which are unlocked at the same time as fusion reactors).
 
 A fusion reaction is more complex than a fission reaction to maintain.  Thus, fusion reactors require a constant supply of electricity in order to operate.  The amount of power they require is much less than they produce with a generator, and therefore it is wise to always have an electrical generator attached to at least one fusion reactor so that they can sustain themselves.  Unlike fission reactors, fusion reactors do not need a kerbal to shutdown or restart them.  All they require to restart is a sufficient supply of electricity to run the internal laser for a fraction of a second in order to jump-start the reaction.  On the other hand, like fission reactors, they must operate at a minimum of 30% power production.
@@ -54,7 +60,7 @@ The ratio of thermal power to charged particles a fusion reactor produces is dep
 
 All three fuel modes have the same core temperature and total power output.  Fuel and power consumption, however, is different.  D/He-3 fusion consumes the least amount of fuel mass per unit of power generated and requires 1.5x the power of D/T to sustain the reaction.  Pure He-3 is the most mass inefficient and requires 2x the power of D/T to sustain the reaction.  The fuel mode of a reactor can be swapped at any time, provided you have the fuel for it.
 
-### Antimatter Reactors
+## Antimatter Reactors
 Antimatter reactors are the last to be unlocked, and provide some of the best end-game performance.  They operate counter-intuitively compared to fission and fusion reactors.  The smaller reactors have lower core temperatures and therefore less efficiency, but they have a higher TWR over the larger reactors.  They are also more flexible than either fission or fusion reactors, and thus have no minimum power output.
 
 Their core temperatures are inferior to upgraded fusion reactors, which you will gain access to when you unlock antimatter.  However, they provide so much more power for their mass that they are still very effective in any situation that requires a high level of thrust.  If you require more fuel efficiency, they also can be used to power the high-efficiency plasma engine, which provide very respectable amounts of thrust at these power levels.  Once upgraded, they outclass every other reactor in both core temperature and power production and therefore offer superior performance in every way.
@@ -63,14 +69,15 @@ All of the antimatter reactors are powerful enough to launch payloads to orbit u
 
 Powering these beasts requires [[antimatter]].  Antimatter is difficult to collect, and is the only resource that cannot be procured from the VAB.  It must be created in a science lab or collected by an orbital collector farm.  A thousand or so units of antimatter should be sufficient for most short-term missions.  Unlike fission or fusion reactors, antimatter reactors will only consume antimatter when necessary, so you can get by with very little if you only perform a small amount of burns.  It is recommended to provide a secondary power source such as a fission or fusion reactor in order to power the antimatter containment devices.  Otherwise, you are likely to burn up your entire antimatter supply powering the containment devices during the long transfers.
 
-## Charts
+# Charts
 ![Reactor Outputs](http://i.imgur.com/Sk6JrMS.png)
 ![Fusion Reactor Outputs](http://i.imgur.com/jNrLBZR.png)
 
 _All outputs assume liquid fuel.  Visit the [[Thermal Rocket Nozzle and Thermal Turbojet]] page for a complete breakdown of different fuels.  Does not yet include the new Tier 2 fission reactors._
 
-## Part Stats
-_Fission reactor stats are for Uranium. To adjust for Thorium, multiply core temperature by 1.18 and power output by 1.38.  Lifetime will be considerably shorter when Thorium fueled._
+# Part Stats
+## Fission Reactor Parts
+_Fission molten salt reactor stats are for Uranium. To adjust for Thorium, multiply core temperature by 1.18 and power output by 1.38.  Lifetime will be considerably shorter when Thorium fueled._
 ### 62.5 cm "SAFE-1500" Fission Reactor
 * **Mass:** 0.3375 t (0.225 t dry)
 * **Resources:** 0.0225 m^3 [[UF4]] (0.1125 t)
@@ -107,6 +114,37 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Lifetime at 25%:** 6 years 342 days / 2 year 114 days
 * **Lifetime at full power:** 1 year 268 days / 211 days
 
+***
+_Particle bed fission reactors do not have different fuel types.  There is no ability to switch from [[uranium nitride]] to thorium._
+
+### 1.25m "Sethlans" Fission Reactor
+* **Mass:** 1.8286 t (1.7986 t dry)
+* **Resources:** 2.0 l [[Uranium Nitride]] (0.030 t)
+* **Core Temperature:** 1,173 K / 4,100 K
+* **Power Output:** 85 MW / 142 MW
+* **Consumption:** 0.035236644 l per day / 0.02851048 l per day
+* **Lifetime at 25%:** 227.0 days / 280.6 days
+* **Lifetime at full power:** 56.7 days / 70.1 days
+
+### 2.5m "Sethlans 2" Fission Reactor
+* **Mass:** 9.7202 t (9.5002 t dry)
+* **Resources:** 15.4 l [[Uranium Nitride]] (0.220 t)
+* **Core Temperature:** 1,173 K / 4,100 K
+* **Power Output:** 770 MW / 1285 MW
+* **Consumption:** 0.3192007 l per day / 0.2582715 l per day
+* **Lifetime at 25%:** 193.0 days / 238.5 days
+* **Lifetime at full power:** 48.2 days / 59.6 days
+
+### 3.75m "Akula" Fission Reactor
+* **Mass:** 30.287 t (28.997 t dry)
+* **Resources:** 90 l [[Uranium Nitride]] (1.290 t)
+* **Core Temperature:** 1,173 K / 4,100 K
+* **Power Output:** 4500 MW / 7500 MW
+* **Consumption:** 1.865458 l per day / 1.507421 l per day
+* **Lifetime at 25%:** 193.0 days / 238.8 days
+* **Lifetime at full power:** 48.2 days / 59.7 days
+
+## Fusion Reactors
 ### 62.5 cm "GEKKO" Fusion Reactor
 * **Mass:** 0.2813 t (0.275 t dry)
 * **Resources:** 3.125 kg [[Deuterium]] (0.0031 t), 3.125 kg [[Tritium]] (0.0031 t)
@@ -147,6 +185,19 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Lifetime at 10%:** 9 years 222 days / 3 years 74 days
 * **Lifetime at full power:** 351 days / 117 days
 
+## Antimatter Initiated Reactor Parts
+_Some of the reactor tool-tips for the Antimatter Initiated Reactor appear to be wrong when in-game._
+
+### 3.75 m Antimatter Initiated Reactor
+* **Mass:** 12.786 t
+* **Resources:** 20 l [[Uranium Nitride]] (0.29 t), 0 kg [[Deuterium]] (0.0 t), 0 kg [[Helium-3]] (0.0 t), 0 mg [[Antimatter]]
+* **Core Temperature:** 19,394 K / 68,319 K
+* **Power Output:** 14.793 GW / 44.379 GW
+* **Consumption:** 3.37 kg/day D/He-3, 0.00005888 m^3/day UF4, 49.31 ng/day [[Antimatter]] / 10.48 kg/day of D/He-3, 0.00005888 m^3/day UF4, 147.93 ng/day [[Antimatter]]
+* **Runtime on 1000 mg of Antimatter**: ?
+
+## Antimatter Reactor Parts
+
 ### 1.25 m Antimatter Reactor
 * **Mass:** 2 t
 * **Core Temperature:** 6698 K / 140,278 K
@@ -168,7 +219,7 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 * **Consumption:** 3.7395 mg per second / 11.2185 mg per second
 * **Runtime on 1000 mg of Antimatter**: 4 minutes 27 seconds / 1 minute 29 seconds
 
-## Summary of Part Options
+# Summary of Part Options
 ### Activate/Deactivate/Toggle Reactor
 * **Available to:** Fusion Reactor, Antimatter Reactor
 * **EVA Only:** No
@@ -176,13 +227,13 @@ _Fission reactor stats are for Uranium. To adjust for Thorium, multiply core tem
 Fusion and Antimatter Reactors can be started and shutdown at will.  Fusion reactors do require the available power to run their laser or they will immediately shutdown.
 
 ### Enable/Disable Tritium Breeding
-* **Available to:** Fission Reactor, Fusion Reactor.
+* **Available to:** Fission Reactor (tier 1 only), Fusion Reactor.
 * **EVA Only:** No
 
 Nuclear reactors can also be used to breed [[Tritium]], an important isotope of Hydrogen used in nuclear fusion. Enabling tritium breeding requires a source of [[Lithium]] on the ship, this Lithium will slowly be turned into Tritium.
 
 ### Manual Restart/Shutdown
-* **Available to:** Fission Reactor
+* **Available to:** Fission Reactors (both tiers 1 and 2)
 * **EVA Only:** Yes
 
 Nuclear reactors require an EVA to turn off and restart.  Once the reactor has been shutdown, it will continue to produce a small amount of power for the next three days, this is from the radioactive decay of fission products inside the reactor.  The amount of power available will decay with a 9 hour half-life.  It is not safe to do anything further with the reactor until the decay heating period has ended.
