@@ -186,14 +186,14 @@ _Particle bed fission reactors do not have different fuel types.  There is no ab
 * **Lifetime at full power:** 351 days / 117 days
 
 ## Antimatter Initiated Reactor Parts
-_Some of the reactor tool-tips for the Antimatter Initiated Reactor appear to be wrong when in-game._
+_Some of the reactor tool-tips for the Antimatter Initiated Reactor appear to be wrong when in-game.  Particlarly whether Uranium Nitride or UF4 is used as the fission fuel._
 
 ### 3.75 m Antimatter Initiated Reactor
 * **Mass:** 12.786 t
 * **Resources:** 20 l [[Uranium Nitride]] (0.29 t), 0 kg [[Deuterium]] (0.0 t), 0 kg [[Helium-3]] (0.0 t), 0 mg [[Antimatter]]
 * **Core Temperature:** 19,394 K / 68,319 K
 * **Power Output:** 14.793 GW / 44.379 GW
-* **Consumption:** 3.37 kg/day D/He-3, 0.00005888 m^3/day UF4, 49.31 ng/day [[Antimatter]] / 10.48 kg/day of D/He-3, 0.00005888 m^3/day UF4, 147.93 ng/day [[Antimatter]]
+* **Consumption:** 3.37 kg/day D/He-3, 0.00005888 m^3/day UF4, 49.31 ng/day [[Antimatter]] / 10.48 kg/day of D/He-3, 0.00005888 m^3/day [[Uranium Nitride]], 147.93 ng/day [[Antimatter]]
 * **Runtime on 1000 mg of Antimatter**: ?
 
 ## Antimatter Reactor Parts
