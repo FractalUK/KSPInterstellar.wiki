@@ -25,7 +25,7 @@ There are several types of reactor/modes that output both Charged Particles and 
 
 ## Notes
 
-After unlocking Experimental Electronics, Direct Drive mode becomes the default for fusion generators. Be sure to check before launch that any generators that should be set to KTEC Solid State Generator mode have not reverted to a Direct Conversion generator mode, as it sometimes does.
+After unlocking Experimental Electronics, Direct Conversion mode becomes the default for fusion generators. Be sure to check before launch that any generators that should be set to KTEC Solid State Generator mode have not reverted to a Direct Conversion generator mode, as it sometimes does.
 
 **This part must be connected directly to a [[reactor|Reactors]] in order to function and can only utilize the output of one reactor at a time.**
 
