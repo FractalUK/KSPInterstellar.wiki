@@ -100,7 +100,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 Current upgradeable parts and the Technologies which unlock upgrades (More soon!)
 
 * **Experimental Electrics**
-  * Electric Generator: Brayton Turbine → KTEC Thermoelectric (better efficiency)
+  * Electric Generator: Brayton Turbine → KTEC Thermoelectric/Direct Conversion (better efficiency)
   * Heat Radiator: Mo Li Heat Pipe → Graphene Radiator (better efficiency)
 * **Fusion Power**
   * Nuclear Reactor: Solid Core Reactor → Gas Core Reactor (3x power output)
