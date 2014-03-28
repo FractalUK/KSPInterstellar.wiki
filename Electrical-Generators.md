@@ -16,7 +16,7 @@ For reactors that output a portion of energy as Charged Particles along with The
 There are several types of reactor/modes that output both Charged Particles and Thermal Power.
 - Deuterium/Tritium mode Fusion
 - Deuterium/Helium-3 mode Fusion
-- "Sethlans"/"Akula" Fission
+- "Sethlans"/"Akula" Fission reactors
 
 Note: After unlocking Experimental Electronics, Direct Drive becomes the default mode for fusion generators. Be sure to check before launch that any generators that should be set to KTEC Solid State Generator mode have not reverted to Direct Conversion Generator, as it sometimes does.
 
