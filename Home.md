@@ -24,6 +24,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust
 * [Plasma Engine](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
 * [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft
+* [[ATTILA Thruster]] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
 
 ### Energy Production
 * [Reactors](wiki/Reactors) - Can be Fission, Fusion or Antimatter.
@@ -64,6 +65,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 ### Thermal Management
 * [[Radiators]] - Dissipate waste heat into space
+* [[Intake Pre-cooler]] - A modification to the stock part.  Now it cools intake air to reduce engine overheating at high speeds.
 
 ## Resources 
 
