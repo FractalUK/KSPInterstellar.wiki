@@ -27,7 +27,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[ATTILA Thruster]] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
 
 ### Energy Production
-* [Reactors](wiki/Reactors) - Can be Fission, Fusion or Antimatter.
+* [Reactors](wiki/Reactors) - Uses special fuel to generate energy long-term. Can be Fission, Fusion or Antimatter.
 * [Electrical Generators](wiki/Electrical-Generators) - Takes power from a reactor and produces electrical energy.
 
 ### FTL Propulsion
@@ -88,9 +88,9 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[Liquid Helium]] - this is ordinary He4, used for cryogenic cooling of scientific instruments
 * [[Actinides]] - Heavy actinide wastes produced by fission reactors.  This stuff is the nasty nuclear waste; it cannot be removed from reactors, so the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](Uranium Tetraflouride) or [[ThF4]]) and [[Depleted Fuels]].
 * [[Depleted Fuels]] - Waste containing some highly radioactive but short lived fission products and non-fissionable heavy elements
-* [[Exotic Matter]] - produced by the [[Alcubierre Drive]] and consumed on every jump
+* [[Exotic Matter]] - Produced and required by the [[Alcubierre Drive]] and consumed on every jump.
 * [[Thermal Power]] - All reactors produce heat, which you can then use in several ways
-* [[MegaJoules]] - Electrical generators consume Thermal Power to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [[Alcubierre Drive]] to consume as much energy as you want to feed it without starving other components.)
+* [[MegaJoules]] - Electrical generators consume Thermal Power to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd because electricity is already in the game, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [[Alcubierre Drive]] to consume as much energy as you want to feed it without starving other components.)
 * [[Waste Heat]] - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the [[Waste Heat]] bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
 * [[Ammonia]] - a colorless gas which can be used to enhance [UF4](Uranium Tetraflouride) for use in particle bed fission reactors.
 * [[Water]] - Used in refinery processes to create various other products.
