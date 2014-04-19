@@ -117,6 +117,15 @@ _Fission molten salt reactor stats are for Uranium. To adjust for Thorium, multi
 ***
 _Particle bed fission reactors do not have different fuel types.  There is no ability to switch from [[uranium nitride]] to thorium._
 
+### 62.5cm "Sethlans" Fission Reactor
+* **Mass:** 0.35 t (t dry)
+* **Resources:** 0.25 l [[Uranium Nitride]] ( t)
+* **Core Temperature:**  K /  K
+* **Power Output:**  MW /  MW
+* **Consumption:**  l per day /  l per day
+* **Lifetime at 25%:**  days /  days
+* **Lifetime at full power:**  days /  days
+
 ### 1.25m "Sethlans" Fission Reactor
 * **Mass:** 1.8286 t (1.7986 t dry)
 * **Resources:** 2.0 l [[Uranium Nitride]] (0.030 t)
