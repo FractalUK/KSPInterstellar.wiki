@@ -27,6 +27,5 @@ To conduct this kind of mission, there are four criteria which must be satisfied
 Thanks to _xfrankie_ from the forums for this list.  Source: [KSPI Thread on the KSP forums] (http://forum.kerbalspaceprogram.com/threads/43839-0-23-KSP-Interstellar-%28Thermal-Helper-Solar-Sail-Impactors-Fusion%29-Version-0-10-3/page673).
 
 ## Potential Issues
-The IR telescope is known to have problems with switching vessels as switching vessels cause you to lose all efficiency on the telescope requiring a EVA to restore efficiency of the telescope.  Thus, the IR telescope only produces meaningful amounts of science when it is the active vessel and has a high efficiency percentage.
 
 Some of the in-game messages (from a right-click) do not fully display within the window which pops up.  As such it can be difficult to read some of the errors which are reported there.
