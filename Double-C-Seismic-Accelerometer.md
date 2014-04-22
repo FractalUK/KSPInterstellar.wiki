@@ -8,6 +8,7 @@ Impactors needn't even be within physics range (2.5km) of an active science inst
 You will see the message "Impact recorded, science report can now be accessed from one of your accelerometers deployed on this body".
 5. Go to the accelerometer probe and click on it - "Collect Impact Data".
 6. Transmit data (you will need a lot of electricity - maybe several thousand) or land the probe back on Kerbin and recover it to receive the science.
+    * Specifically, the size of the transmitted data is fixed at 2.5 Mits per point of science. If you know how much power your antenna uses per Mit transmitted, you can translate the maximum science given below into the maximum possible power requirement.
 
 The amount of science you get depends on the number of detectors you have and their position (more detectors will give you a bit more science beyond what one alone will give you).
 It's infinitely repeatable but the gains will get smaller with each impact, the result of that is on low science worlds (like Kerbin) only a few experiments are necessary to get almost all of the science that is practically available.  Distant high science worlds will be viable for a larger number of experiments.
