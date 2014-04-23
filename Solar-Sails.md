@@ -26,7 +26,7 @@ In a solar orbit, there will be two vectors acting on the craft. One vector will
 
 ![](http://wiki.solarsails.info/images/3/3c/Sailmch2.gif)
 
-_(Images from SolarSailWIki, by Ben Diedrich, under a Creative Commons Licence)_
+_(Images from SolarSailWiki, by Ben Diedrich, under a Creative Commons Licence)_
 
 Since this will take a long time to take effect, the sail may complete several solar orbits before reaching it's destination. Therefore, this will require holding a heading, time warping, re-adjusting the heading, and time warping again.
 
