@@ -9,7 +9,7 @@ Reactors are devices that are designed to use up some fuel in order to create he
 
 In KSP Interstellar, reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [[thermal rockets and turbojets|Thermal Rocket Nozzle and Thermal Turbojet]] to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
 
-This pack includes three types of reactors in various sizes:
+This pack includes four types of reactors in various sizes:
 
 * Nuclear reactors, powered by either [[uranium tetraflouride|UF4]], [[thorium tetraflouride|ThF4]], or [[Uranium Nitride]].  They provide long term amounts of low power.
 * Fusion reactors, powered by [[deuterium]] and [[tritium]], requires MJ to start and operate the reaction laser.  They provide a medium amount of power but with a shorter lifetime.
