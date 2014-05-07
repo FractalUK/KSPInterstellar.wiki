@@ -18,13 +18,13 @@ To conduct this kind of mission, there are four criteria which must be satisfied
 
 1. The craft must have **either a manned [[science lab]] or an _upgraded_ [[Computer Core]]**.  
 
-2. The craft must be in a **stable orbit around Kerbol** at a distance of at least 550 AU (equal to 7500Gm altitude from [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol)).  Orbital eccentricity should be approximately ~1 and there should be ~0 degree inclination.  If you travel out to this location using the [[Alcubierre Drive]] then this may mean having to scrub off over 9km/s of delta-v.  A suitably high-powered engine will be necessary.
+2. The craft must be in a **stable orbit around Kerbol** at a distance of at least 550 AU (equal to 7500Gm altitude from [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol)).  Orbital eccentricity should be approximately ~1 and there should be ~0 degree inclination.  If you travel out to this location using the [[Alcubierre Drive]] then this may mean having to scrub off over 9km/s of delta-v.  A suitably high-powered engine will be necessary. This distant orbit is what allows the telescope to use the gravitational field of Kerbol to magnify images of nearby solar systems.
 
-3. **[[Liquid Helium]]**.  Lots of it.  More than you might think.  Each active gravitational-lens telescope uses ~9.3 units per second when active.
+3. **[[Liquid Helium]]**. A cryostat will last ~700 earth-days when powered. This boil-off is constant, regardless of the state of the telescope, so you'll need to get out to that distant orbit quickly.
 
-4. **A kerbal**.  Periodic EVA maintenance is necessary for each telescope.  The telescope's performance is reduced over time, _or if you switch to another craft_, and can only be restored via EVA (get the kerbal close to it and then right-click it for the option to re-calibrate).  When at 100% you receive 15 science per day per telescope.
+4. **A kerbal**.  Periodic EVA maintenance is necessary for each telescope.  The telescope's performance is reduced over time, _or if you switch to another craft (probably a bug)_, and can only be restored via EVA (get the kerbal close to it and then right-click it for the option to re-calibrate).  When at 100% you receive 15 science per day per telescope.
 
-Thanks to _xfrankie_ from the forums for this list.  Source: [KSPI Thread on the KSP forums] (http://forum.kerbalspaceprogram.com/threads/43839-0-23-KSP-Interstellar-%28Thermal-Helper-Solar-Sail-Impactors-Fusion%29-Version-0-10-3/page673).
+Thanks to _xfrankie_ and _artforz_ from the forums for this list.  Sources: [KSPI Thread on the KSP forums] (http://forum.kerbalspaceprogram.com/threads/43839-0-23-KSP-Interstellar-%28Thermal-Helper-Solar-Sail-Impactors-Fusion%29-Version-0-10-3/page673), [different page of the same thread](http://forum.kerbalspaceprogram.com/threads/43839-0-23-5-KSP-Interstellar-%28Toolbar-Integration-New-Models-New-Tech%29-Version-0-11/page909).
 
 ## Potential Issues
 
