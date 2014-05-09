@@ -13,3 +13,9 @@ If you jump toward your parent body, your orbit's periapsis will be closer to th
 
 Similarly, you can perform a gravity-assisted capture using multiple jumps.  If you arrive at your target with too fast of a relative velocity to stabilize, you can slow yourself down by first warping to a point where your ship is close to the parent body and has a relative velocity that points directly away from it.  Let your ship get slowed down by gravity, then as you are close to leaving the planetary SoI, jump back directly toward the planet.  You can repeat this process indefinitely until you have a velocity slow enough to easily establish an orbit.
 
+### Alternate model
+Forum user zzz created an alternative model for the warp drive with a collapsible outer ring.
+
+![Folding Alcubierre drive](http://i.imgur.com/Gfqt1Im.jpg)
+
+This model is available for download from [http://www.mediafire.com/?ewkw5zkzuss6s2h](http://www.mediafire.com/?ewkw5zkzuss6s2h). The sample .cfg files in the archive use the same internal `name` as the original Alcubierre part, so some .cfg editing will be necessary to integrate them into your KSP installation without conflicts.
