@@ -1,18 +1,11 @@
-**Issue:**
+**Issue:** WarpTrail Loses it's colors
 
-WarpTrail Loses it's colors
+**Cause:** Impropper installation of Active Texture Management
 
-**Cause:**
+**Solution:** Follow this guide:
 
-Impropper installation of Active Texture Management
-
-**Solution:**
-
-Follow this guide:
-
-1.)
-- Install KSP, Active Texture Management (Agressive) and KSPInterstellar.
-ATM: http://forum.kerbalspaceprogram.com/...eduction-packs
+**1.)**
+- Install KSP, [Active Texture Management (Agressive)](http://forum.kerbalspaceprogram.com/threads/59005-0-23-5-Release-3-1-Active-Texture-Management-Save-RAM-without-reduction-packs!) and KSPInterstellar.
 - run KSP at least once with these settings
 - close KSP
 - open GameData/BouldeCo/ActiveTextureManagerConfigs/
@@ -20,8 +13,7 @@ ATM: http://forum.kerbalspaceprogram.com/...eduction-packs
 - WarpTrail is fixed
 
 2.)[Optional] after that, I suggest to install this package:
-Green Skull ATM configs v1.0
-http://forum.kerbalspaceprogram.com/...=1#post1116712
+[Green Skull ATM configs v1.0](http://forum.kerbalspaceprogram.com/threads/59005-0-23-5-Release-3-1-Active-Texture-Management-Save-RAM-without-reduction-packs!?p=1116712&viewfull=1#post1116712) 
 It will overwrite some of the ATM files and it seems to increase the performance again quite a bit!
 Additionally it handles the warptrail specifically in it's configs.
 The result is impressive and the warp trail is still colorfull.
