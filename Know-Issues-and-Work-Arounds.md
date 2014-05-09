@@ -1,7 +1,7 @@
 There are some minor issues in KSPI and also some issues with other Plugins affecting KSPI.
 Most of them can be fixed with correct configuration of your game.
 
-1. [WarpTrail Loses it's colors](#Issue1)
+1. [WarpTrail Loses it's colors](#warptrail-loses-its-colors)
 
 
 If you know of an other issues **and it's fix!** feel free to add it here.
