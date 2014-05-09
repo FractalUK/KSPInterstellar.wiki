@@ -1,4 +1,14 @@
-**Issue:** WarpTrail Loses it's colors
+There are some minor issues in KSPI and also some issues with other Plugins affecting KSPI.
+Most of them can be fixed with correct configuration of your game.
+
+1. [WarpTrail Loses it's colors](#Issue1)
+
+
+If you know of an other issues **and it's fix!** feel free to add it here.
+
+***
+
+## WarpTrail Loses it's colors
 
 **Cause:** Impropper installation of Active Texture Management
 
@@ -20,3 +30,5 @@ The result is impressive and the warp trail is still colorfull.
 
 Thanks to all participants and contributors:
 Atrius129, rbray89 (ATM/BoulderCo), Green Skull 
+
+***
