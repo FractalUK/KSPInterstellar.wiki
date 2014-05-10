@@ -19,3 +19,9 @@ Forum user zzz created an alternative model for the warp drive with a collapsibl
 ![Folding Alcubierre drive](http://i.imgur.com/Gfqt1Im.jpg)
 
 This model is available for download from [http://www.mediafire.com/?ewkw5zkzuss6s2h](http://www.mediafire.com/?ewkw5zkzuss6s2h). The sample .cfg files in the archive use the same internal `name` as the original Alcubierre part, so some .cfg editing will be necessary to integrate them into your KSP installation without conflicts.
+
+### Known Issues
+
+When using the Active Texture Management mod, the warp drive's graphics when activated will be black. One potential solution for this is to delete the WarpPlugin.cfg from BoulderCo/ActiveTextureManagerConfigs .
+
+It can be replaced with the ATM configs made by Green Skull: v1.0 can be found [here](http://www.mediafire.com/download/4do9n2hwh4i2777/Green_Skull_ATM_configs_v1.0.zip).
