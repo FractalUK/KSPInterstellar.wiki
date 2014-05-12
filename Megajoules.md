@@ -10,6 +10,7 @@ To maintain compatibility, any component that produces MegaJoules will first che
 
   <dt>many solar panels → microwave power transmitter → microwave power receiver → plasma engine</dt>
   <dd>This works, provided the receiver/engine is on another ship.</dd>
+  <dd>Electric charge is needed to produce megajoules, the amount is proportional to the time taken for the electric charge to run out. This means you may need a significant amount of batteries to produce usable amounts of power when using gigantors in low Kerbol orbit</dd>
 
   <dt>nuclear reactor → electric generator → spotlights</dt>
   <dd>This works just fine; the generator will produce gobs of power and convert a trickle of it to ElectricCharge to power the lights.</dd>
