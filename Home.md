@@ -130,6 +130,7 @@ This is a fairly large and complicated mod, with a lot of interlocking subsystem
 * [[Fusion SSTO spaceplanes]]
 * [[Waste heat management]]
 * [[Basic microwave-powered plasma spacecraft]]
+* [[Solar power satellites]]
 * [[Ultra-light beamed-thermal launch craft]]
 * [[Antimatter infrastructure]]
 * [[Basic warp navigation]]
