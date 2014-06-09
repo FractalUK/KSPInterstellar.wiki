@@ -16,3 +16,17 @@ The Magnetometer is also capable of generating science reports.
 Note:
 
 As of version 0.10.3, a bug prevents the data from being collected by EVA as normal. To resolve this problem, refer to this [post.](http://forum.kerbalspaceprogram.com/threads/43839-0-23-KSP-Interstellar-%28Thermal-Helper-Solar-Sail-Impactors-Fusion%29-Version-0-10-3?p=1016522&viewfull=1#post1016522)
+
+Additionally, if you still cannot collect data during EVA, you'll need to edit your persistent/quicksave files to make sure that the collection event is enabled (note the text below in bold). Be sure to make a backup of your saves before attempting this procedure.
+
+CollectDataExternalEvent
+{
+active = True
+guiActive = True
+guiIcon =
+guiName = **Take Data**
+category =
+guiActiveUnfocused = True
+unfocusedRange = 1.2
+externalToEVAOnly = True
+}
