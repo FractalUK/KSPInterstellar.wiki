@@ -30,9 +30,9 @@ CollectDataExternalEvent
 {
 active = True
 guiActive = True
-guiIcon =
+guiIcon = 
 guiName = **Take Data**
-category =
+category = 
 guiActiveUnfocused = True
 unfocusedRange = 1.2
 externalToEVAOnly = True
