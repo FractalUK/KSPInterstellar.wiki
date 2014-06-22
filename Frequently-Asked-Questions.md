@@ -1,5 +1,8 @@
+
+
 1. [[Will the science lab generate research when my ship isn't the active vessel?|Frequently-Asked-Questions#will-the-science-lab-generate-research-when-my-ship-isnt-the-active-vessel]]
-1. [[I have a science lab but it is not generating science?|Frequently-Asked-Questions#i-have-a-science-lab-but-it-is-not-generating-science?]]
+1. [[I have a science lab but it is not generating science?|Frequently-Asked-Questions#I-have-a-telescope-in-orbit-but-it-is-not-generating-science?]]
+1. [[I have a telescope in orbit but it is not generating science?|Frequently-Asked-Questions#i-have-a-science-lab-but-it-is-not-generating-science?]]
 1. [[Will my ship continue collect/produce antimatter while my collector/science lab isn't on the active vessel?|Frequently-Asked-Questions#will-my-ship-continue-collect/produce-antimatter-while-my-collector/science-lab-isnt-on-the-active-vessel?]]
 1. [[I can't seem to connect the side node of the ISRU refinery to anything in the VAB even with part clipping enabled. Am I doing something wrong?|Frequently-Asked-Questions#i-cant-seem-to-connect-the-side-node-of-the-isru-refinery-to-anything-in-the-vab-even-with-part-clipping-enabled-am-i-doing something wrong]]
 1. [[I'd like to test out some ships without worrying about dissipating WasteHeat, how do I do this?|Frequently-Asked-Questions#id-like-to-test-out-some-ships-without-worrying-about-dissipating-wasteheat-how-do-i-do-this]]
@@ -21,6 +24,10 @@ Yes it will.  In order to receive the science from your labs, you will need to s
 ## I have a science lab but it is not generating science?
 
 In order to produce science with the Science Lab you need 5MW of energy from a Generator/Reactor or a Microwave Receiver.  It is independent of the E/C you have.  The stupidity of your Kerbals also affects how much science you will get.  Visit [[Science Lab]] for more info.
+
+## I have a telescope in orbit but it is not generating science?
+
+As of Interstellar version .11 the telescopes are currently bugged. The best way to get the science is to edit a quicksave to give yourself the amount of science you should have received.
 
 ## Will my ship continue collect/produce antimatter while my collector/science lab isn't on the active vessel?
 
