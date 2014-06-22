@@ -11,7 +11,7 @@ You will see the message "Impact recorded, science report can now be accessed fr
     * Specifically, the size of the transmitted data is fixed at 2.5 Mits per point of science. If you know how much power your antenna uses per Mit transmitted, you can translate the maximum science given below into the maximum possible power requirement.
 
 The amount of science you get depends on the number of detectors you have and their position (more detectors will give you a bit more science beyond what one alone will give you).
-It's infinitely repeatable but the gains will get smaller with each impact, the result of that is on low science worlds (like Kerbin) only a few experiments are necessary to get almost all of the science that is practically available.  Distant high science worlds will be viable for a larger number of experiments.
+It's infinitely repeatable but the gains will get smaller with each impact, the result of that is on low science worlds (like Kerbin) only a few experiments are necessary to get almost all of the science that is practically available. Science yield for each impact is half of the previous one (subject to any changes in the sensor grid). If you sum 1+1/2+1/4+…, the limit is 2, so max science is twice the yield of the first impact. Distant high science worlds will be viable for a larger number of experiments.
 
 When using multiple impactors you will need to rename each of them to a unique name; the game remembers the name of the impacts that have hit and won't award you science for repeated strikes.  Work around this by renaming them 2, 3, etc.
 
