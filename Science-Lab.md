@@ -27,32 +27,38 @@ Requires a science lab to be splashed down in ocean, at which point an "Activate
 ### Begin Research
 * **Power Consumption:** 5 MW
 
-A Lab's first and primary use is to create Science based on three things: which planet they are near, how smart the Kerbal is (low Stupidity trait) and what their altitude is. Generally the closer it is to the surface, the more science the lab will collect.  There is a minimum height as well. (i.e. you don't get more science per day at 100km versus 200km at Moho)
+A Lab's first and primary use is to create Science based on three things: which planet they are near, how smart the Kerbal is (low Stupidity trait) and what their altitude is. Generally the closer it is to the surface, the more science the lab will collect.  There is a minimum height as well. (i.e. you don't get more science per day at 100km versus 200km at Moho). Penalties are applied if the science module does not have a full crew or power.
 
 The science lab does not need to be the focused vessel to generate science.  So long as it has power available you may pilot other vessels and science will continue to generate "in the background."  _**In order to gain this science you must switch to the craft in order to receive it.  It is transferred automatically upon loading the craft.**_
 
 Note: this function will only work in career mode.
 
-**Approximate Science per day near Optimal Height**
-* Kerbin - 0.017
-* Moho - 3
-* Jool - 1.2
+The planetary bonuses are balanced with the difficulty.
 
-Landing a lab on the surface of a celestial body will also grant an increased science rate.
+| Planet Body | Base Multiplier | Landed |
+|-------------|-----------------|--------|
+| Kerbin | 1 | 2 |
+| Mun, Minmus | 2.5 | 5 |
+| Duna, Ike, Gilly | 5 | 10 |
+| Eve | 5 | 12.5 |
+| Dres | 7.5 | 2 |
+| Jool, Pol, Bop | 10 | 20 |
+| Tylo | 10 | 30 |
+| Laythe, Vall | 12 | 24 |
+| Kerbol (Sun) | 15 | 30 |
+| Eloo, Moho | 20 | 40 |
 
-The following science multipliers apply:
+Landing a lab on Jool or Kerbol is not recommended and will void the Science Lab's warranty.
 
-* Duna, Eve, Ike, Gilly: 5
-* Mun, Minmus: 2.5
-* Jool, Tylo, Pol, Bop: 10
-* Laythe, Vall: 12
-* Eloo, Moho: 20
-* Dres: 7.5
-* Kerbin: 1
-* Kerbol (Sun): 15
+There is a global 0.1 multiplier. 2 genius kerbals will net 50% more science. 2 kerbals with maximum stupidity will reduce the science by 50%.
 
-The landing multiplier is 3 for Tylo, 2.5 for Eve and 2 for everything else.  Landing a lab on Jool or Kerbol is not recommended and will void the Science Lab's warranty.
+Putting all this together, you get the following values (varying based on kerbal stupidity):
 
+| Planet Body | Optimal Height | Surface |
+|-------------|----------------|---------|
+| Kerbin | 0.05 to 0.15 | 0.1 to 0.3 |
+| Mun, Minmus | 0.125 to 0.375 | 0.25 to 0.75 |
+| Eloo, Moho | 1 to 3 | 2 to 6 |
 
 ### Reprocess Nuclear Fuel
 * **Power Consumption:** 5 MW
