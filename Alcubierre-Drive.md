@@ -22,6 +22,4 @@ This model is available for download from [http://www.mediafire.com/?ewkw5zkzuss
 
 ### Known Issues
 
-When using the Active Texture Management mod, the warp drive's graphics when activated will be black. One potential solution for this is to delete the WarpPlugin.cfg from BoulderCo/ActiveTextureManagerConfigs .
-
-It can be replaced with the ATM configs made by Green Skull: v1.0 can be found [here](http://www.mediafire.com/download/4do9n2hwh4i2777/Green_Skull_ATM_configs_v1.0.zip).
+Some versions of Active Texture Management shipped a configuration for Interstellar that doesn't handle the warp-effect textures correctly. If you experience black textures on the warp-drive effect, delete the ATM config for WarpPlugin or replace it with a compatible version. The configuration included in the [Green Skull ATM Configs](http://www.mediafire.com/download/4do9n2hwh4i2777/Green_Skull_ATM_configs_v1.0.zip) pack is compatible.
