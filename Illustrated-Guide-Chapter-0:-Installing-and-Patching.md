@@ -161,4 +161,4 @@ TreeLoader is configured correctly. Go ahead and hit "install" to keep
 Interstellar from asking in the future. Because we aren't actually using
 TreeLoader, you can ignore the message telling you to restart KSP.
 
-*Coming Soon: Chapter 1 - Heat and Radiators*
+*[[Next: Chapter 1 - Heat and Radiators|Illustrated Guide Chapter 1: Heat and Radiators]]*
