@@ -124,7 +124,16 @@ Some parts are only ever upgraded individually:
 
 This is a fairly large and complicated mod, with a lot of interlocking subsystems. As such, it may be helpful to take a guided tour or two. These could be considered spoilers; you should perhaps attempt these yourself as the exploration of these systems is highly satisfying.
 
-(editor's note: we haven't written any guides yet, so I've just thought up some titles off the top of my head; feel free to pitch in and elaborate on them.)
+### The Illustrated Guide to Interstellar
+
+The Illustrated Guide aims to provide a brief introduction to all of the mod's major features in the order in which a career game will encounter them. These chapters are complete:
+
+* [[Illustrated Guide Chapter 0: Installing and Patching]]
+* [[Illustrated Guide Chapter 1: Heat and Radiators]]
+
+### Topic-Specific Guides
+
+These are topics for which we have more specific guides, and a few where we could use a guide if you know the mod and want to write one.
 
 * [[Long-duration nuclear airplanes]]
 * [[Fusion SSTO spaceplanes]]
