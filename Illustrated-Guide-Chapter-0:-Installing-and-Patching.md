@@ -52,7 +52,7 @@ negative empty costs. I've compiled the best fixes I've been able to find and
 added a few of my own.
 
 You can download the patches from https://www.dropbox.com/s/8qb2vxu06hjadq0/KSPI_scale_fixes.cfg?dl=0
-or copy the code from here into a .cfg file using your favorite text editor. This file should go in your /GameData/WarpPlugin folder.
+or copy the code from here into a .cfg file using your favorite text editor. Install KSPI_scale_fixes.cfg in GameData or any subfolder of GameData. ModuleManager will process the patches no matter where you install the file, so choose a location that will make sense if you need to find it again. I put it at the top level of GameData so it's easy to see and clear that it's not part of the Interstellar package; depending on how cluttered your GameData is, you might prefer to put it under WarpPlugin to make it easier to remember that it modifies Interstellar.
 ```
 // Corrections for Interstellar parts whose scale factors were affected by
 //  changes in KSP 0.25
