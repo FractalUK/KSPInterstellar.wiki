@@ -52,7 +52,7 @@ negative empty costs. I've compiled the best fixes I've been able to find and
 added a few of my own.
 
 You can download the patches from https://www.dropbox.com/s/8qb2vxu06hjadq0/KSPI_scale_fixes.cfg?dl=0
-or copy the code from here into a .cfg file using your favorite text editor.
+or copy the code from here into a .cfg file using your favorite text editor. This file should go in your /GameData/WarpPlugin folder.
 ```
 // Corrections for Interstellar parts whose scale factors were affected by
 //  changes in KSP 0.25
