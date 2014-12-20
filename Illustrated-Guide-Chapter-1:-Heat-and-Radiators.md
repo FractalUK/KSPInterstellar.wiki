@@ -174,4 +174,4 @@ The thermal helper has some additional features that are relevant if you equip
 your vessel with nuclear reactors. I'll return to cover these features once I've
 covered the reactors.
 
-*Coming soon: Chapter 2 - Science*
+*[[Next: Chapter 2 - Science|Illustrated Guide Chapter 2: Science]]*
