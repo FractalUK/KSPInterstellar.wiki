@@ -119,8 +119,8 @@ or copy the code from here into a .cfg file using your favorite text editor. Ins
     costOfResources = #$/RESOURCE[Antimatter]/maxAmount$
 
     // We should be able to pull the cost of antimatter from the resource
-    //  definition. Since that isn't working for some reason, I've copied and
-    //  pasted the current number.
+    //  definition. Since that runs into a bug in versions of ModuleManager
+    //  below 2.5.3, I've copied and pasted the current number.
     // @costOfResources *= #$@RESOURCE_DEFINITION[Antimatter]/unitCost$
     @costOfResources *= 4819.22
 
