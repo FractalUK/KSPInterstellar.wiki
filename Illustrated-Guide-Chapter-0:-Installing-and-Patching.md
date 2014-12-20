@@ -142,7 +142,7 @@ or copy the code from here into a .cfg file using your favorite text editor. Ins
 When you start a career save with TechManager installed, you will see a prompt
 to select which tech tree configurations will be enabled in this save.
 
-![TechManager - new career](http://i.imgur.com/sZQsgLK.png)
+![TechManager - new career](http://i.imgur.com/nFYdcmB.png)
 
 If Interstellar is your only mod that uses a custom tech tree, enable
 TechManager and select "Unofficial KSPI" as the only active tree.
