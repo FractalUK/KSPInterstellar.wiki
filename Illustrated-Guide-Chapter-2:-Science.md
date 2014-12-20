@@ -82,15 +82,15 @@ One impact has a base value of 50 science, with a multiplier for the difficulty
 of the body as shown on the table below. The value is halved for each successive
 impact on the same body.
 
-Body               | Multiplier
--------------------------------
-Kerbin             | 0.5x
-Mun/Minmus         | 5x
-Duna/Ike/Eve/Gilly | 7x
-Dres               | 8x
-Tylo/Pol/Bop       | 9x
-Laythe/Vall        | 11x
-Eeloo/Moho         | 14x
+Body               | Multiplier  
+-------------------|-----------  
+Kerbin             | 0.5x  
+Mun/Minmus         | 5x  
+Duna/Ike/Eve/Gilly | 7x  
+Dres               | 8x  
+Tylo/Pol/Bop       | 9x  
+Laythe/Vall        | 11x  
+Eeloo/Moho         | 14x  
 
 Multiple sensors on the same body provide another multiplier of up to 3.5 times
 the value of a single sensor. The exact multiplier is calculated based on the
