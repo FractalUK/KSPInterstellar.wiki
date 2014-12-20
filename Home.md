@@ -130,6 +130,7 @@ The Illustrated Guide aims to provide a brief introduction to all of the mod's m
 
 * [[Illustrated Guide Chapter 0: Installing and Patching]]
 * [[Illustrated Guide Chapter 1: Heat and Radiators]]
+* [[Illustrated Guide Chapter 2: Science]]
 
 ### Topic-Specific Guides
 
