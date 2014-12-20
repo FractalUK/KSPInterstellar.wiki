@@ -1,5 +1,4 @@
-*[[Previous: Chapter 1 - Heat and Radiators|Illustrated Guide Chapter 1: Heat
-and Radiators]]*
+*[[Previous: Chapter 1 - Heat and Radiators|Illustrated Guide Chapter 1: Heat and Radiators]]*
 
 # Chapter 2: Science
 
