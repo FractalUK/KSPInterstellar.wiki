@@ -1,6 +1,6 @@
-* **Power Consumption** 2500 MW
-* **Mass:** 10t
-* **Thrust:** 1100 kN
+* **Max Power Consumption** 2500 MW
+* **Mass:** 12t
+* **Thrust:** 1200 kN
 * **Isp:** 15,500s (full throttle) - 1,500,00s (1% throttle)
 
 The Deuterium/Tritium Vista Inertial Fusion Engine uses high-power lasers to ionize, compress, and fuse solid pellets of [deuterium](Deuterium) and [tritium](Tritium) fuel. The resultant rapidly expanding plasma is directed out the throat of the nozzle by strong electromagnetic coils. The engine does not require energy conversion from heat to electrical energy (like a plasma engine) and instead converts heat directly to kinetic energy, therefore providing a high specific impulse at a competitive energy cost.
