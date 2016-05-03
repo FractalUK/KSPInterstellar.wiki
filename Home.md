@@ -22,9 +22,17 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Deinonychus 1D Liquid Methane/Oxygen Engine](wiki/Deinonychus-1D-Liquid-Methane-Oxygen-Engine) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
 * [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped inertial fusion engine
 * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust
-* [Plasma Engine](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
+* [Plasma Thruster](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
 * [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft
-* [[ATTILA Thruster]] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
+* [ATTILA Thruster] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
+* [CANDLE Traveling Wave Reactor Engine] - Tiny nuclear engine designed for probes.
+* [Closed Cycle Gas Core Engine] - Heavy nuclear engine with huge isp.
+* [Direct Cycle Nuclear Turbojet] - Atomic engine suitable for spaceplanes.
+* [Magnetic Nozzle] - Advenced electric engine that uses electromagnetic field.
+* [Magneto Inertial Fusion Engine] - Fusion Engine.
+* [Solid NTR NERVA] - Basic nuclear engine.
+* [Thermal Launch Nozle] - Another thermal rocket designed for launches.
+* [Tokamak Fusion Engine] -
 
 ### Energy Production
 * [Reactors](wiki/Reactors) - Uses special fuel to generate energy long-term. Can be Fission, Fusion or Antimatter.
