@@ -25,7 +25,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [HA-1 Aluminum Hybrid Rocket](wiki/HA-1-Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse.
 * [Deinonychus 1-D](wiki/Deinonychus 1 D ) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
 * [D-T Vista](wiki/D T Vista) - A laser pumped inertial fusion engine.
-* [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
+* [Thermal Ramjet Nozzle / Thermal Turbojet](wiki/Thermal Ramjet Nozzle and Thermal Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
 * [Plasma Thruster](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma.
 * [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft.
 * [ATTILA Thruster] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
