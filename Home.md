@@ -7,7 +7,7 @@
 
 ## Introduction
 
-KSP Interstellar Extended is a continuation and expansion of oryginal [Fractal_UK](http://forum.kerbalspaceprogram.com/index.php?/profile/61595-fractal_uk/)idea. KSPI-e is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilizing [In-Situ](https://en.wikipedia.org/wiki/In_situ_resource_utilization) resources to expand the reach of Kerbal civilization.
+**KSP Interstellar Extended** is a continuation and expansion of oryginal [Fractal_UK](http://forum.kerbalspaceprogram.com/index.php?/profile/61595-fractal_uk/) idea. KSPI-e is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilizing [In-Situ](https://en.wikipedia.org/wiki/In_situ_resource_utilization) resources to expand the reach of Kerbal civilization.
 
 Players will first gain access to contemporary technologies that have not been widely applied to real space programs such as nuclear reactors, electrical generators and thermal rockets. By continuing down the tech tree and performing more research it is possible to unlock technologies such as fusion and even antimatter power.
 
