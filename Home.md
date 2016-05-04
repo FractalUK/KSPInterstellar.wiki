@@ -129,7 +129,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 ## Technology
 
-![Tech Tree](http://i.imgur.com/55xVHqY.png)
+![KSPI Tech Tree](http://i.imgur.com/LcekXKm.png)
 
 Current upgradeable parts and the Technologies which unlock upgrades (More soon!)
 
