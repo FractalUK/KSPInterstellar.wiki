@@ -1,4 +1,6 @@
-An electrical engine that provides more thrust than a [[Plasma Thruster|Plasma Engine]] but with a lower ISP.
+![](http://i.imgur.com/QLv57ry.png)
+
+An electrical engine that provides more thrust than a [[Plasma Thruster|Plasma Thruster]] but with a lower ISP.
 
 Here are some stats for a 1.25 ATTILA in vacuum, with 68MW of power (typical for an upgraded KIWI fission reactor):
 
