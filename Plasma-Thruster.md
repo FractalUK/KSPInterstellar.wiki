@@ -1,16 +1,6 @@
-### 62.5 cm Plasma Engine
-* **Mass:** 0.167 t
-* **Maximum Power:** 3.125 GW
+![](http://i.imgur.com/gtQ5O0J.png)
 
-### 1.25 m Plasma Engine
-* **Mass:** 1 t
-* **Maximum Power:** 25 GW
-
-### 2.5 m Plasma Engine
-* **Mass:** 6 t
-* **Maximum Power:** 200 GW
-
-Instead of generating thrust directly from [[thermal power]], it is possible to use [[electricity|MegaJoules]] to power plasma propulsion systems. These propulsion systems offer slightly different characteristics than [[thermal rockets|Thermal Rocket Nozzle and Thermal Turbojet]], tending to produce remarkable specific impulses but far lower levels of thrust. Getting large enough power plants into orbit to propel these creations across space is a challenge for any space program but the results, if successful, can be staggering.
+Instead of generating thrust directly from [[thermal power]], it is possible to use [[electricity|MegaJoules]] to power plasma propulsion systems. These propulsion systems offer slightly different characteristics than [[thermal rockets|Thermal Ramjet Nozzle and Thermal Turbojet]], tending to produce remarkable specific impulses but far lower levels of thrust. Getting large enough power plants into orbit to propel these creations across space is a challenge for any space program but the results, if successful, can be staggering.
 
 This part will automatically detect the amount of electrical power available from any electrical generators attached to the ship and will scale its power consumption accordingly. Thrust is determined by the amount of power consumed, while specific impulse is solely determined by choice of propellant.  The different sizes of plasma engine are functionally identical in all ways, except the larger engines have a larger cap on the maximum amount power they can use.  Attaching larger engines or multiple engines will only increase your thrust if you have enough power to hit the cap.
 
