@@ -1,10 +1,12 @@
+http://i.imgur.com/Pg1ARvc.png
+
 ### Principles
 
-A solar sail allows a spacecraft to propel itself using radiation pressure alone, removing the need to carry any reaction mass, and simply using the deflection of photon energy to provide thrust.
+A [solar sail ( wikipedia )](https://en.wikipedia.org/wiki/Solar_sail) allows a spacecraft to propel itself using radiation pressure alone, removing the need to carry any reaction mass, and simply using the deflection of photon energy to provide thrust.
 
 The acceleration gained from solar radiation is extremely small, but can be applied over a long period of time to reach extremely high speeds, given a large enough sail and a payload of low mass.
 
-In Interstellar, Solar sails function under non-physical timewarp, allowing for them to be useful for interplanetary travel.
+In KSPI-E , Solar sails function under non-physical timewarp, allowing for them to be useful for interplanetary travel.
 
 ### Understanding Solar Sails
 
