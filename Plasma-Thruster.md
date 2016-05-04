@@ -17,7 +17,7 @@ Before you unlock [[antimatter reactors|Reactors]], it is very difficult to get 
 
 However, this does not mean plasma engines are useless until you unlock antimatter.  In fact, it is fairly simple to run a plasma engine using nothing but [[microwave-beamed power|Microwave Power Transceivers]]. By setting up a simple power transmission network, it is possible to get decent levels of thrust using nothing but unupgraded nuclear reactors in orbit.  If you are having trouble getting significant levels of thrust, don't be afraid to swap to lower-ISP, higher-thrust fuels.  All the available fuels beat every stock engine except the ion engine in ISP, so they are still superior in performance.  Lithium and Liquid fuel both beat even the Ion engine in ISP.
 
-Once you unlock upgraded Antimatter reactors, antimatter [[thermal rockets|Thermal Rocket Nozzle and Thermal Turbojet]] will actually have better ISP than liquid-fueled plasma engines.  However, plasma engines will unlock the quantum vacuum upgrade at the same time, and thus plasma engines will continue to be useful even in the very late endgame.
+Once you unlock upgraded Antimatter reactors, antimatter [[thermal rockets|Thermal Ramjet Nozzle and Thermal Turbojet]] will actually have better ISP than liquid-fueled plasma engines.  However, plasma engines will unlock the quantum vacuum upgrade at the same time, and thus plasma engines will continue to be useful even in the very late endgame.
 
 ## Propellants
 ### Liquid Fuel (Hydrogen)
