@@ -76,8 +76,9 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 ### Resource Storage
 
 * [[Ammonia Storage Tank]]
-* [[Antimatter Containment Device]] - Store Antimatter
-* [[Deuterium Tritium Tank]] - Store Deuterium and Tritium
+* [[Antimatter Containment Device Large]] - ( and Antimatter Containment Device Compact ) Store Antimatter.
+* [[Deuterium/Tritium Radial Cyrostat]] - Store Deuterium and Tritium.
+* [[Deuterium/Tritium/Helium3 Cyrostat]] - Store Deuterium and Tritium and Helium.
 * [[Deuterium Tritium Cryostat]] - Store Liquid Deuterium/Tritium at cryogenic temperatures
 * [[Lithium Tank]] - Store Lithium
 * [[Helium-3 Tank]] - Store Helium-3
