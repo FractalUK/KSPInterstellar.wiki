@@ -1,7 +1,4 @@
-* **Mass:** 17.659 t (3 t dry)
-* **Thrust:** 550 kN
-* **ISP:** 250 s (ASL) - 286 s (Vacuum)
-* **Resources:** 434 [[Aluminium]] (5.859 t), 1760 Oxidizer (8.8 t)
+![](http://i.imgur.com/uwkLPv8.png)
 
 A hybrid rocket is a type of rocket that uses a solid fuel but a liquid oxidiser.  The throttle can thus be controlled by altering the rate at which the oxidiser is mixed with the fuel.  This particular version uses Aluminium as the fuel, which is not the best fuel by many measures but it can be found in high quantities in the crust of many bodies.
 
