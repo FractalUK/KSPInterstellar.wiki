@@ -1,5 +1,5 @@
 1. [Introduction](#introduction)
-1. [Instalation]
+1. [installation]
 1. [Parts](#parts)
 1. [Resources](#resources)
 1. [Technology](#technology)
