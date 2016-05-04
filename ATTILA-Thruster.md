@@ -22,4 +22,4 @@ For comparison, here is a plasma engine with the same power input:
     Liquid       0.9 kN    11213.0    <0.01/s
 
 
-As you can see, the ATTILA is much less efficient (meaning it has a lower ISP) than the plasma thruster, but produces about 4x the thrust.
+As you can see, the ATTILA is much less efficient (meaning it has a lower ISP) than the [[Plasma Thruster|Plasma Thruster]] , but produces about 4x the thrust.
