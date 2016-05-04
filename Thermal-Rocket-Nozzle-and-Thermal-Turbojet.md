@@ -7,7 +7,7 @@ As such, these rocket nozzles may produce almost innumerable combinations of thr
 
 ### Thermal Ramjet Nozzle
 
-http://i.imgur.com/SSaKUIu.png
+![](http://i.imgur.com/SSaKUIu.png)
 
 The ISP of a thermal rocket is dependent on the temperature of the reactor.  The hotter the reactor, the higher the ISP becomes.  The amount of thrust a nozzle provides is dependant on both the thermal power of the reactor / thermal receiver and the ISP.  The higher the thermal power, the more thrust it produces.  The higher the ISP, the less thrust it produces.  The exact relation is given by the equation `P=1/2 * F * ISP * G0`, where P is the power of the reactor/ thermal receiver, F is the thrust it provides, ISP is it's ISP, and G0 is the force of gravity at Earth's or Kerbin's surface (9.81 m/s^2).
 
@@ -25,7 +25,7 @@ The available options are:
 
 ### Thermal Turbojets
 
-http://i.imgur.com/2x9ZYuU.png
+![](http://i.imgur.com/2x9ZYuU.png)
 
 The thermal turbojet operates on a similar principle to the thermal rocket.  However, instead of using an onboard reaction mass, it uses the atmosphere as propellant.  Since they do not combust anything, they will function on any planetary body that has an atmosphere, regardless of whether it has oxygen.  Thus, the thermal turbojet requires no fuel of it's own and can fly as long as the attached reactor has fuel, which can be several years in the case of a nuclear reactor.  They will automatically throttle themselves based on the amount of intake air you are getting, so unlike regular turbojets they will not flame out under most conditions.
 
