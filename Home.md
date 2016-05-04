@@ -29,7 +29,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [Plasma Thruster](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma.
 * [Solar Sail](wiki/Solar Sail) - Uses light to propel your craft.
 * [ATTILA Thruster](wiki/ATTILA Thruster) - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
-* [CANDLE Traveling Wave Reactor Engine](wiki/Traveling wave reactor) - Tiny nuclear engine designed for probes.
+* [CANDLE Traveling Wave Reactor Engine](wiki/CANDLE Traveling Wave Reactor Engine) - Tiny nuclear engine designed for probes.
 * [Closed Cycle Gas Core Engine] - Heavy nuclear engine with huge isp.
 * [Direct Cycle Nuclear Turbojet] - Atomic engine suitable for spaceplanes.
 * [Magnetic Nozzle] - Advenced electric engine that uses electromagnetic field.
