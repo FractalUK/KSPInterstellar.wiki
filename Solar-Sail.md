@@ -1,4 +1,4 @@
-http://i.imgur.com/Pg1ARvc.png
+![](http://i.imgur.com/Pg1ARvc.png)
 
 ### Principles
 
