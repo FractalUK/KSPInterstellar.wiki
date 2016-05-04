@@ -19,12 +19,12 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 ### Conventional Propulsion
 
-* [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel
+* [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel.
 * [Deinonychus 1D Liquid Methane/Oxygen Engine](wiki/Deinonychus-1D-Liquid-Methane-Oxygen-Engine) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
-* [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped inertial fusion engine
-* [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust
-* [Plasma Thruster](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma
-* [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft
+* [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped inertial fusion engine.
+* [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
+* [Plasma Thruster](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma.
+* [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft.
 * [ATTILA Thruster] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
 * [CANDLE Traveling Wave Reactor Engine] - Tiny nuclear engine designed for probes.
 * [Closed Cycle Gas Core Engine] - Heavy nuclear engine with huge isp.
@@ -54,23 +54,27 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Charged Particles Electric Generator] - advanced generator for reactors that produce charged particles.
 * [Thermal Electric Generator] - generator designed for reactors that generates lot of heat.
 * [Super Capacitor] - power bank that can unleash huge amount of energy in short burst.
+
 ### FTL Propulsion
 
-* [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum
+* [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum.
 
 ### Resource Detection
-* [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts
-* [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits
-* [[Liquid Chromatograph Mass Spectrometer]] - Determine the composition of oceans.
+
+* [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts.
+* [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits.
+* [Liquid Chromatograph Mass Spectrometer] - Determine the composition of oceans.
+* [Gas Chromatograph Mass Spectrometer] - Determine the composition of atmosphere.
 
 ### Resource Gathering
+
 * [[Antimatter Collectors]] - Gather Antimatter from radiation belts
-* [[Atmospheric Scoop]] - Scoop resources from the local atmosphere
-* [[ISRU Refinery]] (and Inline Refinery) - Resource gathering from planetary surfaces
+* [[Atmospheric Scoop]] - ( and large Radial Atmospheric Scoop ) Scoop resources from the local atmosphere
+* [[ISRU Refinery]] ( and 3,75m , 2,5m ) - Resource gathering from planetary surfaces
 * [[Microwave Power Transceivers]] - Transmit or receive microwave beamed power
-* [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Resource Storage
+
 * [[Ammonia Storage Tank]]
 * [[Antimatter Containment Device]] - Store Antimatter
 * [[Deuterium Tritium Tank]] - Store Deuterium and Tritium
@@ -83,12 +87,14 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [[Water Storage Tank]]
 
 ### Science
+
 * [[IR Telescope]] - explore the [distant reaches of the universe](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
 * [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
 * [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
 * [[Double-C Seismic Accelerometer]] - Preform impactor type experiments.  Replaces stock accelerometer function.
 
 ### Thermal Management
+
 * [[Radiators]] - Dissipate waste heat into space
 * [[Intake Pre-cooler]] - A modification to the stock part.  Now it cools intake air to reduce engine overheating at high speeds.
 
