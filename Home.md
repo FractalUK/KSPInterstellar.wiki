@@ -22,7 +22,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 
 ### Conventional Propulsion
 
-* [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel.
+* [HA-1 Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel.
 * [Deinonychus 1D Liquid Methane/Oxygen Engine](wiki/Deinonychus-1D-Liquid-Methane-Oxygen-Engine) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
 * [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped inertial fusion engine.
 * [Thermal Rocket Nozzle / Thermal Turbojet](wiki/Thermal-Rocket-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
