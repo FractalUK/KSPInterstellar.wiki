@@ -8,7 +8,7 @@
 
 ## Introduction
 
-**KSP Interstellar Extended** is a continuation and expansion of oryginal [Fractal_UK](http://forum.kerbalspaceprogram.com/index.php?/profile/61595-fractal_uk/) idea. KSPI-e is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilizing [In-Situ](https://en.wikipedia.org/wiki/In_situ_resource_utilization) resources to expand the reach of Kerbal civilization.
+**KSP Interstellar Extended** is a continuation and expansion of oryginal [Fractal_UK](http://forum.kerbalspaceprogram.com/index.php?/profile/61595-fractal_uk/) idea. KSPI-E is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilizing [In-Situ](https://en.wikipedia.org/wiki/In_situ_resource_utilization) resources to expand the reach of Kerbal civilization.
 
 Players will first gain access to contemporary technologies that have not been widely applied to real space programs such as nuclear reactors, electrical generators and thermal rockets. By continuing down the tech tree and performing more research it is possible to unlock technologies such as fusion and even antimatter power.
 
@@ -27,7 +27,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [D-T Vista](wiki/D T Vista) - A laser pumped inertial fusion engine.
 * [Thermal Ramjet Nozzle / Thermal Turbojet](wiki/Thermal Ramjet Nozzle and Thermal Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
 * [Plasma Thruster](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma.
-* [Solar Sail](wiki/Solar Sails) - Uses light to propel your craft.
+* [Solar Sail](wiki/Solar Sail) - Uses light to propel your craft.
 * [ATTILA Thruster] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
 * [CANDLE Traveling Wave Reactor Engine] - Tiny nuclear engine designed for probes.
 * [Closed Cycle Gas Core Engine] - Heavy nuclear engine with huge isp.
