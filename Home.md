@@ -41,10 +41,19 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 
 * [Pebble Bed Reactor] - Basic fission reactor.
 * [Molten Salt Reactor] - Nuclear reactor with liquid core.
-* [Dusty Plasma Fission Fragment Reactor] - advenced fission reactor.
-* [Open Cycle Gas Core Reactor] - 
-* [Electrical Generators](wiki/Electrical-Generators) - Takes power from a reactor and produces electrical energy.
+* [Dusty Plasma Fission Fragment Reactor] - advanced fission reactor.
+* [Open Cycle Gas Core Reactor] - Nuclear reactor with great thermal power.
+* [Magnetic Confinement Fusion Reactor ] - Basic fusion reactor.
+* [Magneto Inertial Fusion Reactor] - small version of fusion reactor.
+* [IXS Magnetic Confinement Fusion Reactor] - Advanced fusion reactor with integrated generator.
+* [Antimatter Initiated Fusion Reactor] - Fusion reactor that uses antimatter to start fission proces.
+* [Plasama Beam Core Antimatter Reactor] - Antimatter Reactor.
 
+### Electrical Generators
+
+* [Charged Particles Electric Generator] - advanced generator for reactors that produce charged particles.
+* [Thermal Electric Generator] - generator designed for reactors that generates lot of heat.
+* [Super Capacitor] - power bank that can unleash huge amount of energy in short burst.
 ### FTL Propulsion
 
 * [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum
