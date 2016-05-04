@@ -28,7 +28,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [Thermal Ramjet Nozzle / Thermal Turbojet](wiki/Thermal Ramjet Nozzle and Thermal Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
 * [Plasma Thruster](wiki/Plasma-Engine) - Uses electrical power to expel an exhaust plasma.
 * [Solar Sail](wiki/Solar Sail) - Uses light to propel your craft.
-* [ATTILA Thruster] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
+* [ATTILA Thruster](wiki/ATTILA Thruster) - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
 * [CANDLE Traveling Wave Reactor Engine] - Tiny nuclear engine designed for probes.
 * [Closed Cycle Gas Core Engine] - Heavy nuclear engine with huge isp.
 * [Direct Cycle Nuclear Turbojet] - Atomic engine suitable for spaceplanes.
