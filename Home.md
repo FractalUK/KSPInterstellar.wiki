@@ -18,6 +18,7 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 ## Parts
 
 ### Conventional Propulsion
+
 * [Aluminum Hybrid Rocket](wiki/Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse, easy to refuel
 * [Deinonychus 1D Liquid Methane/Oxygen Engine](wiki/Deinonychus-1D-Liquid-Methane-Oxygen-Engine) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
 * [DT Vista Inertial Fusion Engine](wiki/DT-Vista-Inertial-Fusion-Engine) - A laser pumped inertial fusion engine
@@ -32,13 +33,20 @@ The principal goal of KSP Interstellar is to expand Kerbal Space Program with in
 * [Magneto Inertial Fusion Engine] - Fusion Engine.
 * [Solid NTR NERVA] - Basic nuclear engine.
 * [Thermal Launch Nozle] - Another thermal rocket designed for launches.
-* [Tokamak Fusion Engine] -
+* [Tokamak Fusion Engine] - Fusion engine with buildin reactor.
+* [TORY Nuclear Ramjet Engine] - nuclear open cycle engine.
+* [VX-500 VASIMR Engine] - Ion engine.
 
 ### Energy Production
-* [Reactors](wiki/Reactors) - Uses special fuel to generate energy long-term. Can be Fission, Fusion or Antimatter.
+
+* [Pebble Bed Reactor] - Basic fission reactor.
+* [Molten Salt Reactor] - Nuclear reactor with liquid core.
+* [Dusty Plasma Fission Fragment Reactor] - advenced fission reactor.
+* [Open Cycle Gas Core Reactor] - 
 * [Electrical Generators](wiki/Electrical-Generators) - Takes power from a reactor and produces electrical energy.
 
 ### FTL Propulsion
+
 * [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum
 
 ### Resource Detection
