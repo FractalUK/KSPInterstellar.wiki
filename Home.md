@@ -8,13 +8,13 @@
 
 ## Introduction
 
-**KSP Interstellar Extended** is a continuation and expansion of oryginal [Fractal_UK](http://forum.kerbalspaceprogram.com/index.php?/profile/61595-fractal_uk/) idea. KSPI-E is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilizing [In-Situ](https://en.wikipedia.org/wiki/In_situ_resource_utilization) resources to expand the reach of Kerbal civilization.
+**KSP Interstellar Extended** is a continuation and expansion of original [Fractal_UK](http://forum.kerbalspaceprogram.com/index.php?/profile/61595-fractal_uk/) idea. KSPI-E is a plugin for Kerbal Space Program, designed to encourage bootstrapping toward ever more advanced levels of technology as well as utilizing [In-Situ](https://en.wikipedia.org/wiki/In_situ_resource_utilization) resources to expand the reach of Kerbal civilization.
 
-Players will first gain access to contemporary technologies that have not been widely applied to real space programs such as nuclear reactors, electrical generators and thermal rockets. By continuing down the tech tree and performing more research it is possible to unlock technologies such as fusion and even antimatter power.
+Players will first gain access to contemporary technologies that have not been widely applied to real space programs such as nuclear reactors, electrical generators, and thermal rockets. By continuing down the tech tree and performing more research it is possible to unlock technologies such as fusion and even antimatter power.
 
 We attempt to portray both the tremendous power of these technologies as well as their drawbacks, including the tremendous difficulty of obtaining resources like antimatter and the difficulties associated with storing it safely.  The goal being to reward players who develop advanced infrastructure on other planets with new, novel and powerful technologies capable of helping Kerbals explore planets in new and exciting ways.
 
-The principal goal of KSP Interstellar Extended  is to expand Kerbal Space Program with interesting technologies and to provide a logical and compelling technological progression beginning with technologies that could have been available in the 1970s/1980s, then technologies that could be available within the next few years, progressing to technologies that may not be available for many decades, all the way out to speculative technologies that are physically reasonably but may or may not ever be realizable in practice.
+The principal goal of KSP Interstellar Extended  is to expand Kerbal Space Program with interesting technologies and to provide a logical and compelling technological progression beginning with technologies that could have been available in the 1970s/1980s, then technologies that could be available within the next few years, progressing to technologies that may not be available for many decades, all the way out to speculative technologies that are physically reasonable, but may or may not ever be realizable in practice.
 
 KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-11-community-tech-tree-24-last-updated-180416/) and [The Comprehensive Kerbal Archive Network (CKAN)](http://forum.kerbalspaceprogram.com/index.php?/topic/90246-the-comprehensive-kerbal-archive-network-ckan-package-manager-v1161-13-mar-2016/) . KSP Interstellar Extended also uses [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-112-tweakscale-v229apr-30-fixes-and-recompile/) and [Interstellar Fuel Switch](http://forum.kerbalspaceprogram.com/index.php?/topic/106243-112-interstellar-fuel-switch-129-updated-2-5-2016-new-switching-tech-requirement/)
 
@@ -32,11 +32,11 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [CANDLE Traveling Wave Reactor Engine](wiki/CANDLE Traveling Wave Reactor Engine) - Tiny nuclear engine designed for probes.
 * [Closed Cycle Gas Core Engine](wiki/Closed Cycle Gas Core Engine) - Heavy nuclear engine with huge isp.
 * [Direct Cycle Nuclear Turbojet] - Atomic engine suitable for spaceplanes.
-* [Magnetic Nozzle] - Advenced electric engine that uses electromagnetic field.
+* [Magnetic Nozzle] - Advanced electric engine that uses an electromagnetic field.
 * [Magneto Inertial Fusion Engine] - Fusion Engine.
 * [Solid NTR NERVA] - Basic nuclear engine.
 * [Thermal Launch Nozle] - Another thermal rocket designed for launches.
-* [Tokamak Fusion Engine] - Fusion engine with buildin reactor.
+* [Tokamak Fusion Engine] - Fusion engine with built in reactor.
 * [TORY Nuclear Ramjet Engine] - nuclear open cycle engine.
 * [VX-500 VASIMR Engine] - Ion engine.
 
@@ -55,8 +55,8 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 ### Electrical Generators
 
 * [Charged Particles Electric Generator] - advanced generator for reactors that produce charged particles.
-* [Thermal Electric Generator] - generator designed for reactors that generates lot of heat.
-* [Super Capacitor] - power bank that can unleash huge amount of energy in short burst.
+* [Thermal Electric Generator] - generator designed for reactors that generates a lot of heat.
+* [Super Capacitor] - power bank that can unleash a huge amount of energy in short burst.
 
 ### FTL Propulsion
 
@@ -113,21 +113,21 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [[Deuterium]] - Used in fusion engines and fusion reactors, produced via centrifuge at the [[Science Lab]].
 * [[Tritium]] - Used in fusion engines and fusion reactors, produced in nuclear reactors via tritium breeding, which consumes [[Lithium]].
 * [[Helium-3]] - Used in fusion reactors, produced via the natural decay of [[Tritium]].
-* [[UF4]] - Uranium Tetraflouride, fuel for powering nuclear reactors
-* [[ThF4]] - Thorium Tetraflouride, alternative fuel for powering nuclear reactors
+* [[UF4]] - Uranium Tetrafluoride, fuel for powering nuclear reactors
+* [[ThF4]] - Thorium Tetrafluoride, alternative fuel for powering nuclear reactors
 * [[Uranium Nitride]] - Used in particle bed fission reactors.
 * [[Aluminum]] - fuel component of the [[Aluminum Hybrid Rocket]]
 
 ### Other Resources
 
 * [[Liquid Helium]] - this is ordinary He4, used for cryogenic cooling of scientific instruments
-* [[Actinides]] - Heavy actinide wastes produced by fission reactors.  This stuff is the nasty nuclear waste; it cannot be removed from reactors, so the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](Uranium Tetraflouride) or [[ThF4]]) and [[Depleted Fuels]].
-* [[Depleted Fuels]] - Waste containing some highly radioactive but short lived fission products and non-fissionable heavy elements
+* [[Actinides]] - Heavy actinide wastes produced by fission reactors.  This stuff is the nasty nuclear waste; it cannot be removed from reactors, so the only way to get rid of it is to reprocess it into fresh nuclear fuel ([UF4](Uranium Tetrafluoride) or [[ThF4]]) and [[Depleted Fuels]].
+* [[Depleted Fuels]] - Waste containing some highly radioactive but short-lived fission products and non-fissionable heavy elements
 * [[Exotic Matter]] - Produced and required by the [[Alcubierre Drive]] and consumed on every jump.
 * [[Thermal Power]] - All reactors produce heat, which you can then use in several ways
 * [[MegaJoules]] - Electrical generators consume Thermal Power to produce electricity. This resource represents large amounts of power produced by large power plants, all of which also produce ElectricCharge. (This unit is odd because electricity is already in the game, but it's actually a technical way of hooking into the game engine to improve the way some components consume energy, allowing very thirsty items like the [[Alcubierre Drive]] to consume as much energy as you want to feed it without starving other components.)
-* [[Waste Heat]] - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the [[Waste Heat]] bar reaches 95%, reactors, solar panels and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
-* [[Ammonia]] - a colorless gas which can be used to enhance [UF4](Uranium Tetraflouride) for use in particle bed fission reactors.
+* [[Waste Heat]] - Nothing is 100% efficient; much of the heat produced by a reactor is simply wasted. In space, this heat must be dissipated or it will lead it to overheating, causing ship malfunction and death.  Once the [[Waste Heat]] bar reaches 95%, reactors, solar panels, and microwave receivers will shut down to prevent further heat buildup.  At 100%, components may explode.
+* [[Ammonia]] - a colorless gas which can be used to enhance [UF4](Uranium Tetrafluoride) for use in particle bed fission reactors.
 * [[Water]] - Used in refinery processes to create various other products.
 
 ## Technology
@@ -143,7 +143,7 @@ Current upgradeable parts and the Technologies which unlock upgrades (More soon!
   * Nuclear Reactor: Solid Core Reactor → Gas Core Reactor (3x power output)
   * Thermal Turbojet: Atmospheric Thermal Jet → Hybrid Thermal Rocket (Basic version can only work in atmosphere, Upgraded version can toggle over to internal fuel)
 * **Antimatter Power**
-  * D-T Inertial Fusion Reactor → High-Q Intertial Fusion Reactor
+  * D-T Inertial Fusion Reactor → High-Q Inertial Fusion Reactor
 * **Ultra-High Energy Physics**
   * Antimatter Reactor: Solid/Liquid Core Reactor → Liquid/Plasma Core Reactor (3x power output)
   * Plasma Thruster: Magnetoplasdynamic → Quantum Vacuum Plasma Thruster (uses no fuel)
@@ -169,7 +169,7 @@ The Illustrated Guide aims to provide a brief introduction to all of the mod's m
 
 ### Topic-Specific Guides
 
-These are topics for which we have more specific guides, and a few where we could use a guide if you know the mod and want to write one.
+These are topics for which we have more specific guides and a few where we could use a guide if you know the mod and want to write one.
 
 * [[Long-duration nuclear airplanes]]
 * [[Fusion SSTO spaceplanes]]
