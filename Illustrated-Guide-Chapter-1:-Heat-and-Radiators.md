@@ -1,10 +1,10 @@
 *[[Previous: Chapter 0 - Installing and Patching|Illustrated Guide Chapter 0: Installing and Patching]]*
 
-#Chapter 1: Heat and Radiators
+# Chapter 1: Heat and Radiators
 
-##The physics: Radiator performance
+## The physics: Radiator performance
 
-###Heat in space
+### Heat in space
 
 Space itself is cold. The electromagnetic background radiation from deep space
 corresponds to a temperature of 3 kelvin, barely above absolute zero.
@@ -21,7 +21,7 @@ transfer it to nearby air or water. In space, neither air nor water is an
 option. A spacecraft that needs to reject heat can either jettison hot material
 or rely on radiation.
 
-###Black body radiation
+### Black body radiation
 
 All matter at any temperature above absolute zero radiates some of its heat
 energy as electromagnetic radiation. The spectrum or "color" of the radiation
@@ -60,7 +60,7 @@ kelvin to the fourth power.
 The best known materials have emissivities in the neighborhood of 99.6 percent.
 Economical spacecraft radiators today range from 90 to 98 percent.
 
-##Heat in Interstellar
+## Heat in Interstellar
 
 Interstellar represents heat energy that needs to be radiated with the WasteHeat
 resource. One in-game unit of WasteHeat represents one megajoule of energy.
@@ -139,7 +139,7 @@ do at Kerbin. At an 8.35 AU Eeloo apoapsis, solar panels are only 1.4% as
 powerful as they are at Kerbin. For any mission farther out than Duna or Dres,
 consider other types of power generation.
 
-##Reading the thermal helper
+## Reading the thermal helper
 
 This is a typical unmanned spacecraft for the stage of the game where deployable
 solar panels and radiators become available. It has four OX-4L solar panels,
