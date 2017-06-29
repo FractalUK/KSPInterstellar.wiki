@@ -14,7 +14,7 @@ A good way to design your first nuclear-powered airplane is to load up the stock
 
 First, take the wings off and put them aside. Then, remove the fuel tanks and engine and discard them. Add a 1.25 meter KIWI reactor, and the thermal turbojet in their place. Put the wings back in place, taking care to that the center of lift is slightly behind the center of mass. Finally, add two radiators to dissipate waste heat.
 
-![The nuclear-powered Aeris 3A-N just after take off](http://db48x.net/KSPI/nuclear planes/Aeris 3A-N 1.png)
-![The nuclear-powered Aeris 3A-N from a different angle](http://db48x.net/KSPI/nuclear planes/Aeris 3A-N 2.png)
+![The nuclear-powered Aeris 3A-N just after take off](http://db48x.net/KSPI/nuclear%20planes/Aeris%203A-N%201.png)
+![The nuclear-powered Aeris 3A-N from a different angle](http://db48x.net/KSPI/nuclear%20planes/Aeris%203A-N%202.png)
 
 (add more detailed engineering guidelines)
